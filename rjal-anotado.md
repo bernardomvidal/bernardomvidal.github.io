@@ -1,8 +1,8 @@
 # RJAL Anotado — Lei n.º 75/2013, de 12 de setembro
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-11-30
-- Fonte: https://bernardomvidal-web.github.io
+- Gerado em: 2026-12-05
+- Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
 > As opiniões aqui expressas são do autor e não vinculam a Junta de Freguesia de Arroios.
@@ -193,8 +193,8 @@ g) A Lei n.º 46/2008, de 27 de agosto, alterada pela Lei n.º 55-A/2010, de 31 
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 
 ## Artigo 4.º (preambular) — Entrada em vigor
 
@@ -292,7 +292,7 @@ A presente lei não prejudica o disposto na Lei n.º 56/2012, de 8 de novembro.
 
 ### Ver também
 
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 1.º — Objeto
 
@@ -347,10 +347,10 @@ d) O regime jurídico do associativismo autárquico.
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 2.º — Atribuições
 
@@ -403,7 +403,7 @@ Constituem atribuições das autarquias locais a promoção e salvaguarda dos in
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ## Artigo 3.º — Competências
 
@@ -467,8 +467,8 @@ f) De fiscalização.
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
 
 ## Artigo 4.º — Princípios gerais
 
@@ -574,7 +574,7 @@ A prossecução das atribuições e o exercício das competências das autarquia
 
 ### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 
 ## Artigo 6.º — Natureza
 
@@ -634,8 +634,8 @@ A prossecução das atribuições e o exercício das competências das autarquia
 
 ### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ## Artigo 7.º — Atribuições da freguesia
 
@@ -706,8 +706,8 @@ k) Proteção da comunidade.
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 8.º — Natureza das competências
 
@@ -765,7 +765,7 @@ Sem prejuízo das demais competências legais e de acordo com o disposto no arti
 
 ### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 
 ## Artigo 9.º — Competências de apreciação e fiscalização
 
@@ -1094,17 +1094,17 @@ k) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a fregue
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
-- [Protocolos: conta a atividade na freguesia, não a sede](https://bernardomvidal-web.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/)
-- [Contratos que obrigam a prestar contas](https://bernardomvidal-web.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/)
-- [Um pacote de regulamentos para a freguesia](https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
-- [Um regulamento de taxas próprio](https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-regulamento-de-taxas/)
-- [Ruído temporário: avisar quem vive ao lado](https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-atividades-ruidosas/)
-- [Feiras e mercados de proximidade](https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-feiras-e-mercados/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Protocolos: conta a atividade na freguesia, não a sede](https://bernardomvidal.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/)
+- [Contratos que obrigam a prestar contas](https://bernardomvidal.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/)
+- [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
+- [Um regulamento de taxas próprio](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-regulamento-de-taxas/)
+- [Ruído temporário: avisar quem vive ao lado](https://bernardomvidal.github.io/intervencoes/2026-11-23-af-atividades-ruidosas/)
+- [Feiras e mercados de proximidade](https://bernardomvidal.github.io/intervencoes/2026-11-23-af-feiras-e-mercados/)
 
 ## Artigo 10.º — Competências de funcionamento
 
@@ -1208,9 +1208,9 @@ d) Solicitar e receber informação, através da mesa e a pedido de qualquer mem
 
 ### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ## Artigo 11.º — Sessões ordinárias
 
@@ -1278,9 +1278,9 @@ d) Solicitar e receber informação, através da mesa e a pedido de qualquer mem
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 12.º — Sessões extraordinárias
 
@@ -1353,8 +1353,8 @@ c) De um número de cidadãos eleitores inscritos no recenseamento eleitoral da 
 
 ### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 13.º — Mesa da assembleia de freguesia
 
@@ -1433,10 +1433,10 @@ h) Exercer as demais competências legais.
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 14.º — Competências do presidente e dos secretários
 
@@ -1516,9 +1516,9 @@ j) Exercer as demais competências legais.
 
 ### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ## Artigo 15.º — Natureza das competências
 
@@ -1574,8 +1574,8 @@ Sem prejuízo das demais competências legais e de acordo com o disposto no arti
 
 ### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 16.º — Competências materiais
 
@@ -1865,11 +1865,11 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
-- [Um pacote de regulamentos para a freguesia](https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
 
 ## Artigo 17.º — Delegação de competências no presidente da junta de freguesia
 
@@ -1945,11 +1945,11 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 
 ### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
-- [Transparência: o que muda na Junta](https://bernardomvidal-web.github.io/intervencoes/2025-12-20-af-transparencia/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [Transparência: o que muda na Junta](https://bernardomvidal.github.io/intervencoes/2025-12-20-af-transparencia/)
 
 ## Artigo 18.º — Competências do presidente da junta de freguesia
 
@@ -2170,13 +2170,13 @@ e) A arrecadação das receitas, o pagamento das despesas autorizadas e a escrit
 
 ### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ## Artigo 19.º — Competências de funcionamento
 
@@ -2264,8 +2264,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 ### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 20.º — Periodicidade das reuniões
 
@@ -2331,8 +2331,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 ### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ## Artigo 21.º — Convocação das reuniões ordinárias
 
@@ -2388,8 +2388,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 ### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 22.º — Convocação das reuniões extraordinárias
 
@@ -2447,8 +2447,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 ### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 23.º — Atribuições do município
 
@@ -2736,7 +2736,7 @@ b) Aprovar moções de censura à comissão executiva metropolitana ou ao secret
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 26.º — Competências de funcionamento
 
@@ -4059,7 +4059,7 @@ Os órgãos das autarquias locais são independentes e as suas deliberações s�
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ## Artigo 45.º — Princípio da especialidade
 
@@ -4118,8 +4118,8 @@ Os órgãos das autarquias locais só podem deliberar no quadro da prossecução
 
 ### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ## Artigo 46.º — Sessão
 
@@ -4262,8 +4262,8 @@ A primeira reunião dos órgãos executivos realiza-se no prazo máximo de cinco
 
 ### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 49.º — Sessões e reuniões
 
@@ -4339,10 +4339,10 @@ A primeira reunião dos órgãos executivos realiza-se no prazo máximo de cinco
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ## Artigo 50.º — Objeto das deliberações
 
@@ -4400,8 +4400,8 @@ A primeira reunião dos órgãos executivos realiza-se no prazo máximo de cinco
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ## Artigo 51.º — Convocação ilegal de sessões ou reuniões
 
@@ -4451,9 +4451,9 @@ A ilegalidade resultante da inobservância das disposições sobre convocação 
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 52.º — Período de antes da ordem do dia
 
@@ -4503,8 +4503,8 @@ Em cada sessão ou reunião ordinária dos órgãos das autarquias locais é fix
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ## Artigo 53.º — Ordem do dia
 
@@ -4560,9 +4560,9 @@ b) Oito dias úteis sobre a data da sessão ou reunião, no caso de sessões ou 
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 54.º — Quórum
 
@@ -4630,10 +4630,10 @@ b) Oito dias úteis sobre a data da sessão ou reunião, no caso de sessões ou 
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 55.º — Formas de votação
 
@@ -4717,13 +4717,15 @@ b) Oito dias úteis sobre a data da sessão ou reunião, no caso de sessões ou 
 **4.6** Poderia objetar-se, com a CCDR Centro, que o elenco de impedimentos é taxativo, que só o presidente os declara e que a autodeclaração viola o Código do Procedimento Administrativo. Crê-se que a objeção não procede face à letra do RJAL, que dá relevo a quem «se considere» impedido; procede na medida em que a autodeclaração não pode servir para fugir ao dever de votar ou para quebrar o quórum sem fundamento plausível, caso em que o presidente pode recusá-la e marcar falta se o membro sair. Se o impedido for o presidente, o órgão decide sem ele e o substituto legal preside nesse ponto. A perda de mandato exige mais do que a intervenção ilegal: exige o propósito de vantagem patrimonial.
 
 **4.7** Distinto do impedimento de votar é o de contratar: o Estatuto dos Eleitos Locais veda ao eleito celebrar com a autarquia qualquer contrato, salvo de adesão (artigo 4.º, alínea b), subalínea v), da Lei n.º 29/87, de 30 de junho). A CCDR Norte entendeu que a proibição abrange os membros da assembleia de freguesia, a quem fica vedada a prestação de serviços e a venda de bens à freguesia, e que o contrato os coloca em inelegibilidade superveniente (artigo 7.º, n.º 2, alínea c), da Lei Orgânica n.º 1/2001, de 14 de agosto), causa de perda de mandato (CCDR Norte, Parecer n.º INF_USJAAL_SO_10062/2026, de 18 de agosto de 2026, p. 5).
+
+**4.8** O Pleno da Secção do Contencioso Administrativo do STA uniformizou jurisprudência no sentido de que o sócio e único gerente de uma sociedade empreiteira que seja presidente de junta de freguesia e, por inerência, membro da assembleia municipal «está impedido de celebrar contrato de empreitada entre essa sociedade e este município» (Acórdão do Supremo Tribunal Administrativo (Pleno da Secção do Contencioso Administrativo) n.º 2/2020, de 12 de dezembro de 2019, processo n.º 88/18.8BEPNF, relator José Augusto Araújo Veloso, publicado no Diário da República, 1.ª série, n.º 46, de 5 de março de 2020, decisão). O tribunal situou o conflito na qualidade de membro da assembleia municipal, e não na de presidente da junta, e entendeu que o impedimento opera perante um conflito apenas potencial, sem que seja necessário demonstrar que o eleito podia influenciar a contratação (Ac. do STA n.º 2/2020, cit., ponto 10). Entende-se que a proibição do artigo 4.º, alínea b), subalínea v), do Estatuto dos Eleitos Locais alcança, por esta via, o município de cuja assembleia o presidente da junta faz parte, e não apenas a freguesia.
 *Redigido com assistência de IA; da responsabilidade do autor.*
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ## Artigo 56.º — Publicidade das deliberações
 
@@ -4809,10 +4811,10 @@ f) Na ausência de qualquer órgão de comunicação social regional ou local el
 
 ### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ## Artigo 56.º-A — Forma de divulgação das deliberações
 
@@ -4939,10 +4941,10 @@ c) O endereço de ligação à Internet onde as deliberações podem ser consult
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
-- [Transparência: o que muda na Junta](https://bernardomvidal-web.github.io/intervencoes/2025-12-20-af-transparencia/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Transparência: o que muda na Junta](https://bernardomvidal.github.io/intervencoes/2025-12-20-af-transparencia/)
 
 ## Artigo 58.º — Registo na ata do voto de vencido
 
@@ -4993,7 +4995,7 @@ c) O endereço de ligação à Internet onde as deliberações podem ser consult
 
 ### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ## Artigo 59.º — Atos nulos
 
@@ -5065,7 +5067,7 @@ c) As deliberações de qualquer órgão das autarquias locais que determinem ou
 
 ### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ## Artigo 60.º — Formalidades dos requerimentos de convocação de sessões extraordinárias
 
@@ -5121,7 +5123,7 @@ c) As deliberações de qualquer órgão das autarquias locais que determinem ou
 
 ### Ver também
 
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 61.º — Aprovação especial dos instrumentos previsionais
 
@@ -5186,7 +5188,7 @@ A aprovação das opções do plano e da proposta de orçamento para o ano imedi
 
 ### Ver também
 
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 62.º — Alvarás
 
@@ -8132,8 +8134,8 @@ O presente capítulo estabelece o regime jurídico da delegação de competênci
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 117.º — Prossecução de atribuições e delegação de competências
 
@@ -8190,7 +8192,7 @@ O presente capítulo estabelece o regime jurídico da delegação de competênci
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 118.º — Objetivos
 
@@ -8237,7 +8239,7 @@ A concretização da delegação de competências visa a promoção da coesão t
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 119.º — Intangibilidade das atribuições e âmbito da delegação de competências
 
@@ -8294,7 +8296,7 @@ No respeito pela intangibilidade das atribuições estaduais, autárquicas e int
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 120.º — Contrato
 
@@ -8365,8 +8367,8 @@ No respeito pela intangibilidade das atribuições estaduais, autárquicas e int
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ## Artigo 121.º — Princípios gerais
 
@@ -8427,8 +8429,8 @@ f) Necessidade e suficiência dos recursos.
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 122.º — Recursos
 
@@ -8492,8 +8494,8 @@ f) Necessidade e suficiência dos recursos.
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 123.º — Cessação do contrato
 
@@ -8570,8 +8572,8 @@ f) Necessidade e suficiência dos recursos.
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 124.º — Intangibilidade das atribuições e âmbito da delegação de competências
 
@@ -8932,8 +8934,8 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 132.º — Delegação legal
 
@@ -8989,7 +8991,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 133.º — Acordos de execução
 
@@ -9043,7 +9045,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 134.º — Cessação
 
@@ -9093,7 +9095,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 135.º — Igualdade e não discriminação
 
@@ -9149,7 +9151,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ## Artigo 136.º — Período de vigência
 
@@ -9198,8 +9200,8 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 ### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ## Artigo 137.º — Prazos
 
@@ -9252,9 +9254,9 @@ Salvo disposição em contrário, os prazos previstos na presente lei são cont�
 
 ### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ## Artigo 138.º — Regiões autónomas
 

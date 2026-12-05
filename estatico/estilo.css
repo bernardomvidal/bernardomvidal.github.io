@@ -16,13 +16,31 @@
   --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
   --larg: 46rem;
   --larg-larga: 72rem;
+  /* superfícies que são escuras nos dois temas, e o texto sobre o botão */
+  --bloco: #123B2C;
+  --rodape: #123B2C;
+  --rodape-lig: #D6EF8A;
+  --sobre-botao: #fff;
+  --botao-hover: #123B2C;
+  color-scheme: light dark;
 }
+/* Tema noite: por omissão segue o sistema; o botão do topo (estatico/tema.js) fixa a escolha em
+   <html data-tema="claro|escuro">. A paleta escura está escrita duas vezes de propósito — uma para
+   quem segue o sistema (e para quem não tem JavaScript), outra para a escolha explícita. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-tema="claro"]) {
     --papel: #0E1612; --papel-2: #15211B; --tinta: #E9EDE6; --tinta-2: #C3CDC5; --cinza: #95A39A;
     --filete: #2A3A31; --musgo: #CFE8D7; --folha: #5CCB8A; --coral: #FF8A70; --coral-texto: #FF8A70; --lima: #2F4A1E;
+    --bloco: #173828; --rodape: #0A1410; --rodape-lig: #B8E07A; --sobre-botao: #0E1612; --botao-hover: #FF8A70;
   }
 }
+:root[data-tema="escuro"] {
+  --papel: #0E1612; --papel-2: #15211B; --tinta: #E9EDE6; --tinta-2: #C3CDC5; --cinza: #95A39A;
+  --filete: #2A3A31; --musgo: #CFE8D7; --folha: #5CCB8A; --coral: #FF8A70; --coral-texto: #FF8A70; --lima: #2F4A1E;
+  --bloco: #173828; --rodape: #0A1410; --rodape-lig: #B8E07A; --sobre-botao: #0E1612; --botao-hover: #FF8A70;
+  color-scheme: dark;
+}
+:root[data-tema="claro"] { color-scheme: light; }
 * { box-sizing: border-box; }
 html { background: var(--papel); -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body { margin: 0; overflow-x: clip; color: var(--tinta); font: 400 1.125rem/1.62 var(--texto); font-optical-sizing: auto;
@@ -46,6 +64,15 @@ a:hover { color: var(--coral-texto); }
 .topo nav { display: flex; flex-wrap: wrap; gap: .3rem .2rem; }
 .topo nav a { font: 600 .95rem/1 var(--display); color: var(--tinta); text-decoration: none; padding: .5rem .7rem; border-radius: 999px; }
 .topo nav a:hover { background: var(--lima); color: #16201B; }
+/* botão dia/noite: o rótulo diz para onde se muda; o ícone é desenhado em CSS (lua crescente / sol) */
+.tema { display: inline-flex; align-items: center; gap: .45rem; margin-left: .35rem; padding: .42rem .7rem .42rem .55rem;
+  font: 400 .68rem/1 var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--tinta-2);
+  background: transparent; border: 1px solid var(--filete); border-radius: 999px; cursor: pointer; }
+.tema:hover { border-color: var(--musgo); color: var(--musgo); }
+.tema[hidden] { display: none; }
+.tema-ico { width: .95rem; height: .95rem; border-radius: 50%; flex: none; transition: box-shadow .25s, background .25s, transform .25s; }
+.tema[data-para="escuro"] .tema-ico { background: transparent; box-shadow: inset -.3rem -.12rem 0 0 var(--musgo); transform: rotate(-18deg); }
+.tema[data-para="claro"] .tema-ico { background: var(--coral); box-shadow: 0 0 0 .16rem var(--papel), 0 0 0 .24rem var(--coral); transform: scale(.72); }
 
 main { max-width: var(--larg-larga); margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
 .sobretitulo { font: 400 .74rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--cinza); margin: 0 0 .9rem; }
@@ -62,17 +89,15 @@ main { max-width: var(--larg-larga); margin: 0 auto; padding: 2.5rem 1.25rem 4re
 .heroi h1 { font: 200 clamp(3rem, 9vw, 6.6rem)/.95 var(--display); letter-spacing: -.035em; color: var(--musgo); margin: 0 0 1.4rem; }
 .heroi h1 em { font-style: normal; font-weight: 800; color: var(--folha); }
 .acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
-.botao { display: inline-block; font: 700 1rem/1 var(--display); text-decoration: none; color: #fff; background: var(--folha);
+.botao { display: inline-block; font: 700 1rem/1 var(--display); text-decoration: none; color: var(--sobre-botao); background: var(--folha);
   padding: 1rem 1.4rem; border-radius: 999px; transition: transform .15s, background .15s; }
-.botao:hover { color: #fff; background: var(--musgo); transform: translateY(-2px); }
-@media (prefers-color-scheme: dark) { .botao, .botao:hover { color: #0E1612; } .botao:hover { background: var(--coral); } }
+.botao:hover { color: var(--sobre-botao); background: var(--botao-hover); transform: translateY(-2px); }
 .botao-2 { background: transparent; color: var(--musgo); box-shadow: inset 0 0 0 2px var(--musgo); }
 .botao-2:hover { background: var(--musgo); color: var(--papel); }
 
 /* bloco RJAL na página inicial */
-.bloco-rjal { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: end; background: var(--musgo);
+.bloco-rjal { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: end; background: var(--bloco);
   color: #EAF2EC; border-radius: 1.75rem; padding: clamp(1.5rem, 4vw, 3rem); margin: 1rem 0 3rem; }
-@media (prefers-color-scheme: dark) { .bloco-rjal { background: #173828; } }
 .bloco-rjal h2 { font: 800 clamp(2rem, 5vw, 3.2rem)/1 var(--display); letter-spacing: -.03em; margin: 0 0 1rem; color: #fff; }
 .bloco-rjal .sobretitulo { color: #A9C7B4; }
 .bloco-rjal a { color: #D6EF8A; } /* o bloco é escuro nos dois temas */
@@ -99,6 +124,28 @@ main { max-width: var(--larg-larga); margin: 0 auto; padding: 2.5rem 1.25rem 4re
 .recentes a { color: var(--tinta); text-decoration: none; font-weight: 500; }
 .recentes a:hover { color: var(--folha); }
 time { display: inline-block; font: 400 .74rem var(--mono); color: var(--cinza); margin-right: .5rem; }
+
+/* novidades (página inicial e /novidades/) */
+.novidades { display: grid; grid-template-columns: minmax(11rem, 1fr) 3fr; gap: 1rem 2.5rem; margin: 0 0 3rem;
+  padding-top: 1.6rem; border-top: 2px solid var(--musgo); }
+.novidades h2 { font: 800 clamp(1.8rem, 3.6vw, 2.6rem)/1 var(--display); letter-spacing: -.03em; margin: 0 0 .9rem; }
+.nov-lista { list-style: none; margin: 0; padding: 0; }
+.nov-lista li { display: grid; grid-template-columns: 6rem 8.5rem 1fr; gap: .15rem 1rem; align-items: baseline;
+  padding: .62rem 0; border-top: 1px solid var(--filete); }
+.novidades .nov-lista li:first-child { border-top: 0; padding-top: .15rem; }
+.nov-lista time { margin: 0; }
+.nov-tipo { font: 400 .68rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--coral-texto); }
+.nov-lista a { color: var(--tinta); text-decoration: none; font-weight: 500; }
+.nov-lista a:hover { color: var(--folha); text-decoration: underline; }
+.nov-lista li.rascunho > :last-child::after { content: "rascunho"; font: 600 .65rem var(--mono); text-transform: uppercase;
+  letter-spacing: .1em; color: var(--coral-texto); border: 1px solid var(--coral-texto); border-radius: 999px;
+  padding: .1rem .45rem; margin-left: .5rem; }
+.nov-pagina { max-width: 56rem; margin-top: 1.5rem; }
+@media (max-width: 46rem) {
+  .novidades { grid-template-columns: 1fr; }
+  .nov-lista li { grid-template-columns: auto 1fr; }
+  .nov-lista li > :last-child { grid-column: 1 / -1; }
+}
 
 /* destaque de vídeo na página inicial */
 .destaque { display: grid; grid-template-columns: minmax(12rem, 1fr) 2fr; gap: 1.75rem; align-items: center; margin: 0 0 3rem; }
@@ -147,6 +194,36 @@ h3 { font: 700 1.2rem/1.3 var(--display); color: var(--tinta); margin: 1.8rem 0 
 .indice .num { display: inline-block; min-width: 8.6rem; color: var(--musgo); font-size: .82rem; }
 .indice li.sem .num { color: var(--cinza); font-weight: 400; }
 .n-anot { font: 600 .72rem/1 var(--mono); background: var(--lima); color: #16201B; padding: .25rem .45rem; border-radius: 999px; }
+
+.indice li.divisao { display: block; border-bottom: 0; padding: 1.2rem 0 .15rem; break-after: avoid;
+  font: 400 .7rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--coral-texto); }
+.indice li.rev a .num, .indice li.rev .ep { color: var(--cinza); font-weight: 400; }
+.rev-nota { font: 400 .66rem var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--cinza);
+  border: 1px solid var(--filete); border-radius: 999px; padding: .08rem .4rem; margin-left: .3rem; white-space: nowrap; }
+
+/* Direito Autárquico: lista de diplomas e cruzamento com o RJAL Anotado */
+.outros-diplomas { max-width: 62rem; }
+.diplomas { list-style: none; padding: 0; margin: 1rem 0 1.25rem; }
+.diplomas li { display: grid; grid-template-columns: 15.5rem 1fr auto; gap: .15rem 1.5rem; align-items: baseline;
+  padding: .95rem 0; border-top: 1px solid var(--filete); }
+.diplomas li:last-child { border-bottom: 1px solid var(--filete); }
+.diplomas .num { color: var(--coral-texto); font-size: .8rem; font-weight: 400; }
+.diplomas a { font: 700 1.22rem/1.25 var(--display); letter-spacing: -.01em; color: var(--musgo); text-decoration: none; }
+.diplomas a:hover { color: var(--folha); text-decoration: underline; }
+.dip-n { font: 400 .75rem var(--mono); color: var(--cinza); white-space: nowrap; }
+@media (max-width: 52rem) { .diplomas li { grid-template-columns: 1fr; } }
+.cruzamento ul { list-style: none; padding: 0; margin: 0; }
+.cruzamento li { display: grid; gap: .1rem; padding: .6rem 0; border-top: 1px solid var(--filete); }
+.cruzamento li > a { color: var(--tinta); text-decoration: none; font-weight: 500; }
+.cruzamento li > a:hover { color: var(--folha); }
+.cruzamento .num { color: var(--musgo); font-size: .82rem; margin-right: .6rem; }
+.onde { font: 400 .78rem/1.7 var(--mono); color: var(--cinza); }
+.onde a { color: var(--folha); }
+.onde time { margin: 0; }
+.redacao a { color: inherit; }
+/* «artigo N.º da Lei n.º X» em texto corrido: ligação discreta para o artigo do diploma */
+a.lei-lig { color: inherit; text-decoration: underline dotted var(--folha); text-underline-offset: .18em; }
+a.lei-lig:hover { color: var(--folha); text-decoration-style: solid; }
 
 /* artigo */
 .sumario { background: var(--papel-2); border-radius: 1rem; padding: 1rem 1.25rem; margin: 0 0 2rem; font-size: 1rem; }
@@ -250,11 +327,9 @@ video { width: 100%; border-radius: 1rem; background: #000; }
 .f-arts { font: 400 .75rem var(--mono); color: var(--cinza); }
 
 /* rodapé */
-.rodape { background: var(--musgo); color: #CFE0D5; margin-top: 3rem; }
-@media (prefers-color-scheme: dark) { .rodape { background: #0A1410; } }
+.rodape { background: var(--rodape); color: #CFE0D5; margin-top: 3rem; }
 .rodape-in { max-width: var(--larg-larga); margin: 0 auto; padding: 2.5rem 1.25rem 3rem; font: 400 .85rem/1.6 var(--mono); }
-.rodape a { color: var(--lima); }
-@media (prefers-color-scheme: dark) { .rodape a { color: #B8E07A; } }
+.rodape a { color: var(--rodape-lig); }
 .rodape .aviso { font: 700 1.05rem/1.4 var(--display); color: #fff; margin-top: 0; }
 .compromissos { list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 .compromissos li::before { content: "● "; color: var(--coral); }

@@ -1,8 +1,8 @@
 # Bernardo Vidal — poder local em aberto — conteúdo integral
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-11-30
-- Fonte: https://bernardomvidal-web.github.io
+- Gerado em: 2026-12-05
+- Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
 > As opiniões aqui expressas são do autor e não vinculam a Junta de Freguesia de Arroios.
@@ -15,7 +15,7 @@
 
 ### Portugal Confidencial
 
-*2023-09-27* — https://bernardomvidal-web.github.io/opiniao/2023-09-portugal-confidencial/
+*2023-09-27* — https://bernardomvidal.github.io/opiniao/2023-09-portugal-confidencial/
 
 A administração aberta é a regra; o segredo, a exceção. Mas o regime português da informação classificada está desatualizado, não tem quem reveja as classificações e deixa a exceção tornar-se regra. Um olhar sobre o problema e sobre o que Espanha mudou.
 
@@ -123,7 +123,7 @@ Fernandes, D. M. (2015). O princípio da transparência administrativa: mito ou 
 
 ### Modernizar, mas q.b.
 
-*2022-12-09* — https://bernardomvidal-web.github.io/opiniao/2022-12-modernizar-mas-qb/
+*2022-12-09* — https://bernardomvidal.github.io/opiniao/2022-12-modernizar-mas-qb/
 
 Um registo automóvel pedido em linha, com assinatura digital, que a conservatória não aceita. O formalismo desligado da substância torna o procedimento num fim em si mesmo.
 
@@ -141,7 +141,7 @@ Por melhores intenções que tenham os decisores políticos, por melhores leis q
 
 ### Assessorizar
 
-*2022-11-28* — https://bernardomvidal-web.github.io/opiniao/2022-11-assessorizar/
+*2022-11-28* — https://bernardomvidal.github.io/opiniao/2022-11-assessorizar/
 
 O problema não está nos gabinetes dos membros do Governo, que têm regras e custos conhecidos. Está nas nomeações em substituição para cargos dirigentes e nos contratos de assessoria do poder local.
 
@@ -169,7 +169,7 @@ Fala-se muito, e também o farei num próximo artigo, da necessidade de moderniz
 
 ### Da Empatia
 
-*2022-10-22* — https://bernardomvidal-web.github.io/opiniao/2022-10-da-empatia/
+*2022-10-22* — https://bernardomvidal.github.io/opiniao/2022-10-da-empatia/
 
 A divisão entre esquerda e direita pela igualdade ou pela liberdade é uma armadilha. Sem empatia por quem não cabe nas suas categorias, a esquerda não chega a quem diz representar.
 
@@ -191,7 +191,7 @@ Temos, assim, de tornar a empatia numa arma. Largar a visão da elite, da vangua
 
 ### Três perguntas difíceis ao fim do primeiro ano
 
-*2026-11-20* — https://bernardomvidal-web.github.io/posicoes/2026-11-20-tres-perguntas-dificeis/
+*2026-11-20* — https://bernardomvidal.github.io/posicoes/2026-11-20-tres-perguntas-dificeis/
 
 Em vez de um balanço, respostas a três perguntas que me têm chegado — sobre fiscalização e coimas, sobre regulamentos e burocracia, e sobre a crise da habitação.
 
@@ -221,7 +221,7 @@ Estas foram apenas três perguntas. Há mais. Façam-nas. É para isso que cá e
 
 ### Candidatura às primárias das Legislativas de 2024 (Lisboa)
 
-*2023-12-01* — https://bernardomvidal-web.github.io/posicoes/2023-12-01-candidatura-legislativas-2024/
+*2023-12-01* — https://bernardomvidal.github.io/posicoes/2023-12-01-candidatura-legislativas-2024/
 
 A esquerda não deve ter pudor em falar de corrupção e de imigração: a minha candidatura às primárias abertas do LIVRE pelo círculo de Lisboa.
 
@@ -253,7 +253,7 @@ Já sobre os efeitos do aumento da imigração, a perspetiva não é de combate,
 
 ### Candidatura à Assembleia de Freguesia de Arroios (2021)
 
-*2021-06-05* — https://bernardomvidal-web.github.io/posicoes/2021-06-05-candidatura-af-arroios/
+*2021-06-05* — https://bernardomvidal.github.io/posicoes/2021-06-05-candidatura-af-arroios/
 
 Um pragmático que vive de forma idealista: porque me candidatei, nas primárias autárquicas do LIVRE, à Assembleia de Freguesia de Arroios.
 
@@ -285,7 +285,7 @@ Saber gerir uma freguesia assim passa por estar presente, por ser transparente e
 
 ### Candidatura às primárias do LIVRE de 2019
 
-*2019-06-20* — https://bernardomvidal-web.github.io/posicoes/2019-06-20-candidatura-primarias-2019/
+*2019-06-20* — https://bernardomvidal.github.io/posicoes/2019-06-20-candidatura-primarias-2019/
 
 Porque me candidatei às primárias do LIVRE para as Europeias e para as Legislativas por Aveiro.
 
@@ -311,7 +311,7 @@ Por fim, a Liberdade. Não apenas a liberdade agirmos como queremos, a liberdade
 
 ### Saúde e segurança no trabalho: despesa previsível, compromisso plurianual
 
-*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-saude-e-seguranca-no-trabalho/
+*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal.github.io/intervencoes/2026-11-23-af-saude-e-seguranca-no-trabalho/
 
 Pedido de autorização prévia para um compromisso plurianual de medicina no trabalho e avaliação de riscos: despesa que se repete todos os anos, contratada por três anos e depois aberta à concorrência.
 
@@ -327,7 +327,7 @@ São prestações que são previsíveis e que vamos continuar a ter. Será, em p
 
 ### Piscina e instalações desportivas: regulamentos para usar mais
 
-*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-piscina-e-instalacoes-desportivas/
+*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal.github.io/intervencoes/2026-11-23-af-piscina-e-instalacoes-desportivas/
 
 Um regulamento autónomo para a piscina, pelas suas características técnicas, e um regulamento único para as instalações desportivas, com uso gratuito por grupos não organizados até certa hora, para aproveitar equipamentos subutilizados.
 
@@ -345,7 +345,7 @@ Aqui aconteceu algo de bastante diferente que tem a ver com o Ginásio da Pena: 
 
 ### Cedência de espaços: as isenções estão no Regulamento de Taxas
 
-*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-isencoes-na-cedencia-de-espacos/
+*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal.github.io/intervencoes/2026-11-23-af-isencoes-na-cedencia-de-espacos/
 
 Resposta a uma pergunta sobre cedências gratuitas para fins não comerciais: as isenções não estão no regulamento de cedência, mas no Regulamento de Taxas, que as define, umas a requerimento e outras por natureza.
 
@@ -359,7 +359,7 @@ Muito obrigado, senhor presidente. Sim, respondendo diretamente à questão: sim
 
 ### Feiras e mercados de proximidade
 
-*2026-11-23 · AF · sessão extraordinária* — https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-feiras-e-mercados/
+*2026-11-23 · AF · sessão extraordinária* — https://bernardomvidal.github.io/intervencoes/2026-11-23-af-feiras-e-mercados/
 
 O Regulamento de Feiras e Mercados: proximidade, e a vocação cultural e comunitária dos mercados da freguesia.
 
@@ -379,7 +379,7 @@ RJAL: art. 9.º
 
 ### Cedência de espaços: regras em vez de discricionariedade
 
-*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-cedencia-de-espacos/
+*2026-11-23 · AF · sessão extraordinária de novembro* — https://bernardomvidal.github.io/intervencoes/2026-11-23-af-cedencia-de-espacos/
 
 O Regulamento de Cedência e Utilização de Espaços e Equipamentos: as cedências não eram coordenadas e havia um convite à discricionariedade; agora há regras de pedido, prazos de resposta e remissão para o Regulamento de Taxas.
 
@@ -393,7 +393,7 @@ Com certeza. Este já o apresentei na última assembleia. Na verdade, no fundo, 
 
 ### Ruído temporário: avisar quem vive ao lado
 
-*2026-11-23 · AF · sessão extraordinária* — https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-atividades-ruidosas/
+*2026-11-23 · AF · sessão extraordinária* — https://bernardomvidal.github.io/intervencoes/2026-11-23-af-atividades-ruidosas/
 
 O Regulamento de Atividades Ruidosas de Caráter Temporário: aviso aos residentes a menos de 100 metros com pelo menos cinco dias úteis de antecedência e um formulário de queixas.
 
@@ -413,7 +413,7 @@ RJAL: art. 9.º
 
 ### Um regulamento de taxas próprio
 
-*2026-10-27 · AF · sessão ordinária de outubro (continuação)* — https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-regulamento-de-taxas/
+*2026-10-27 · AF · sessão ordinária de outubro (continuação)* — https://bernardomvidal.github.io/intervencoes/2026-10-27-af-regulamento-de-taxas/
 
 O Regulamento de Taxas da freguesia: revisão no mandato, isenção para pessoas em situação de necessidade e a fundamentação económico-financeira dos valores.
 
@@ -433,7 +433,7 @@ RJAL: art. 9.º
 
 ### Um pacote de regulamentos para a freguesia
 
-*2026-10-27 · AF · sessão ordinária de outubro (continuação)* — https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/
+*2026-10-27 · AF · sessão ordinária de outubro (continuação)* — https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/
 
 Apresentação do pacote de regulamentos: o levantamento das lacunas, a comparação com outras freguesias, a consulta pública e um regulamento próprio para a piscina.
 
@@ -457,7 +457,7 @@ RJAL: art. 9.º, art. 16.º
 
 ### Contratos que obrigam a prestar contas
 
-*2026-07-20 · AF · sessão extraordinária* — https://bernardomvidal-web.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/
+*2026-07-20 · AF · sessão extraordinária* — https://bernardomvidal.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/
 
 Os contratos passam a ter cláusulas que obrigam a relatórios de execução, para que a Assembleia de Freguesia possa acompanhar o que se paga e o que se recebe.
 
@@ -473,7 +473,7 @@ RJAL: art. 9.º
 
 ### Protocolos: conta a atividade na freguesia, não a sede
 
-*2026-04-21 · AF · sessão ordinária de abril (continuação)* — https://bernardomvidal-web.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/
+*2026-04-21 · AF · sessão ordinária de abril (continuação)* — https://bernardomvidal.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/
 
 Um protocolo com contrapartidas não é um subsídio; e, pelo art. 9.º, n.º 1, al. i), do RJAL, o que conta é a entidade desenvolver atividade na freguesia, não onde tem a sede.
 
@@ -493,7 +493,7 @@ RJAL: art. 9.º
 
 ### Compromissos plurianuais: poupar com contratos mais longos
 
-*2026-04-21 · AF · sessão ordinária de abril (continuação)* — https://bernardomvidal-web.github.io/intervencoes/2026-04-21-af-compromissos-plurianuais/
+*2026-04-21 · AF · sessão ordinária de abril (continuação)* — https://bernardomvidal.github.io/intervencoes/2026-04-21-af-compromissos-plurianuais/
 
 Porque é que a Junta pede autorização para contratos plurianuais — continuidade dos serviços e poupanças, como as do concurso dos seguros — e a resposta sobre a escolha das empresas consultadas.
 
@@ -513,7 +513,7 @@ Sabemos que não precisam do nosso voto para aprovar este ponto, mas isso não n
 
 ### Transparência: o que muda na Junta
 
-*2025-12-20 · AF · sessão ordinária de dezembro* — https://bernardomvidal-web.github.io/intervencoes/2025-12-20-af-transparencia/
+*2025-12-20 · AF · sessão ordinária de dezembro* — https://bernardomvidal.github.io/intervencoes/2025-12-20-af-transparencia/
 
 A delegação de competências no presidente e a colegialidade do executivo; atas e minutas publicadas, plano de prevenção de riscos de corrupção, código de conduta, declarações de conflitos de interesses e o fim dos dirigentes em substituição indefinida.
 
@@ -533,7 +533,7 @@ RJAL: art. 17.º, art. 57.º
 
 ### Eleição da Mesa: um aditamento por cautela
 
-*2025-11-24 · AF · sessão extraordinária de novembro de 2025* — https://bernardomvidal-web.github.io/intervencoes/2025-11-24-af-eleicao-da-mesa/
+*2025-11-24 · AF · sessão extraordinária de novembro de 2025* — https://bernardomvidal.github.io/intervencoes/2025-11-24-af-eleicao-da-mesa/
 
 Porque se aditou à ordem do dia a eleição da Mesa: a presidência da Mesa é incompatível com o executivo, e a eleição para a junta de membros da Mesa implicava, por lei, a renúncia.
 
@@ -549,7 +549,7 @@ Portanto, também lá está, vamos estar aqui a discutir isto, e hoje já passa 
 
 ### Discurso de tomada de posse
 
-*2025-10-23 · AF · ato de instalação dos órgãos da freguesia* — https://bernardomvidal-web.github.io/intervencoes/2025-10-23-af-tomada-de-posse/
+*2025-10-23 · AF · ato de instalação dos órgãos da freguesia* — https://bernardomvidal.github.io/intervencoes/2025-10-23-af-tomada-de-posse/
 
 No ato de instalação, pelo LIVRE: uma nota pessoal e os compromissos do mandato — documentação a tempo, atas e gravações públicas, espaço público e lixo, Escolas Vivas, corredores BUS, árvores e uma freguesia inclusiva.
 
@@ -579,7 +579,7 @@ Só assim seremos mais do que esperavam de nós. Viva Arroios, viva a República
 
 ### Autárquicas de 2025: segundo candidato da coligação a Arroios
 
-*2025-10-02 · outro · vídeo de campanha da coligação Viver Lisboa* — https://bernardomvidal-web.github.io/intervencoes/2025-10-02-viver-lisboa-candidato-arroios/
+*2025-10-02 · outro · vídeo de campanha da coligação Viver Lisboa* — https://bernardomvidal.github.io/intervencoes/2025-10-02-viver-lisboa-candidato-arroios/
 
 Vídeo de campanha das eleições autárquicas de 12 de outubro de 2025, como segundo candidato da coligação Viver Lisboa à Freguesia de Arroios, indicado pelo LIVRE.
 
@@ -591,7 +591,7 @@ O vídeo só está disponível no Instagram, na ligação acima. Não há transc
 
 ### XV Congresso: crime de violação e teletrabalho
 
-*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2025-04-12-livre-xv-congresso-violacao-e-teletrabalho/
+*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal.github.io/intervencoes/2025-04-12-livre-xv-congresso-violacao-e-teletrabalho/
 
 Duas emendas ao programa: mudar a natureza do crime de violação exige debate e tem de deixar a decisão nas mãos da vítima, pela experiência de apoio à vítima; e o teletrabalho não é a causa da decadência sindical.
 
@@ -617,7 +617,7 @@ Não é pelo teletrabalho que vai acabar. O sindicalismo está em decadência h�
 
 ### XV Congresso: telemóveis nas escolas — liberdade, contexto e consequência
 
-*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2025-04-12-livre-xv-congresso-telemoveis-nas-escolas/
+*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal.github.io/intervencoes/2025-04-12-livre-xv-congresso-telemoveis-nas-escolas/
 
 Sobre a proibição de telemóveis nas escolas: as escolas e os alunos devem participar na decisão, cada geração tem o seu contexto, e é fácil impor aos miúdos o que os adultos não fazem. Restringir, só no que for necessário e proporcional.
 
@@ -643,7 +643,7 @@ Isso é outra questão e tem de ser resolvida de outra forma. Restringir na medi
 
 ### XV Congresso: a integridade começa em nós
 
-*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2025-04-12-livre-xv-congresso-integridade/
+*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal.github.io/intervencoes/2025-04-12-livre-xv-congresso-integridade/
 
 Depois de dois governos caídos por problemas éticos, não basta anunciar pacotes anticorrupção sem mudar a cultura. O LIVRE tem medidas baseadas em recomendações internacionais e deve liderar pela integridade, primeiro dentro de portas.
 
@@ -661,7 +661,7 @@ Importa promover a integridade, a transparência e a imparcialidade dos decisore
 
 ### XV Congresso: habitação e a função social da propriedade
 
-*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2025-04-12-livre-xv-congresso-habitacao-e-propriedade/
+*2025-04-12 · outro · XV Congresso do LIVRE (1.º dia)* — https://bernardomvidal.github.io/intervencoes/2025-04-12-livre-xv-congresso-habitacao-e-propriedade/
 
 Não é por falta de casas: Portugal tem um dos maiores parques habitacionais por habitante e Arroios, a freguesia mais densa, é onde há mais imóveis devolutos. O problema está em ter elevado a propriedade privada quase a par do direito à vida.
 
@@ -679,7 +679,7 @@ Como é que isto é possível, num sítio com a pressão que existe? É simultan
 
 ### Não nos encostem à parede: apelo à manifestação de 11 de janeiro
 
-*2025-01-10 · outro · vídeo de apelo à manifestação* — https://bernardomvidal-web.github.io/intervencoes/2025-01-10-nao-nos-encostem-a-parede/
+*2025-01-10 · outro · vídeo de apelo à manifestação* — https://bernardomvidal.github.io/intervencoes/2025-01-10-nao-nos-encostem-a-parede/
 
 Apelo, como jurista, à participação na manifestação de 11 de janeiro de 2025, que desceu a Avenida Almirante Reis até ao Martim Moniz, contra o racismo e a xenofobia.
 
@@ -691,7 +691,7 @@ O vídeo só está disponível no Instagram, na ligação acima. Não há transc
 
 ### Como cidadão: a remoção das esplanadas
 
-*2024-06-27 · AF · sessão de 27 de junho de 2024, período de intervenção do público* — https://bernardomvidal-web.github.io/intervencoes/2024-06-27-af-publico-esplanadas/
+*2024-06-27 · AF · sessão de 27 de junho de 2024, período de intervenção do público* — https://bernardomvidal.github.io/intervencoes/2024-06-27-af-publico-esplanadas/
 
 Antes de ser eleito, no período aberto ao público da Assembleia de Freguesia: a remoção das esplanadas como sintoma de uma junta que não conhece as suas competências.
 
@@ -709,7 +709,7 @@ da remoção das esplanadas e da esperança que saiu da pandemia, de termos uma 
 
 ### XIV Congresso: consequência e memória
 
-*2024-05-11 · outro · XIV Congresso do LIVRE (2.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2024-05-11-livre-xiv-congresso-mocoes-consequencia-e-memoria/
+*2024-05-11 · outro · XIV Congresso do LIVRE (2.º dia)* — https://bernardomvidal.github.io/intervencoes/2024-05-11-livre-xiv-congresso-mocoes-consequencia-e-memoria/
 
 Apresentação das moções 18 e 19: que as moções aprovadas em congresso tenham consequência na ação do partido, com acompanhamento anual, e que o LIVRE preserve a sua memória, com registos e um acervo histórico.
 
@@ -733,7 +733,7 @@ Por isso, como diria um conhecido camarada, não foi por falta de aviso. Mas ain
 
 ### XIV Congresso: mais votos, menos representatividade
 
-*2024-05-10 · outro · XIV Congresso do LIVRE (1.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2024-05-10-livre-xiv-congresso-votos-na-assembleia/
+*2024-05-10 · outro · XIV Congresso do LIVRE (1.º dia)* — https://bernardomvidal.github.io/intervencoes/2024-05-10-livre-xiv-congresso-votos-na-assembleia/
 
 Na revisão dos estatutos, sobre quantos votos cada membro tem na eleição da Assembleia do LIVRE: quanto mais votos por eleitor, mais fácil é a grupos concertados controlarem o órgão — uma ilusão de escolha, o contrário do pluralismo.
 
@@ -757,7 +757,7 @@ E já agora, em relação ao Pedro: eu consegui encontrar a Alameda em Lisboa, a
 
 ### Corrupção e imigração: os temas que a esquerda tem de enfrentar
 
-*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal-web.github.io/intervencoes/2023-12-02-livre-primarias-corrupcao-e-imigracao/
+*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal.github.io/intervencoes/2023-12-02-livre-primarias-corrupcao-e-imigracao/
 
 As ideias para a campanha: um Estado forte pede instituições robustas contra a corrupção — planos de prevenção que se cumpram, e não que fiquem no site —; e, na imigração, portas abertas com integração e combate às redes que exploram quem chega.
 
@@ -775,7 +775,7 @@ Nada de controlar a imigração, mas temos de investir em fixar as pessoas aqui 
 
 ### A esquerda não deve ter pudor em falar de corrupção
 
-*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal-web.github.io/intervencoes/2023-12-02-livre-primarias-corrupcao-e-demagogia/
+*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal.github.io/intervencoes/2023-12-02-livre-primarias-corrupcao-e-demagogia/
 
 Como combater a demagogia populista: falar de corrupção e de imigração com propostas, em vez de deixar o tema a quem o explora.
 
@@ -803,7 +803,7 @@ Como é que esta dissociação acontece? Há aqui um problema e tem de ser resol
 
 ### Alterações climáticas: o problema é o sistema
 
-*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal-web.github.io/intervencoes/2023-12-02-livre-primarias-clima-e-sistema/
+*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal.github.io/intervencoes/2023-12-02-livre-primarias-clima-e-sistema/
 
 Fala final no debate: as alterações climáticas são o grande desafio da geração; os movimentos de jovens têm razão em apontar o sistema — subsídios aos combustíveis, multinacionais sem impostos —, e a luta é também por uma mudança social e política.
 
@@ -817,7 +817,7 @@ Desculpa não falar dos professores, Filipe, eu sei que é do teu coração, mas
 
 ### Primárias 2023: apresentação
 
-*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal-web.github.io/intervencoes/2023-12-02-livre-primarias-apresentacao/
+*2023-12-02 · outro · 3.º debate das primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal.github.io/intervencoes/2023-12-02-livre-primarias-apresentacao/
 
 Apresentação no 3.º debate das primárias do LIVRE em Lisboa: jurista, membro do partido desde 2018, coordenador do círculo temático Liberdade e Democracia, candidato às legislativas de 2019 e às autárquicas de 2021 em Arroios.
 
@@ -835,7 +835,7 @@ Como disse, sou jurista; fui, como muita gente da minha geração, interno, esta
 
 ### Vídeo de candidatura às primárias das Legislativas 2024
 
-*2023-12-01 · outro · vídeo de candidatura às primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal-web.github.io/intervencoes/2023-12-livre-candidatura-legislativas/
+*2023-12-01 · outro · vídeo de candidatura às primárias do LIVRE, círculo de Lisboa* — https://bernardomvidal.github.io/intervencoes/2023-12-livre-candidatura-legislativas/
 
 Montagem de imagens com música, sem fala, que acompanhou a candidatura às primárias abertas do LIVRE para as Legislativas de 2024.
 
@@ -847,7 +847,7 @@ Vídeo sem fala (só música), pelo que não tem legendas. O texto da candidatur
 
 ### XII Congresso: transparência democrática no LIVRE
 
-*2022-03-06 · outro · XII Congresso do LIVRE, Coimbra (2.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2022-03-06-livre-xii-congresso-mocao-transparencia/
+*2022-03-06 · outro · XII Congresso do LIVRE, Coimbra (2.º dia)* — https://bernardomvidal.github.io/intervencoes/2022-03-06-livre-xii-congresso-mocao-transparencia/
 
 Apresentação da moção 15: um partido com financiamento público deve gerir o dinheiro de todos de forma transparente — listas de eleitos, contas e declarações de interesses públicas e acessíveis, para lá do que a lei exige.
 
@@ -867,7 +867,7 @@ Queremos que as coisas estejam claras, que sejam facilmente acessíveis e que se
 
 ### XII Congresso: planear em vez de desenrascar
 
-*2022-03-06 · outro · XII Congresso do LIVRE, Coimbra (2.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2022-03-06-livre-xii-congresso-mocao-planeamento/
+*2022-03-06 · outro · XII Congresso do LIVRE, Coimbra (2.º dia)* — https://bernardomvidal.github.io/intervencoes/2022-03-06-livre-xii-congresso-mocao-planeamento/
 
 Apoio à moção 12, «Planear para o futuro»: o LIVRE precisa de metas, responsáveis identificados e uma forma de trabalhar que permita corrigir o rumo quando as coisas correm mal e repetir o que corre bem.
 
@@ -883,7 +883,7 @@ Eu venho aqui só para tentar bater o recorde de intervenções num congresso �
 
 ### XII Congresso: um núcleo do LIVRE na freguesia de Arroios
 
-*2022-03-05 · outro · XII Congresso do LIVRE, Coimbra (1.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2022-03-05-livre-xii-congresso-nucleo-de-arroios/
+*2022-03-05 · outro · XII Congresso do LIVRE, Coimbra (1.º dia)* — https://bernardomvidal.github.io/intervencoes/2022-03-05-livre-xii-congresso-nucleo-de-arroios/
 
 O anúncio do primeiro núcleo de freguesia do LIVRE, em Arroios, onde o partido tem a sua principal força e os melhores resultados.
 
@@ -899,7 +899,7 @@ Olá de novo. Não venho aqui defender o meu sentido de voto — acho que é pú
 
 ### XII Congresso: candidatura à Assembleia do LIVRE
 
-*2022-03-05 · outro · XII Congresso do LIVRE, Coimbra (1.º dia)* — https://bernardomvidal-web.github.io/intervencoes/2022-03-05-livre-xii-congresso-candidatura-assembleia/
+*2022-03-05 · outro · XII Congresso do LIVRE, Coimbra (1.º dia)* — https://bernardomvidal.github.io/intervencoes/2022-03-05-livre-xii-congresso-candidatura-assembleia/
 
 Intervenção de candidato à Assembleia do LIVRE: o partido só pode existir se quiser resolver os problemas das pessoas — seca, incêndios, preços da energia, medo da guerra — e precisa de uma Assembleia forte e ativa, não de senadores.
 
@@ -919,7 +919,7 @@ Por isso, camaradas, votem bem: votem Bernardo, votem B. Viva o LIVRE!
 
 ### Primárias 2021: preparar as assembleias em conjunto
 
-*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-trabalho-colaborativo/
+*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-trabalho-colaborativo/
 
 Um eleito do LIVRE na freguesia tem de trabalhar ligado aos eleitos na Assembleia Municipal e na Câmara, e preparar cada sessão em documentos colaborativos com membros e apoiantes, em vez de chegar, ouvir e fazer um relatório.
 
@@ -939,7 +939,7 @@ O LIVRE tem essa grande vantagem, tem esse princípio de trabalho colaborativo, 
 
 ### Primárias 2021: estar na rua já, a ouvir o que falta
 
-*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-ir-para-a-rua/
+*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-ir-para-a-rua/
 
 Fala final: fazer campanhas diferentes, com eventos longos em cafés, esplanadas e parques a partir de julho, para saber o que falta às pessoas no dia a dia além do que já se ouve nas assembleias de freguesia.
 
@@ -959,7 +959,7 @@ Essas nós já conhecemos. Nós temos de saber mais: queremos saber o que é que
 
 ### Primárias 2021: Arroios e as freguesias vizinhas
 
-*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-freguesias-vizinhas/
+*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-freguesias-vizinhas/
 
 Se o LIVRE eleger só em Arroios, cabe à estrutura local ligar os camaradas das freguesias vizinhas: muitos serviços e problemas são partilhados — as creches, a habitação — e um cidadão de Arroios não vale mais do que um do Areeiro.
 
@@ -977,7 +977,7 @@ Haverá alguns sítios que têm problemas específicos que se calhar Arroios nã
 
 ### Primárias 2021: entreajuda no bairro e participação no dia a dia
 
-*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-entreajuda-e-participacao/
+*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-entreajuda-e-participacao/
 
 Os problemas estruturais não se resolvem na freguesia, mas a Junta pode aliviar os sintomas: criar redes de entreajuda como as que surgiram na pandemia e uma participação que faça parte do dia a dia, não consultas de cinco dias.
 
@@ -999,7 +999,7 @@ Isto não é política de participação. Política de participação é ter a s
 
 ### Primárias 2021: uma coligação só com compromissos na mesa
 
-*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-coligacao/
+*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-coligacao/
 
 Sobre uma eventual coligação com o PS em Lisboa nas autárquicas de 2021: só faz sentido com compromissos em habitação, mobilidade, turismo sustentável e ambiente; para trocar lugares, não interessa.
 
@@ -1015,7 +1015,7 @@ Depende. Não pode haver uma resposta sobre uma coligação sem haver uma propos
 
 ### Primárias 2021: fazer campanha uma pessoa de cada vez
 
-*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-campanha/
+*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-campanha/
 
 Como chegar ao eleitorado em Arroios: a rua, os mercados, falar com as pessoas uma a uma e aproveitar cada ação para as redes — e não esquecer os 50 % que não votam.
 
@@ -1037,7 +1037,7 @@ Essa é sempre aquela questão, não é? Quer dizer, como é que o LIVRE consegu
 
 ### Primárias 2021: as associações não são para a fotografia de campanha
 
-*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-associacoes/
+*2021-06-17 · outro · Debate #15 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-17-livre-debate-primarias-arroios-associacoes/
 
 A presença junto das associações faz-se ao longo do tempo, não nos 30 dias de campanha; o aparecimento de movimentos de vizinhos é já uma falha dos partidos. E a campanha precisa de uma narrativa de inclusão: se o meu vizinho vive melhor, eu vivo melhor.
 
@@ -1061,7 +1061,7 @@ E este tipo de narrativa comum, que une as pessoas e que as faz perceber que, se
 
 ### Primárias 2021: a solidão dos mais velhos em Arroios
 
-*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-seniores/
+*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-seniores/
 
 Num debate das primárias do LIVRE, a partir da experiência de recenseador nos Censos de 2011 e 2021: a população mais velha vive desligada da freguesia, e a Junta tem de sinalizar, acompanhar e criar pontes, porque não sabe onde e como as pessoas vivem.
 
@@ -1079,7 +1079,7 @@ Obrigado, Ana, obrigado a todos os que nos estão a ver e também aqui aos meus 
 
 ### Primárias 2021: os sem-abrigo e o papel da Junta
 
-*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-sem-abrigo/
+*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-sem-abrigo/
 
 A Junta não tem todas as competências nem todos os recursos, mas é a primeira linha dos fregueses: pode apoiar quem já está no terreno, procurar soluções de compromisso e ser o grupo de pressão — o megafone — das preocupações da freguesia.
 
@@ -1103,7 +1103,7 @@ Não é durante um ano que não se poderia ter feito ali, com uma pequena renda,
 
 ### Primárias 2021: estruturas de participação ao nível do bairro
 
-*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-participacao-de-bairro/
+*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-participacao-de-bairro/
 
 O que o LIVRE levaria à Assembleia de Freguesia: Arroios não é homogénea, e criar momentos e representantes de participação em cada bairro permite ouvir os moradores de facto, em vez de um grupo que fala em nome deles.
 
@@ -1123,7 +1123,7 @@ Portanto, acho que é isso que podemos trazer à Assembleia de Freguesia, se for
 
 ### Primárias 2021: menos carros é uma escolha política
 
-*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-mobilidade/
+*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-mobilidade/
 
 A redução do automóvel não é só uma questão técnica: é uma opção política a assumir. Quem não tem carro em Arroios são os idosos, os imigrantes e os estudantes, e quem usa a ciclovia da Almirante Reis são sobretudo os estafetas, que precisam de segurança.
 
@@ -1143,7 +1143,7 @@ Há muita gente que vive na freguesia que não é eleitora, que não vive aqui p
 
 ### Primárias 2021: aulas de português e integração de imigrantes
 
-*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-imigrantes/
+*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-imigrantes/
 
 Celebrar as culturas da freguesia não chega se as festas ficam no Intendente: é preciso aulas de português em horários compatíveis com quem trabalha, abrir as associações aos imigrantes e ir também ao encontro do que eles já fazem.
 
@@ -1163,7 +1163,7 @@ E depois era também a nossa ida às coisas que eles já fazem, seja aos jogos d
 
 ### Primárias 2021: estacionamento, comércio e uma política antiautomóvel
 
-*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal-web.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-estacionamento/
+*2021-06-11 · outro · Debate #5 das primárias autárquicas do LIVRE (Assembleia de Freguesia de Arroios)* — https://bernardomvidal.github.io/intervencoes/2021-06-11-livre-debate-primarias-arroios-estacionamento/
 
 Estacionar no bairro do Mercado de Arroios é difícil há vinte anos, com o dobro dos lugares e o dobro dos carros. Mais lugares não resolvem o problema; as queixas do comércio coincidiram com a pandemia, e a política antiautomóvel também atrai gente ao bairro.
 
@@ -1185,7 +1185,7 @@ Quer dizer, isso também funciona: são fatores de atração que têm por base u
 
 ### Uma candidatura de proximidade, alegria e positividade
 
-*2021-06-05 · outro · vídeo de candidatura às primárias autárquicas do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2021-06-livre-candidatura-arroios/
+*2021-06-05 · outro · vídeo de candidatura às primárias autárquicas do LIVRE* — https://bernardomvidal.github.io/intervencoes/2021-06-livre-candidatura-arroios/
 
 Vídeo de candidatura à Assembleia de Freguesia de Arroios nas primárias do LIVRE de 2021: em vez de grandes visões, quem quero ser enquanto candidato — falar com as pessoas, trazê-las para a política, combater a opacidade e a solidão.
 
@@ -1199,7 +1199,7 @@ Olá, gostava de começar este vídeo de uma maneira um pouco diferente do norma
 
 ### 25 de Abril de 2021: o ativismo dez anos depois dos Indignados
 
-*2021-04-24 · outro · emissão «25 de Abril cada vez mais LIVRE» — abertura da conversa «Ativismo, ontem, hoje e amanhã?», que moderei* — https://bernardomvidal-web.github.io/intervencoes/2021-04-24-livre-25-abril-ativismo/
+*2021-04-24 · outro · emissão «25 de Abril cada vez mais LIVRE» — abertura da conversa «Ativismo, ontem, hoje e amanhã?», que moderei* — https://bernardomvidal.github.io/intervencoes/2021-04-24-livre-25-abril-ativismo/
 
 Abertura de uma conversa sobre o papel do ativismo dez anos depois dos Indignados, do Occupy Wall Street e dos grandes movimentos de rua em Portugal, com ativistas dessa altura e de agora.
 
@@ -1213,7 +1213,7 @@ Bem, olá, boa tarde, bem-vindos a este novo segmento. Nestes 10 anos depois dos
 
 ### Direitos LGBTI são direitos humanos
 
-*2020-06-13 · outro · vídeo do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-06-13-livre-direitos-lgbti/
+*2020-06-13 · outro · vídeo do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-06-13-livre-direitos-lgbti/
 
 No dia da Marcha LGBTI+ de Aveiro, cancelada pela pandemia: os 30 anos da despatologização da homossexualidade e a proibição das «terapias de conversão».
 
@@ -1227,7 +1227,7 @@ Olá. Seria hoje a nossa Marcha LGBTI+, infelizmente cancelada devido à pandemi
 
 ### Covid-19 e turismo: turismo de saúde, sim, mas privado
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid-turismo-de-saude/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid-turismo-de-saude/
 
 Portugal compensa para quem vem dos Estados Unidos fazer tratamentos, mesmo sem baixar preços; o turismo de saúde faz sentido se for oferta privada, sem sobrecarregar o Serviço Nacional de Saúde.
 
@@ -1243,7 +1243,7 @@ Certo. Ainda em relação a isto, porque é sempre bom saber: sou um pouco vicia
 
 ### Covid-19 e turismo: conhecer o país pela natureza
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid-turismo-de-natureza/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid-turismo-de-natureza/
 
 Da experiência em animação turística: o turismo de natureza leva as pessoas para fora dos sítios de sempre, e os próprios portugueses, que vão aos mesmos destinos que os estrangeiros, ainda não conhecem a riqueza natural do país.
 
@@ -1259,7 +1259,7 @@ Eu tenho alguma experiência neste caso, não excessiva: trabalhei muitos anos e
 
 ### Covid-19 e turismo: regular o alojamento local sem o asfixiar
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid-regular-o-alojamento-local/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid-regular-o-alojamento-local/
 
 O alojamento local tem externalidades, sobretudo na habitação e em zonas só para turistas; a resposta é a regulação e o uso misto da cidade, não o agravamento fiscal sucessivo que inviabiliza negócios estáveis.
 
@@ -1285,7 +1285,7 @@ Acho que, dentro da esquerda, é a posição mais equilibrada, a meu ver: é aqu
 
 ### Covid-19 e turismo: quem trabalha no turismo não vai em manadas
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid-quem-trabalha-no-turismo/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid-quem-trabalha-no-turismo/
 
 Mandar os trabalhadores do turismo reinventar-se outra vez ignora quem eles são: equipas de muitas nacionalidades, gente que já se reinventou depois da crise de 2008 e que gosta do que faz. O alojamento local de massas, esse, tem de ser regulado.
 
@@ -1313,7 +1313,7 @@ E agora dizem-lhes: não, agora reinventem-se de novo, o turismo também já nã
 
 ### Covid-19 e turismo: férias mais longas, longe das multidões
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid-ferias-e-confianca/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid-ferias-e-confianca/
 
 O alojamento local pode ganhar com famílias que querem férias isoladas; o LIVRE defende mais dias de férias e um turismo mais demorado. E o trabalho contínuo do Estado no turismo, de governos PS e PSD, merece ser reconhecido.
 
@@ -1333,7 +1333,7 @@ Na questão da confiança, ainda é de saudar esta nova iniciativa do selo Clean
 
 ### Covid-19 e turismo: cooperar mais do que competir
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid-cooperar-mais-do-que-competir/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid-cooperar-mais-do-que-competir/
 
 O alojamento local respondeu às crises abrindo portas a quem precisava; mas o lay-off não chega quando a normalidade está longe e o turismo de massas não volta sem vacina. A saída é cooperar: turismo de natureza, ligações entre operadores, o interior.
 
@@ -1359,7 +1359,7 @@ E aí sim, esse tipo de cooperação, de lançar novos produtos, dos privados ta
 
 ### Covid-19 e turismo: o alojamento local sem rede
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid-alojamento-local-sem-apoios/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid-alojamento-local-sem-apoios/
 
 No alojamento local, trabalhadores e pequenos empresários estão muito próximos: quem só gere as próprias casas não podia descontar para a segurança social e ficou sem apoio, num setor urbano em que a procura caiu com a confiança.
 
@@ -1377,7 +1377,7 @@ Com o abalo que houve na confiança, não existe procura. Por isso, simplesmente
 
 ### A crise da covid-19 no turismo
 
-*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2020-05-01-livre-turismo-covid/
+*2020-05-01 · outro · conversa do LIVRE* — https://bernardomvidal.github.io/intervencoes/2020-05-01-livre-turismo-covid/
 
 Abertura de uma conversa do LIVRE sobre o impacto da pandemia no turismo e no alojamento local: o peso do setor nas exportações, a quebra das reservas e um tecido empresarial feito de microempresas.
 
@@ -1393,7 +1393,7 @@ Olá, bem-vindos. É mais uma conversa do LIVRE desta vez sobre o turismo e o im
 
 ### Entrevista de campanha (Legislativas 2019, Aveiro)
 
-*2019-09-22 · outro · entrevista ao estadistas.pt* — https://bernardomvidal-web.github.io/intervencoes/2019-09-22-entrevista-estadistas/
+*2019-09-22 · outro · entrevista ao estadistas.pt* — https://bernardomvidal.github.io/intervencoes/2019-09-22-entrevista-estadistas/
 
 Entrevista de campanha como candidato do LIVRE pelo círculo de Aveiro: percurso, ser de esquerda e ser europeu, a Ria e as alterações climáticas, a economia e a universidade de Aveiro, controlo da coisa pública, saúde mental, primárias abertas e abstenção.
 
@@ -1489,7 +1489,7 @@ Obrigado.
 
 ### Candidatura às primárias das Europeias
 
-*2019-02-27 · outro · vídeo do LIVRE* — https://bernardomvidal-web.github.io/intervencoes/2019-02-27-livre-europeias/
+*2019-02-27 · outro · vídeo do LIVRE* — https://bernardomvidal.github.io/intervencoes/2019-02-27-livre-europeias/
 
 Candidatos que saem das bases, aproximar representantes e representados na União Europeia, e a revolução verde como oportunidade de emprego.
 
@@ -1810,8 +1810,8 @@ g) A Lei n.º 46/2008, de 27 de agosto, alterada pela Lei n.º 55-A/2010, de 31 
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 
 ### Artigo 4.º (preambular) — Entrada em vigor
 
@@ -1909,7 +1909,7 @@ A presente lei não prejudica o disposto na Lei n.º 56/2012, de 8 de novembro.
 
 #### Ver também
 
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 1.º — Objeto
 
@@ -1964,10 +1964,10 @@ d) O regime jurídico do associativismo autárquico.
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 2.º — Atribuições
 
@@ -2020,7 +2020,7 @@ Constituem atribuições das autarquias locais a promoção e salvaguarda dos in
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ### Artigo 3.º — Competências
 
@@ -2084,8 +2084,8 @@ f) De fiscalização.
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
 
 ### Artigo 4.º — Princípios gerais
 
@@ -2191,7 +2191,7 @@ A prossecução das atribuições e o exercício das competências das autarquia
 
 #### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 
 ### Artigo 6.º — Natureza
 
@@ -2251,8 +2251,8 @@ A prossecução das atribuições e o exercício das competências das autarquia
 
 #### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ### Artigo 7.º — Atribuições da freguesia
 
@@ -2323,8 +2323,8 @@ k) Proteção da comunidade.
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 8.º — Natureza das competências
 
@@ -2382,7 +2382,7 @@ Sem prejuízo das demais competências legais e de acordo com o disposto no arti
 
 #### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 
 ### Artigo 9.º — Competências de apreciação e fiscalização
 
@@ -2711,17 +2711,17 @@ k) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a fregue
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
-- [Protocolos: conta a atividade na freguesia, não a sede](https://bernardomvidal-web.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/)
-- [Contratos que obrigam a prestar contas](https://bernardomvidal-web.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/)
-- [Um pacote de regulamentos para a freguesia](https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
-- [Um regulamento de taxas próprio](https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-regulamento-de-taxas/)
-- [Ruído temporário: avisar quem vive ao lado](https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-atividades-ruidosas/)
-- [Feiras e mercados de proximidade](https://bernardomvidal-web.github.io/intervencoes/2026-11-23-af-feiras-e-mercados/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Protocolos: conta a atividade na freguesia, não a sede](https://bernardomvidal.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/)
+- [Contratos que obrigam a prestar contas](https://bernardomvidal.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/)
+- [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
+- [Um regulamento de taxas próprio](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-regulamento-de-taxas/)
+- [Ruído temporário: avisar quem vive ao lado](https://bernardomvidal.github.io/intervencoes/2026-11-23-af-atividades-ruidosas/)
+- [Feiras e mercados de proximidade](https://bernardomvidal.github.io/intervencoes/2026-11-23-af-feiras-e-mercados/)
 
 ### Artigo 10.º — Competências de funcionamento
 
@@ -2825,9 +2825,9 @@ d) Solicitar e receber informação, através da mesa e a pedido de qualquer mem
 
 #### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ### Artigo 11.º — Sessões ordinárias
 
@@ -2895,9 +2895,9 @@ d) Solicitar e receber informação, através da mesa e a pedido de qualquer mem
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 12.º — Sessões extraordinárias
 
@@ -2970,8 +2970,8 @@ c) De um número de cidadãos eleitores inscritos no recenseamento eleitoral da 
 
 #### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 13.º — Mesa da assembleia de freguesia
 
@@ -3050,10 +3050,10 @@ h) Exercer as demais competências legais.
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 14.º — Competências do presidente e dos secretários
 
@@ -3133,9 +3133,9 @@ j) Exercer as demais competências legais.
 
 #### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ### Artigo 15.º — Natureza das competências
 
@@ -3191,8 +3191,8 @@ Sem prejuízo das demais competências legais e de acordo com o disposto no arti
 
 #### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 16.º — Competências materiais
 
@@ -3482,11 +3482,11 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
-- [Um pacote de regulamentos para a freguesia](https://bernardomvidal-web.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
 
 ### Artigo 17.º — Delegação de competências no presidente da junta de freguesia
 
@@ -3562,11 +3562,11 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 
 #### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
-- [Transparência: o que muda na Junta](https://bernardomvidal-web.github.io/intervencoes/2025-12-20-af-transparencia/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [Transparência: o que muda na Junta](https://bernardomvidal.github.io/intervencoes/2025-12-20-af-transparencia/)
 
 ### Artigo 18.º — Competências do presidente da junta de freguesia
 
@@ -3787,13 +3787,13 @@ e) A arrecadação das receitas, o pagamento das despesas autorizadas e a escrit
 
 #### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ### Artigo 19.º — Competências de funcionamento
 
@@ -3881,8 +3881,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 #### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 20.º — Periodicidade das reuniões
 
@@ -3948,8 +3948,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 #### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ### Artigo 21.º — Convocação das reuniões ordinárias
 
@@ -4005,8 +4005,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 #### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 22.º — Convocação das reuniões extraordinárias
 
@@ -4064,8 +4064,8 @@ e) Gerir os recursos humanos ao serviço da freguesia.
 
 #### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 23.º — Atribuições do município
 
@@ -4353,7 +4353,7 @@ b) Aprovar moções de censura à comissão executiva metropolitana ou ao secret
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 26.º — Competências de funcionamento
 
@@ -5676,7 +5676,7 @@ Os órgãos das autarquias locais são independentes e as suas deliberações s�
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ### Artigo 45.º — Princípio da especialidade
 
@@ -5735,8 +5735,8 @@ Os órgãos das autarquias locais só podem deliberar no quadro da prossecução
 
 #### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ### Artigo 46.º — Sessão
 
@@ -5879,8 +5879,8 @@ A primeira reunião dos órgãos executivos realiza-se no prazo máximo de cinco
 
 #### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 49.º — Sessões e reuniões
 
@@ -5956,10 +5956,10 @@ A primeira reunião dos órgãos executivos realiza-se no prazo máximo de cinco
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ### Artigo 50.º — Objeto das deliberações
 
@@ -6017,8 +6017,8 @@ A primeira reunião dos órgãos executivos realiza-se no prazo máximo de cinco
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ### Artigo 51.º — Convocação ilegal de sessões ou reuniões
 
@@ -6068,9 +6068,9 @@ A ilegalidade resultante da inobservância das disposições sobre convocação 
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 52.º — Período de antes da ordem do dia
 
@@ -6120,8 +6120,8 @@ Em cada sessão ou reunião ordinária dos órgãos das autarquias locais é fix
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ### Artigo 53.º — Ordem do dia
 
@@ -6177,9 +6177,9 @@ b) Oito dias úteis sobre a data da sessão ou reunião, no caso de sessões ou 
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 54.º — Quórum
 
@@ -6247,10 +6247,10 @@ b) Oito dias úteis sobre a data da sessão ou reunião, no caso de sessões ou 
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 55.º — Formas de votação
 
@@ -6334,13 +6334,15 @@ b) Oito dias úteis sobre a data da sessão ou reunião, no caso de sessões ou 
 **4.6** Poderia objetar-se, com a CCDR Centro, que o elenco de impedimentos é taxativo, que só o presidente os declara e que a autodeclaração viola o Código do Procedimento Administrativo. Crê-se que a objeção não procede face à letra do RJAL, que dá relevo a quem «se considere» impedido; procede na medida em que a autodeclaração não pode servir para fugir ao dever de votar ou para quebrar o quórum sem fundamento plausível, caso em que o presidente pode recusá-la e marcar falta se o membro sair. Se o impedido for o presidente, o órgão decide sem ele e o substituto legal preside nesse ponto. A perda de mandato exige mais do que a intervenção ilegal: exige o propósito de vantagem patrimonial.
 
 **4.7** Distinto do impedimento de votar é o de contratar: o Estatuto dos Eleitos Locais veda ao eleito celebrar com a autarquia qualquer contrato, salvo de adesão (artigo 4.º, alínea b), subalínea v), da Lei n.º 29/87, de 30 de junho). A CCDR Norte entendeu que a proibição abrange os membros da assembleia de freguesia, a quem fica vedada a prestação de serviços e a venda de bens à freguesia, e que o contrato os coloca em inelegibilidade superveniente (artigo 7.º, n.º 2, alínea c), da Lei Orgânica n.º 1/2001, de 14 de agosto), causa de perda de mandato (CCDR Norte, Parecer n.º INF_USJAAL_SO_10062/2026, de 18 de agosto de 2026, p. 5).
+
+**4.8** O Pleno da Secção do Contencioso Administrativo do STA uniformizou jurisprudência no sentido de que o sócio e único gerente de uma sociedade empreiteira que seja presidente de junta de freguesia e, por inerência, membro da assembleia municipal «está impedido de celebrar contrato de empreitada entre essa sociedade e este município» (Acórdão do Supremo Tribunal Administrativo (Pleno da Secção do Contencioso Administrativo) n.º 2/2020, de 12 de dezembro de 2019, processo n.º 88/18.8BEPNF, relator José Augusto Araújo Veloso, publicado no Diário da República, 1.ª série, n.º 46, de 5 de março de 2020, decisão). O tribunal situou o conflito na qualidade de membro da assembleia municipal, e não na de presidente da junta, e entendeu que o impedimento opera perante um conflito apenas potencial, sem que seja necessário demonstrar que o eleito podia influenciar a contratação (Ac. do STA n.º 2/2020, cit., ponto 10). Entende-se que a proibição do artigo 4.º, alínea b), subalínea v), do Estatuto dos Eleitos Locais alcança, por esta via, o município de cuja assembleia o presidente da junta faz parte, e não apenas a freguesia.
 *Redigido com assistência de IA; da responsabilidade do autor.*
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ### Artigo 56.º — Publicidade das deliberações
 
@@ -6426,10 +6428,10 @@ f) Na ausência de qualquer órgão de comunicação social regional ou local el
 
 #### Ver também
 
-- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal-web.github.io/temas/delegacao-subdelegacao-distribuicao/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
 
 ### Artigo 56.º-A — Forma de divulgação das deliberações
 
@@ -6556,10 +6558,10 @@ c) O endereço de ligação à Internet onde as deliberações podem ser consult
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal-web.github.io/temas/transparencia-publicidade-e-acesso/)
-- [Transparência: o que muda na Junta](https://bernardomvidal-web.github.io/intervencoes/2025-12-20-af-transparencia/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [Transparência: o que muda na Junta](https://bernardomvidal.github.io/intervencoes/2025-12-20-af-transparencia/)
 
 ### Artigo 58.º — Registo na ata do voto de vencido
 
@@ -6610,7 +6612,7 @@ c) O endereço de ligação à Internet onde as deliberações podem ser consult
 
 #### Ver também
 
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
 
 ### Artigo 59.º — Atos nulos
 
@@ -6682,7 +6684,7 @@ c) As deliberações de qualquer órgão das autarquias locais que determinem ou
 
 #### Ver também
 
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ### Artigo 60.º — Formalidades dos requerimentos de convocação de sessões extraordinárias
 
@@ -6738,7 +6740,7 @@ c) As deliberações de qualquer órgão das autarquias locais que determinem ou
 
 #### Ver também
 
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 61.º — Aprovação especial dos instrumentos previsionais
 
@@ -6803,7 +6805,7 @@ A aprovação das opções do plano e da proposta de orçamento para o ano imedi
 
 #### Ver também
 
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 62.º — Alvarás
 
@@ -9749,8 +9751,8 @@ O presente capítulo estabelece o regime jurídico da delegação de competênci
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 117.º — Prossecução de atribuições e delegação de competências
 
@@ -9807,7 +9809,7 @@ O presente capítulo estabelece o regime jurídico da delegação de competênci
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 118.º — Objetivos
 
@@ -9854,7 +9856,7 @@ A concretização da delegação de competências visa a promoção da coesão t
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 119.º — Intangibilidade das atribuições e âmbito da delegação de competências
 
@@ -9911,7 +9913,7 @@ No respeito pela intangibilidade das atribuições estaduais, autárquicas e int
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 120.º — Contrato
 
@@ -9982,8 +9984,8 @@ No respeito pela intangibilidade das atribuições estaduais, autárquicas e int
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal-web.github.io/temas/invalidade-dos-actos/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 
 ### Artigo 121.º — Princípios gerais
 
@@ -10044,8 +10046,8 @@ f) Necessidade e suficiência dos recursos.
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 122.º — Recursos
 
@@ -10109,8 +10111,8 @@ f) Necessidade e suficiência dos recursos.
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 123.º — Cessação do contrato
 
@@ -10187,8 +10189,8 @@ f) Necessidade e suficiência dos recursos.
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 124.º — Intangibilidade das atribuições e âmbito da delegação de competências
 
@@ -10549,8 +10551,8 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 132.º — Delegação legal
 
@@ -10606,7 +10608,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 133.º — Acordos de execução
 
@@ -10660,7 +10662,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 134.º — Cessação
 
@@ -10710,7 +10712,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 135.º — Igualdade e não discriminação
 
@@ -10766,7 +10768,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 
 ### Artigo 136.º — Período de vigência
 
@@ -10815,8 +10817,8 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 #### Ver também
 
-- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal-web.github.io/temas/delegacao-e-transferencia-de-competencias/)
-- [O regime especial das freguesias de Lisboa](https://bernardomvidal-web.github.io/temas/regime-especial-de-lisboa/)
+- [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
+- [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 
 ### Artigo 137.º — Prazos
 
@@ -10869,9 +10871,9 @@ Salvo disposição em contrário, os prazos previstos na presente lei são cont�
 
 #### Ver também
 
-- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal-web.github.io/temas/lei-169-99-que-sobrevive/)
-- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal-web.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
-- [Prazos no RJAL: contagem e consequências](https://bernardomvidal-web.github.io/temas/prazos-e-contagem/)
+- [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
+- [Órgãos colegiais: o RJAL e o Código do Procedimento Administrativo](https://bernardomvidal.github.io/temas/orgaos-colegiais-rjal-e-cpa/)
+- [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 
 ### Artigo 138.º — Regiões autónomas
 

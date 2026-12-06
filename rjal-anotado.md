@@ -1,7 +1,7 @@
 # RJAL Anotado — Lei n.º 75/2013, de 12 de setembro
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-12-05
+- Gerado em: 2026-12-06
 - Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
@@ -708,6 +708,7 @@ k) Proteção da comunidade.
 
 - [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
 
 ## Artigo 8.º — Natureza das competências
 
@@ -1869,6 +1870,7 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 - [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
 - [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
 - [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
 
 ## Artigo 17.º — Delegação de competências no presidente da junta de freguesia
@@ -8936,6 +8938,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 - [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
 
 ## Artigo 132.º — Delegação legal
 

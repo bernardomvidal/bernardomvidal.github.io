@@ -1,7 +1,7 @@
 # Bernardo Vidal — poder local em aberto — conteúdo integral
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-12-05
+- Gerado em: 2026-12-06
 - Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
@@ -12,6 +12,28 @@
 ---
 
 ## Opinião
+
+### O dinheiro das juntas de Lisboa
+
+*2026-12-05* — https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/
+
+O orçamento municipal de Lisboa para 2027 anuncia 99 milhões para as 24 juntas, mais 8,1 %. O número diz pouco: não se sabe o que inclui, nem quanto cabe a cada freguesia, nem se cobre as competências que a Câmara continua a delegar ano a ano.
+
+A Câmara de Lisboa apresentou em Novembro a proposta de orçamento para 2027: 1.463 milhões de euros, mais 8,8 % do que em 2026. Para as 24 juntas de freguesia anunciou 99 milhões, mais 8,1 %. Lido assim, é uma boa notícia. Lido com as Grandes Opções do Plano na mão, é sobretudo uma pergunta.
+
+A primeira pergunta é o que está dentro dos 99 milhões. Nas Grandes Opções do Plano de 2026, a Câmara inscreveu 87 milhões no programa «Reforma Administrativa», que é a transferência que resulta da lei da reorganização administrativa de Lisboa, e 5,3 milhões nos contratos de delegação de competências da chamada «Nova Geração». Somados, 92,4 milhões. Com mais 8,1 %, dá quase exactamente 99,9 milhões. Se a conta é esta, os 99 milhões são a transferência legal actualizada mais o que resta dos contratos antigos, e nada mais.
+
+Ficam então de fora outras linhas que também vão parar às juntas: a limpeza urbana delegada (perto de 10 milhões em 2026, dos quais quase 2,5 milhões inscritos como dotação «não definida», ou seja, dinheiro que ainda não existia quando o orçamento foi aprovado), as transferências da educação e do apoio social. E fica de fora, ou não, o programa novo de contratos de delegação para 2026-2029, que as mesmas Grandes Opções previam começar em 2027 com 10 milhões. Se estes 10 milhões estivessem dentro dos 99, o aumento não seria de 8,1 %, seria de quase 11 %. A diferença não é pormenor: é a diferença entre um reforço e uma actualização.
+
+A segunda pergunta é quanto cabe a cada freguesia. O número global não diz nada a quem está numa junta e tem de fazer o seu próprio orçamento ao mesmo tempo que a Câmara faz o dela. As freguesias de Lisboa aprovam as suas contas para o ano seguinte sem saber, com segurança, quanto vão receber da Câmara para as competências delegadas, e muitas vezes inscrevem receitas com base no ano anterior e numa promessa. A transparência que se pede aos orçamentos municipais devia começar por aqui: um mapa, por freguesia e por competência, publicado com a proposta.
+
+A terceira é de fundo. A própria Câmara inscreveu nas Grandes Opções a intenção de rever a lei da reforma administrativa de Lisboa, para «melhorar a distribuição de competências» entre a Câmara e as juntas. É uma boa intenção e é o sítio certo para resolver o problema, porque a fronteira entre competências próprias e delegadas em Lisboa está hoje cheia de zonas cinzentas, e cada zona cinzenta é um protocolo, um contrato e uma negociação anual. Mas uma revisão desta lei não se faz entre a Câmara e o Governo. Faz-se com as 24 freguesias à mesa, com números públicos e com uma regra simples: competência que passa para as freguesias passa com o dinheiro que custa, e passa de forma estável.
+
+O orçamento ainda vai à Assembleia Municipal. Era uma boa oportunidade para os deputados municipais pedirem o mapa que falta.
+
+RJAL: art. 7.º, art. 16.º, art. 131.º
+
+*Redigido com assistência de IA; da responsabilidade do autor.*
 
 ### Portugal Confidencial
 
@@ -2325,6 +2347,7 @@ k) Proteção da comunidade.
 
 - [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
 
 ### Artigo 8.º — Natureza das competências
 
@@ -3486,6 +3509,7 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 - [Delegar, subdelegar, distribuir funções: quem decide dentro da freguesia](https://bernardomvidal.github.io/temas/delegacao-subdelegacao-distribuicao/)
 - [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
 - [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
 
 ### Artigo 17.º — Delegação de competências no presidente da junta de freguesia
@@ -10553,6 +10577,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 - [Delegação e transferência de competências entre município e freguesia](https://bernardomvidal.github.io/temas/delegacao-e-transferencia-de-competencias/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
+- [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
 
 ### Artigo 132.º — Delegação legal
 

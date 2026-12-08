@@ -1,7 +1,7 @@
 # RJAL Anotado — Lei n.º 75/2013, de 12 de setembro
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-12-07
+- Gerado em: 2026-12-08
 - Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 

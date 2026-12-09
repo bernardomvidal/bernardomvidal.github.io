@@ -1,7 +1,7 @@
 # Bernardo Vidal — poder local em aberto — conteúdo integral
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-12-08
+- Gerado em: 2026-12-09
 - Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
@@ -11014,6 +11014,847 @@ As áreas metropolitanas previstas no anexo ii cujos territórios não se encont
 **2.5** Poderia objetar-se que o artigo 139.º, ao dizer «incluindo para os efeitos» do regulamento, faria das novas unidades, desde a entrada em vigor da lei, as unidades NUTS 3 para todos os efeitos, incluindo a repartição de fundos. A nomenclatura é, porém, ato da União, e o regulamento reserva à Comissão a sua alteração e fixa o momento a partir do qual os dados a usam, que o legislador nacional não pode antecipar. A objeção vale para os efeitos internos: a organização administrativa e os instrumentos nacionais que remetam para as unidades do artigo 139.º passam a usar a nova divisão desde a entrada em vigor da lei.
 
 **2.6** Entre a lei nacional que reorganize as unidades e a aplicação da nomenclatura alterada há um período em que as estatísticas regionais europeias e os critérios que delas dependam ainda seguem as unidades anteriores. A freguesia situada numa comunidade do anexo III ainda não constituída tem como interlocutor, para as atribuições dessa comunidade, a área metropolitana (artigo 7.º da Lei n.º 24-A/2022). A nova divisão não altera a posição das freguesias, que continuam a ser as unidades administrativas locais que subdividem as NUTS 3 (anot. 1).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+## Lei n.º 56/2012, de 8 de novembro — Reorganização administrativa de Lisboa (artigos anotados)
+
+### Artigo 1.º — Objeto
+
+1 - A presente lei procede à reorganização administrativa de Lisboa, através da definição de um novo mapa da cidade, de um quadro específico das competências próprias dos respetivos órgãos executivos, bem como dos critérios de repartição de recursos entre o município e as freguesias do concelho.
+2 - A reorganização administrativa de Lisboa, a implementar através das medidas definidas na presente lei, obedece a uma estratégia de modernização e de adaptação do modelo de governo da cidade, representa uma concretização do princípio da descentralização administrativa e respeita os princípios da universalidade e da equidade no quadro do relacionamento entre o município e as freguesias do concelho.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 2.º, 3.º e 11.º** — Desenvolvem os princípios anunciados no n.º 2.
+- **Lei n.º 56/2012, de 8 de novembro, art. 4.º** — Medidas pelas quais a reorganização é implementada.
+- **Lei n.º 75/2013, de 12 de setembro (lei preambular), art. 5.º** — Ressalva o disposto na Lei n.º 56/2012.
+- **Lei n.º 50/2018, de 16 de agosto, art. 10.º** — Conta a Lei n.º 56/2012 entre os diplomas que atribuem competências às autarquias.
+- **Lei n.º 11-A/2013, de 28 de janeiro, art. 9.º, n.º 4** — Exclui do âmbito da reorganização geral das freguesias o disposto na Lei n.º 56/2012.
+- **Lei n.º 81/2013, de 6 de dezembro, art. 2.º, n.º 4** — Aplica às freguesias de Lisboa as normas interpretativas sobre a transição das freguesias.
+- **Lei n.º 39/2021, de 24 de junho, art. 29.º** — Revoga a Lei n.º 11-A/2013 e os artigos 4.º a 10.º da Lei n.º 22/2012, sem referir a Lei n.º 56/2012.
+
+#### Anotações
+
+**1. Objeto e lugar no sistema — artigo**
+
+**1.1** O artigo 1.º, n.º 1, dá à lei três objetos: «um novo mapa da cidade», «um quadro específico das competências próprias dos respetivos órgãos executivos» e os «critérios de repartição de recursos entre o município e as freguesias do concelho». Correspondem aos capítulos II (artigos 5.º a 10.º), III (artigos 11.º a 14.º) e IV (artigos 15.º a 17.º). O n.º 2 anuncia os princípios que os artigos 2.º, 3.º e 11.º desenvolvem. O quadro de competências é o dos órgãos executivos, a junta de freguesia (artigo 12.º) e a câmara municipal (artigos 13.º e 14.º); a lei não regula a constituição nem o funcionamento dos órgãos, e a assembleia municipal só intervém nos casos dos artigos 13.º, n.º 2, 14.º, n.º 1, e 16.º, n.º 2.
+
+**1.2** A lei nasceu do Projeto de Lei n.º 120/XII, subscrito por deputados de dois grupos parlamentares, cujo artigo 1.º, n.º 1, dizia que a lei procedia «à extinção das actuais e à criação de novas freguesias no concelho de Lisboa» (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 1.º). A exposição de motivos apresenta a reorganização como «resultado de um processo de âmbito local, com projecção no plano nacional», assente numa proposta discutida e aprovada pelos órgãos do município (Projeto de Lei n.º 120/XII, cit., exposição de motivos), que Gato diz ter sido integrada «quase na íntegra» no projeto (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, p. 19). A redação atual do n.º 1 vem do texto de substituição (Texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentado pelo PSD e pelo PS, Diário da Assembleia da República, II série-A, n.º 185, de 25 de maio de 2012, pp. 2-11, artigo 1.º).
+
+**1.3** Na discussão na generalidade, conjunta com três outros projetos sobre a cidade, os proponentes apresentaram a reforma como resultado da vontade dos órgãos do município e assente em três pilares: competências que as juntas passam a ter «por direito próprio», incluindo as que antes exerciam por delegação, transferência dos recursos humanos e financeiros e reconfiguração do mapa; a oposição criticou a falta de consulta das freguesias (Diário da Assembleia da República, I série, n.º 79, de 2 de março de 2012 (reunião plenária de 1 de março de 2012), pp. 38-46, pp. 38-40, 43 e 46). A assembleia municipal e a câmara municipal emitiram parecer sobre os projetos, ao abrigo da Lei n.º 8/93, de 5 de março (Assembleia Municipal de Lisboa, ofício à Presidente da Assembleia da República, de 4 de maio de 2012, com índice da documentação sobre a emissão de pareceres aos Projetos de Lei n.os 120/XII, 164/XII, 183/XII e 184/XII, p. 2; Câmara Municipal de Lisboa, ofício à Comissão de Ambiente, Ordenamento do Território e Poder Local, de 27 de abril de 2012, sobre os Projetos de Lei n.os 120/XII, 164/XII, 183/XII e 184/XII, p. 1). O texto foi aprovado em votação final global a 1 de junho de 2012, devolvido sem promulgação pelo Presidente da República e reapreciado a 12 de outubro de 2012 (Assembleia da República, página da iniciativa «Projeto de Lei n.º 120/XII/1.ª — Reorganização Administrativa de Lisboa» (tramitação e votações), consultada em 6 de dezembro de 2026) (anot. 2.2 ao artigo 4.º).
+
+**1.4** A lei é contemporânea do regime geral de reorganização do território das freguesias, mas corre à margem dele. A Lei n.º 22/2012, de 30 de maio, classificava Lisboa entre os municípios de nível 1 (artigo 4.º, n.º 3, e anexo I) (Lei n.º 22/2012, de 30 de maio), e a Lei n.º 11-A/2013, de 28 de janeiro, que lhe deu execução, excluiu do seu âmbito o disposto na Lei n.º 56/2012 (artigo 9.º, n.º 4) (Lei n.º 11-A/2013, de 28 de janeiro (revogada pela Lei n.º 39/2021, de 24 de junho)). Gato fala de «dois processos distintos de reorganização administrativa do território», ambos destinados a produzir efeitos nas eleições autárquicas de 2013 (Gato, As freguesias portuguesas depois de 2013, cit., p. 21). O RJAL ressalvou-a no artigo 5.º da lei preambular, e a Lei n.º 50/2018, de 16 de agosto, conta-a entre os diplomas que atribuem competências às autarquias (artigo 10.º). O TCA Sul viu nela «um regime específico para o município de Lisboa» (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco, sumário, II). A articulação com o regime geral das competências é tratada nas anotações ao artigo 5.º da lei preambular do RJAL.
+
+**1.5** Os artigos 1.º a 8.º, 10.º e 11.º conservam a redação original: a Lei n.º 85/2015, de 7 de agosto, alterou os artigos 9.º, 12.º e 17.º (Lei n.º 85/2015, de 7 de agosto, artigo 2.º), e as leis do Orçamento do Estado para 2017, 2018 e 2024 só o artigo 17.º (Lei n.º 42/2016, de 28 de dezembro (Orçamento do Estado para 2017), artigos 63.º e 257.º, artigo 257.º; Lei n.º 114/2017, de 29 de dezembro (Orçamento do Estado para 2018), artigos 80.º e 81.º, artigo 81.º; Lei n.º 82/2023, de 29 de dezembro (Orçamento do Estado para 2024), artigos 55.º e 301.º, artigo 301.º). A Lei n.º 81/2013, de 6 de dezembro, interpretou as leis da reorganização quanto à transição das freguesias e mandou aplicar essa interpretação às freguesias de Lisboa (artigo 2.º, n.º 4) (Lei n.º 81/2013, de 6 de dezembro). A Lei n.º 39/2021, de 24 de junho, regime geral atual das freguesias, revogou a Lei n.º 11-A/2013 e os artigos 4.º a 10.º da Lei n.º 22/2012 (artigo 29.º) e não se refere à Lei n.º 56/2012 (Lei n.º 39/2021, de 24 de junho). Entende-se que o mapa e as competências fixados nesta lei subsistem como regime especial e que a criação de freguesias no concelho, por agregação ou desagregação, segue hoje o regime geral, que não excetua Lisboa.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 2.º — Modernização e adaptação do modelo de governo da cidade de Lisboa
+
+A reorganização administrativa responde a uma exigência de modernização e de adaptação do modelo de governo da cidade de Lisboa, a qual decorre, além do mais, de a cidade ser a capital do Estado e a sede das instituições do Governo do País, bem como do desajustamento da dimensão e da delimitação geográfica das atuais freguesias do concelho.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 1.º, n.º 2, e 3.º** — Estratégia de modernização e princípios que a concretizam.
+- **Lei n.º 56/2012, de 8 de novembro, art. 5.º** — O desajustamento das freguesias é o fundamento do princípio de racionalização do mapa.
+- **Constituição da República Portuguesa, art. 236.º, n.º 3** — Nas grandes áreas urbanas a lei pode estabelecer outras formas de organização territorial autárquica.
+
+#### Anotações
+
+**1. Fundamento da reorganização — artigo**
+
+**1.1** O artigo 2.º enuncia o fundamento da reorganização: «uma exigência de modernização e de adaptação do modelo de governo da cidade», que a lei faz decorrer, «além do mais», de a cidade ser «a capital do Estado e a sede das instituições do Governo do País» e do «desajustamento da dimensão e da delimitação geográfica das atuais freguesias do concelho». Não cria direitos nem deveres. O seu conteúdo é o de um trecho de exposição de motivos trazido para o articulado: o texto já constava, com o mesmo número, do projeto e repete um parágrafo da respetiva exposição de motivos (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 2.º e exposição de motivos).
+
+**1.2** Os dois fundamentos têm peso desigual no resto da lei. O desajustamento das freguesias explica o capítulo II e o princípio do artigo 5.º; a exposição de motivos lembrava que a organização administrativa da cidade se mantinha «inalterada há mais de 50 anos» (Projeto de Lei n.º 120/XII, cit., exposição de motivos). A capitalidade não tem tradução em norma própria: os capítulos III e IV repartem competências e recursos entre o município e as freguesias, sem criar órgãos ou competências específicos de uma capital. A Constituição admite que, nas grandes áreas urbanas, a lei estabeleça «outras formas de organização territorial autárquica» (artigo 236.º, n.º 3, da CRP); a lei não usou essa faculdade e manteve as duas categorias de autarquias, o município e a freguesia.
+
+**1.3** Os tribunais têm usado o artigo como elemento de interpretação das normas de competência. O Tribunal da Relação de Lisboa afirmou que a lei veio «responder a uma exigência de modernização e de adaptação do modelo de governo da cidade» e partiu daí para ler o artigo 12.º como atribuição de novas competências às juntas (Acórdão do Tribunal da Relação de Lisboa (5.ª Secção), de 10 de fevereiro de 2026, processo n.º 2445/25.4Y5LSB.L1-5, relator Susana Maria Godinho Fernandes Cajeira, sumário, II e III). Entende-se que é essa a função do preceito: não é parâmetro autónomo de validade dos atos da câmara ou das juntas, mas indica o fim da lei, a que se recorre quando a letra de uma norma de competência deixa dúvida (anot. 1.4 ao artigo 3.º).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 3.º — Princípio da descentralização administrativa
+
+1 - A reorganização administrativa concretiza, na cidade de Lisboa, os princípios da descentralização administrativa e da subsidiariedade, através de um modelo específico de distribuição de tarefas e responsabilidades entre os órgãos municipais e os órgãos das freguesias, que visa confiar as competências autárquicas ao nível da administração mais bem colocado para as prosseguir com racionalidade, eficácia e proximidade aos cidadãos.
+2 - O modelo de repartição de competências entre a Câmara Municipal de Lisboa e as juntas de freguesia do concelho de Lisboa deve permitir uma melhor afetação de recursos humanos e financeiros, e é configurado em termos flexíveis, de modo a viabilizar, segundo critérios definidos, uma harmonização entre os princípios da descentralização e da subsidiariedade e as exigências de unidade e de eficácia da ação administrativa.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 12.º a 14.º** — Competências próprias das juntas, reserva da câmara e delegação: o modelo de repartição a que o artigo se refere.
+- **Lei n.º 56/2012, de 8 de novembro, art. 11.º, n.º 2, e 15.º, n.º 2** — Desvios à universalidade por exigências de unidade e eficácia; proibição de aumento da despesa pública global.
+- **Constituição da República Portuguesa, art. 6.º, n.º 1, e 237.º, n.º 1** — Subsidiariedade e descentralização na organização do Estado; competências dos órgãos autárquicos reguladas por lei de harmonia com a descentralização.
+- **RJAL, art. 4.º e 112.º** — Princípios gerais do exercício das competências autárquicas e objetivos da descentralização.
+- **Lei n.º 50/2018, de 16 de agosto, art. 39.º, n.os 1, 4 e 5** — Modelo flexível de repartição entre municípios e freguesias e reserva municipal do que é estruturante, com a fórmula do n.º 2.
+
+#### Anotações
+
+**1. Valor jurídico dos princípios — n.º 1**
+
+**1.1** O artigo 3.º, n.º 1, diz que a reorganização «concretiza, na cidade de Lisboa, os princípios da descentralização administrativa e da subsidiariedade», por meio de «um modelo específico de distribuição de tarefas e responsabilidades entre os órgãos municipais e os órgãos das freguesias», que visa confiar as competências ao nível «mais bem colocado para as prosseguir com racionalidade, eficácia e proximidade aos cidadãos». A dúvida é saber se o preceito só descreve o que a lei faz nos artigos 12.º a 14.º ou se dele se retira um critério para decidir questões que esses artigos deixam em aberto.
+
+**1.2** A descentralização e a subsidiariedade são princípios constitucionais da organização do Estado (artigo 6.º, n.º 1, da CRP), e a competência dos órgãos autárquicos é regulada por lei «de harmonia com o princípio da descentralização administrativa» (artigo 237.º, n.º 1, da CRP). O verbo do n.º 1 é «concretiza»: a lei apresenta-se como execução desses princípios, não como fonte deles. O texto vem do projeto (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 3.º), cuja exposição de motivos qualificava as freguesias como «o nível da administração mais bem colocado» para prosseguir as novas competências (Projeto de Lei n.º 120/XII, cit., exposição de motivos). O RJAL, publicado dez meses depois, enuncia os mesmos princípios para todas as autarquias (artigo 4.º do RJAL).
+
+**1.3** A jurisprudência tem dado ao preceito a função de critério de interpretação. A sentença de primeira instância que o TCA Sul transcreveu e confirmou retirou dos princípios da descentralização e da subsidiariedade, «nos quais assentou a reorganização administrativa de Lisboa», uma «prevalência pela realização da transferência a título definitivo», para concluir que a transição do pessoal para as juntas não é temporária (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco). O Tribunal da Relação de Lisboa invocou a estratégia de descentralização e os critérios de racionalidade, eficácia e proximidade para ler o artigo 12.º como transferência, para as juntas, da competência para autorizar e para decidir os processos de contraordenação nas matérias que enumera (Acórdão do Tribunal da Relação de Lisboa (3.ª Secção), de 4 de fevereiro de 2026, processo n.º 6819/24.0Y5LSB.L1-3, relator Sofia Rodrigues, sumário, I e II) (Acórdão do Tribunal da Relação de Lisboa (5.ª Secção), de 10 de fevereiro de 2026, processo n.º 2445/25.4Y5LSB.L1-5, relator Susana Maria Godinho Fernandes Cajeira, sumário, II a VI).
+
+**1.4** Entende-se que o n.º 1 não atribui competências nem é, por si, causa de invalidade de atos da câmara ou das juntas: a competência resulta dos artigos 12.º a 14.º e da lei geral, e os princípios de organização vinculam sobretudo quem reparte as tarefas (anot. 1.5 ao artigo 4.º do RJAL). Vale como elemento teleológico expresso: na dúvida sobre o alcance de uma alínea do artigo 12.º, n.º 1, ou sobre o caráter definitivo de uma transferência, pesa a favor da leitura que deixa a tarefa no nível de proximidade, dentro dos sentidos que a letra comporta (anot. 2.6 ao artigo 112.º do RJAL). Não serve para alargar o elenco do artigo 12.º a matérias que ele não enumera.
+
+**1.5** Poderia objetar-se que, sendo a lei especial e assente na subsidiariedade, toda a dúvida de competência entre a câmara e a junta se resolveria a favor da junta. Crê-se que não. A competência não se presume, o artigo 13.º mantém na câmara competências do artigo 12.º quando indispensáveis à gestão do que é estruturante, e o n.º 2 manda harmonizar a subsidiariedade com «as exigências de unidade e de eficácia da ação administrativa».
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Modelo flexível de repartição — n.º 2**
+
+**2.1** O artigo 3.º, n.º 2, dirige-se ao «modelo de repartição de competências entre a Câmara Municipal de Lisboa e as juntas de freguesia»: deve permitir «uma melhor afetação de recursos humanos e financeiros» e é «configurado em termos flexíveis», de modo a harmonizar, «segundo critérios definidos», a descentralização e a subsidiariedade com «as exigências de unidade e de eficácia da ação administrativa». A dúvida é saber onde estão esses critérios e que margem a flexibilidade deixa aos órgãos do município.
+
+**2.2** A flexibilidade tem na lei três expressões: a reserva, a favor da câmara, das competências do artigo 12.º indispensáveis à gestão direta de espaços, vias ou equipamentos estruturantes ou a missões de interesse geral (artigo 13.º, n.º 1); a delegação de outras competências por acordo, com extensão variável (artigo 14.º, n.os 1 e 3); e os desvios pontuais à universalidade (artigo 11.º, n.º 2). Em todas, a decisão passa pela assembleia municipal ou depende de fundamentação (artigos 13.º, n.º 2, e 14.º, n.os 1 e 3). A «melhor afetação de recursos» liga-se à regra de que a repartição não pode aumentar a despesa pública global (artigo 15.º, n.º 2); o TCA Sul afirmou que o modelo, ao cometer às juntas competências antes prosseguidas pela câmara, «obriga à reafectação de recursos financeiros e humanos» (Ac. do TCA Sul de 7 de junho de 2023, proc. n.º 1165/14.0BELSB, cit., sumário, III).
+
+**2.3** A fórmula passou para o regime geral. A Lei n.º 50/2018, de 16 de agosto, manda que o modelo de repartição entre os municípios e as freguesias permita «uma melhor afetação de recursos humanos e financeiros» e seja «configurado em termos flexíveis», para harmonizar os mesmos princípios com as mesmas exigências (artigo 39.º, n.º 1), e reproduz a reserva municipal do que é estruturante (n.os 4 e 5). Há uma diferença: no regime geral, quando as competências também cabem ao município, o modelo é fixado por contrato interadministrativo; em Lisboa é fixado pela própria lei, e só a reserva e a delegação dependem de atos dos órgãos municipais.
+
+**2.4** Sousa observa que as competências próprias das juntas «também podem ser exercidas por gestão direta da câmara (art.13.º), o que pode originar alguns conflitos de competências» (Sousa, Nuno J. Vasconcelos Albuquerque e, «A atual reforma da administração local», *Revista da Faculdade de Direito da Universidade Lusófona do Porto*, vol. 3, n.º 3, 2013, pp. 79-97, p. 85). Entende-se que a flexibilidade do n.º 2 não é uma cláusula aberta de redistribuição: os «critérios definidos» são os dos artigos 11.º, 13.º e 14.º, e fora deles nem a câmara pode chamar a si uma competência do artigo 12.º, nem a junta exercer competência municipal sem delegação. O alcance da reserva e a sua revisão são matéria do artigo 13.º.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 4.º — Medidas de reorganização administrativa de Lisboa
+
+A reorganização administrativa de Lisboa é implementada através das seguintes medidas:
+a) Definição de um novo mapa administrativo, configurando, na mesma área territorial, 24 freguesias, em área territorial alargada conforme previsto na alínea d);
+b) Atribuição legal de novas competências às juntas de freguesia;
+c) Enquadramento das transferências dos recursos financeiros e humanos indispensáveis para a assunção da responsabilidade pelas novas competências das juntas de freguesia;
+d) A definição do novo mapa administrativo, concretamente a criação da freguesia de Parque das Nações, implica a modificação do limite territorial a norte do concelho, que fica estabelecido a talvegue do rio Trancão e que passa a delimitar os concelhos de Lisboa (a norte) e Loures (a sul).
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 5.º a 10.º, 11.º a 14.º e 15.º a 17.º** — Capítulos que desenvolvem as medidas das alíneas a), b) e c).
+- **Lei n.º 56/2012, de 8 de novembro, art. 7.º, n.º 2, 9.º, n.º 1, alínea x), e n.º 2, e 10.º, n.º 4** — Criação, limites e comissão instaladora da freguesia cuja criação modifica o limite do concelho.
+- **Constituição da República Portuguesa, art. 249.º** — A alteração da área de um município faz-se por lei, precedendo consulta dos órgãos das autarquias abrangidas.
+- **Lei n.º 22/2012, de 30 de maio, art. 17.º, n.º 1** — Alteração de limites entre municípios por proposta destes, mediante acordo, no âmbito da pronúncia da assembleia municipal.
+- **Lei n.º 39/2021, de 24 de junho, art. 28.º** — A transferência de uma freguesia entre municípios rege-se por diploma próprio.
+
+#### Anotações
+
+**1. Medidas de execução da reorganização — corpo, alíneas a) a c)**
+
+**1.1** O artigo 4.º enumera as medidas pelas quais a reorganização «é implementada»: o novo mapa, com 24 freguesias (alínea a)); a «atribuição legal de novas competências às juntas de freguesia» (alínea b)); e o enquadramento das transferências dos recursos «indispensáveis para a assunção da responsabilidade pelas novas competências» (alínea c)). É um preceito de sistematização: cada alínea é desenvolvida num capítulo (artigos 5.º a 10.º, 11.º a 14.º e 15.º a 17.º), e é nesses artigos que estão as normas.
+
+**1.2** A jurisprudência tem-no citado, ainda assim, para qualificar as competências do artigo 12.º. O TCA Sul destacou, de entre as medidas, as das alíneas b) e c), para ligar a atribuição de competências à transferência dos recursos humanos e financeiros (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco, sumário, II), e o Tribunal da Relação de Lisboa viu na alínea b) o «meio primordial» da descentralização operada pela lei (Acórdão do Tribunal da Relação de Lisboa (5.ª Secção), de 10 de fevereiro de 2026, processo n.º 2445/25.4Y5LSB.L1-5, relator Susana Maria Godinho Fernandes Cajeira, sumário, III). A expressão «atribuição legal» contrapõe-se à delegação do artigo 14.º e apoia a qualificação das competências do artigo 12.º como próprias das juntas (anot. 1.3 ao artigo 3.º).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Modificação do limite do concelho — corpo, alínea d)**
+
+**2.1** A alínea d) dispõe que a criação da freguesia de Parque das Nações «implica a modificação do limite territorial a norte do concelho, que fica estabelecido a talvegue do rio Trancão». O projeto mantinha a nova freguesia dentro do «Limite de Concelho» (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 8.º), e o texto de substituição dizia que as 24 freguesias se configuravam «na mesma área territorial» (Texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentado pelo PSD e pelo PS, Diário da Assembleia da República, II série-A, n.º 185, de 25 de maio de 2012, pp. 2-11, artigo 4.º). A alínea d) e o inciso final da alínea a) entraram por proposta de alteração datada da véspera da votação final global (Proposta de alteração ao texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentada por deputados do PSD e do PS, de 31 de maio de 2012) e foram votados em separado, com votos contra de deputados de um dos grupos proponentes (Diário da Assembleia da República, I série, n.º 117, de 2 de junho de 2012 (reunião plenária de 1 de junho de 2012), pp. 64-65). A alínea a) ficou com as duas fórmulas, «na mesma área territorial» e «em área territorial alargada», que só se conciliam lendo a primeira como referida ao concelho antes da modificação.
+
+**2.2** A alteração da área de um município é feita por lei, «precedendo consulta dos órgãos das autarquias abrangidas» (artigo 249.º da CRP). O Presidente da República devolveu o decreto sem promulgação, por dúvidas expressas no Parlamento sobre os limites do artigo 9.º, e pediu que se esclarecessem as dúvidas «em matéria de consulta dos órgãos das autarquias abrangidas» por alterações à sua área (Mensagem do Presidente da República à Assembleia da República, de 24 de julho de 2012, que devolve sem promulgação o Decreto n.º 60/XII, Diário da Assembleia da República, II série-A, n.º 222, de 5 de setembro de 2012, pp. 2-3, n.os 4 e 8). Os proponentes sustentaram que a exigência constitucional é material, de consulta «sobre uma dada solução material», e que os órgãos autárquicos do município vizinho tinham sido ouvidos sobre a mesma delimitação a propósito de outros projetos de lei (Proposta de alteração ao Decreto da Assembleia da República n.º 60/XII, apresentada por deputados do PSD e do PS, de 24 de julho de 2012, pp. 2-3). Na reapreciação, foi dito em plenário que houvera entretanto nova consulta, com parecer negativo da câmara e da assembleia municipal desse município e dos órgãos de uma das freguesias de origem (Diário da Assembleia da República, I série, n.º 11, de 13 de outubro de 2012 (reunião plenária de 12 de outubro de 2012), pp. 41-49, pp. 42-44).
+
+**2.3** No mesmo debate objetou-se que a lei geral então em vigor só admitia a alteração de limites entre municípios «mediante acordo» (artigo 17.º, n.º 1, da Lei n.º 22/2012, de 30 de maio) (Lei n.º 22/2012, de 30 de maio), que faltava (Diário da Assembleia da República, I série, n.º 11, de 13 de outubro de 2012, cit., pp. 42 e 45-46); já na votação final global, um dos subscritores do projeto declarara que aquela lei tinha valor reforçado (DAR, I série, n.º 117, de 2 de junho de 2012, cit., p. 76). O TCA Sul, ao declarar-se incompetente num processo cautelar sobre a reorganização das freguesias de outro concelho, qualificou-a, na fundamentação, como «lei de enquadramento e de valor reforçado» (Acórdão do Tribunal Central Administrativo Sul (2.º Juízo da Secção de Contencioso Administrativo), de 7 de novembro de 2013, processo n.º 10501/13, relatora Cristina dos Santos). Entende-se que, mesmo com essa qualificação, a objeção não procede: aquele artigo regula as propostas que os próprios municípios apresentem no âmbito da pronúncia ali prevista, e não limita o poder da Assembleia da República de alterar por lei a área de municípios, que a Constituição só condiciona à consulta prévia. Não se conhece decisão do Tribunal Constitucional sobre a alínea d).
+
+**2.4** A letra da alínea d) tem duas imprecisões. Diz que o novo limite separa os concelhos de «Lisboa (a norte) e Loures (a sul)», quando o próprio preceito o situa «a norte do concelho» de Lisboa. E fixa o limite no talvegue do rio, ao passo que o artigo 9.º, n.º 1, alínea x), dá à freguesia, a norte, a «margem sul do rio Trancão». O decreto vetado dizia talvegue nas duas normas (Decreto da Assembleia da República n.º 60/XII, Diário da Assembleia da República, II série-A, n.º 205, 1.º suplemento, de 5 de julho de 2012, pp. 3-11, pp. 4 e 8); a proposta apresentada depois do veto alterou só o artigo 9.º (Proposta de alteração ao Decreto n.º 60/XII, cit., pp. 3-6), e a alínea x) foi votada à parte na reapreciação e aprovada com votos contra (Diário da Assembleia da República, I série, n.º 11, de 13 de outubro de 2012, cit., pp. 46-47).
+
+**2.5** A carta anexa à lei não desfaz a dúvida: impressa reduzida, embora indique a escala de 1:5000, não representa o rio Trancão (Lei n.º 56/2012, de 8 de novembro, na redação original, e representação cartográfica anexa (Diário da República, 1.ª série, n.º 216, de 8 de novembro de 2012, pp. 6455-6457 e 6460), p. 6460). Entende-se que prevalece a delimitação do artigo 9.º, por ser a norma que define os limites e ser posterior no processo legislativo, e que nesse ponto vale a descrição verbal da alínea x) (anot. 1.5 ao artigo 9.º).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 5.º — Princípio de racionalização na organização territorial
+
+A reconfiguração do mapa de freguesias do concelho de Lisboa efetua-se de acordo com um princípio de racionalização e de ajustamento da organização territorial, com o objetivo da instituição de freguesias com maior e mais equilibrada dimensão.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 2.º** — O desajustamento da dimensão e da delimitação das freguesias como fundamento da reorganização.
+- **Lei n.º 56/2012, de 8 de novembro, art. 6.º a 9.º** — Fusão, criação e manutenção de freguesias e definição dos limites, que concretizam o princípio.
+- **Constituição da República Portuguesa, art. 164.º, alínea n), e 236.º, n.º 4** — A criação, extinção e modificação de autarquias e a divisão administrativa do território dependem de lei.
+- **Lei n.º 22/2012, de 30 de maio, art. 6.º e 8.º, alínea c)** — Parâmetros de agregação e orientações indicativas de dimensão no regime geral contemporâneo, revogados em 2021.
+- **Lei n.º 39/2021, de 24 de junho, art. 4.º** — Critérios atuais de criação de freguesias.
+
+#### Anotações
+
+**1. Racionalização e dimensão das freguesias — artigo**
+
+**1.1** O artigo 5.º abre o capítulo II e dá o critério da reconfiguração do mapa: «um princípio de racionalização e de ajustamento da organização territorial», com o objetivo de instituir «freguesias com maior e mais equilibrada dimensão». Não fixa limiares de população nem de área. O critério é concretizado diretamente pela lei nos artigos 6.º a 9.º, que fundem, criam e mantêm freguesias e lhes fixam os limites.
+
+**1.2** O texto é o do projeto, cuja exposição de motivos apontava às 53 freguesias então existentes «acentuadas diferenças» de população e de dimensão territorial, com «uma desigual e distinta eficácia e capacidade de resposta aos problemas dos cidadãos» (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, exposição de motivos). O parecer da comissão parlamentar notou que o projeto não aproveitava, por agregação, os limites das freguesias existentes e optava pela «delimitação ex-novo» (Parecer da Comissão de Ambiente, Ordenamento do Território e Poder Local sobre o Projeto de Lei n.º 120/XII/1.ª e nota técnica, de 3 de fevereiro de 2012, Diário da Assembleia da República, II série-A, n.º 119, de 11 de fevereiro de 2012, pp. 2-17, p. 2). Gato regista que a redução de 53 para 24 freguesias foi superior à de qualquer outro município do continente e que a população média por freguesia passou a mais do dobro (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, pp. 25-26).
+
+**1.3** O princípio é próprio desta lei e não coincide com os parâmetros do regime geral contemporâneo. A Lei n.º 22/2012, de 30 de maio, impunha percentagens mínimas de redução do número de freguesias por município (artigo 6.º) e dava, entre as «orientações meramente indicativas», um mínimo de 20 000 e um máximo de 50 000 habitantes por freguesia situada em lugar urbano nos municípios de nível 1 (artigo 8.º, alínea c)) (Lei n.º 22/2012, de 30 de maio). Sousa vê na reorganização de Lisboa a ilustração dos objetivos da reforma geral, por ter permitido «uma melhor racionalização e dimensão das estruturas autárquicas» (Sousa, Nuno J. Vasconcelos Albuquerque e, «A atual reforma da administração local», *Revista da Faculdade de Direito da Universidade Lusófona do Porto*, vol. 3, n.º 3, 2013, pp. 79-97, p. 90). A Lei n.º 39/2021, de 24 de junho, que revogou aqueles parâmetros (artigo 29.º, alínea a)), usa outros critérios para a criação de freguesias (artigo 4.º) (Lei n.º 39/2021, de 24 de junho).
+
+**1.4** Entende-se que o artigo 5.º esgotou o seu efeito normativo com a definição do mapa: dirige-se ao legislador que reconfigurou as freguesias e não dá aos órgãos do município nem aos das freguesias poder para ajustar limites, que só a lei pode alterar (artigos 164.º, alínea n), e 236.º, n.º 4, da CRP), como sucedeu em 2015 (anot. 1.3 ao artigo 9.º). Conserva valor como elemento de interpretação dos artigos 6.º a 9.º.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 6.º — Fusão de freguesias
+
+São fundidas as seguintes freguesias do concelho de Lisboa:
+a) São Francisco Xavier e Santa Maria de Belém;
+b) Campo Grande, São João de Brito e Alvalade;
+c) Alto do Pina e São João de Deus;
+d) São Mamede, São José e Coração de Jesus;
+e) Mártires, Sacramento, São Nicolau, Madalena, Santa Justa, Sé, Santiago, São Cristóvão e São Lourenço, Castelo, Socorro, São Miguel e Santo Estêvão;
+f) Lapa, Santos-o-Velho e Prazeres;
+g) Santo Condestável e Santa Isabel;
+h) Mercês, Santa Catarina, Encarnação e São Paulo;
+i) Anjos, Pena e São Jorge de Arroios;
+j) São Vicente de Fora, Graça e Santa Engrácia;
+k) São Sebastião da Pedreira e Nossa Senhora de Fátima;
+l) São João e Penha de França;
+m) Charneca e Ameixoeira.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 7.º, n.º 1** — Freguesias criadas em resultado da fusão, pela mesma ordem de enumeração.
+- **Lei n.º 56/2012, de 8 de novembro, art. 9.º, 10.º e 18.º, n.º 2** — Limites das novas freguesias, comissões instaladoras e produção de efeitos na sequência das eleições autárquicas.
+- **Lei n.º 81/2013, de 6 de dezembro, art. 2.º, n.os 2 e 4, e 5.º, n.º 1** — Sucessão das novas freguesias nos direitos e obrigações das que cessaram e manutenção das deliberações com eficácia externa; natureza interpretativa.
+- **Lei n.º 11-A/2013, de 28 de janeiro, art. 3.º, n.º 2, e 9.º, n.º 4** — No regime geral, a freguesia agregada tinha a área das agregadas; exclusão da Lei n.º 56/2012 do âmbito desse regime.
+- **Lei n.º 39/2021, de 24 de junho, art. 25.º** — Procedimento especial e transitório de correção das agregações decorrentes das Leis n.os 22/2012 e 11-A/2013.
+
+#### Anotações
+
+**1. Fusão e cessação das freguesias fundidas — corpo**
+
+**1.1** O artigo 6.º funde, em treze grupos, 43 das freguesias então existentes no concelho; as outras dez são mantidas pelo artigo 8.º. A lei não diz que as freguesias fundidas se extinguem, mas é esse o efeito: o artigo 7.º, n.º 1, cria, «em resultado da fusão», treze novas freguesias, e o artigo 10.º, n.º 2, alínea b), trata as fundidas como «freguesias de origem», cujos bens, direitos e obrigações se transferem para a nova. O projeto falava de «extinção das actuais 53 freguesias» e da criação de 24 novas (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 4.º); a distinção entre fusão, criação e manutenção vem do texto de substituição (Texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentado pelo PSD e pelo PS, Diário da Assembleia da República, II série-A, n.º 185, de 25 de maio de 2012, pp. 2-11, artigos 6.º a 8.º).
+
+**1.2** A nova freguesia não tem necessariamente por território a soma dos territórios das fundidas. Os limites são os do artigo 9.º, descritos por arruamentos e não por remissão para os limites anteriores, e o parecer da comissão parlamentar assinalou a opção do projeto pela «delimitação ex-novo» (Parecer da Comissão de Ambiente, Ordenamento do Território e Poder Local sobre o Projeto de Lei n.º 120/XII/1.ª e nota técnica, de 3 de fevereiro de 2012, Diário da Assembleia da República, II série-A, n.º 119, de 11 de fevereiro de 2012, pp. 2-17, p. 2). No regime geral contemporâneo, a circunscrição da freguesia criada por agregação correspondia «à área e aos limites territoriais das freguesias agregadas» (artigo 3.º, n.º 2, da Lei n.º 11-A/2013, de 28 de janeiro) (Lei n.º 11-A/2013, de 28 de janeiro (revogada pela Lei n.º 39/2021, de 24 de junho)). Gato descreve o modelo de Lisboa como de agregação das freguesias existentes e, em alguns casos, de manutenção com alteração dos limites (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, p. 24).
+
+**1.3** A lei não regula a sucessão das novas freguesias nas situações jurídicas das fundidas, para além da discriminação de bens a cargo das comissões instaladoras (artigo 10.º, n.º 2, alínea b)). A Lei n.º 81/2013, de 6 de dezembro, declarou que as novas freguesias sucedem nos direitos e obrigações das freguesias objeto de cessação jurídica, incluindo bens, responsabilidades legais, judiciais e contratuais e saldos, e que a cessação não determina «a caducidade das deliberações com eficácia externa, nomeadamente as de natureza regulamentar» (artigo 2.º, n.º 2). O regime é aplicável às freguesias de Lisboa (n.º 4) e, por ter natureza interpretativa, vale desde a entrada em vigor das normas interpretadas (artigo 5.º, n.º 1) (Lei n.º 81/2013, de 6 de dezembro).
+
+**1.4** A Lei n.º 39/2021, de 24 de junho, criou um procedimento especial e transitório para corrigir a «agregação de freguesias decorrente da Lei n.º 22/2012» e da Lei n.º 11-A/2013 (artigo 25.º, n.º 1) (Lei n.º 39/2021, de 24 de junho). A letra não abrange as fusões do artigo 6.º, que não decorrem daquelas leis: a Lei n.º 11-A/2013 excluíra do seu âmbito o disposto na Lei n.º 56/2012 (artigo 9.º, n.º 4). O anexo da Lei n.º 39/2021, que enumera as freguesias existentes à data da sua publicação (artigo 22.º), inclui as 24 freguesias do concelho, com as denominações do artigo 9.º (Lei n.º 39/2021, de 24 de junho, anexo (Diário da República, 1.ª série, n.º 121, de 24 de junho de 2021, pp. 30-31), pp. 30-31).
+
+**1.5** A Lei n.º 25-A/2025, de 13 de março, que concluiu aquele procedimento, repôs freguesias agregadas pela Lei n.º 11-A/2013 (artigo 1.º, n.º 1), e o seu anexo não contempla freguesias do concelho (Lei n.º 25-A/2025, de 13 de março, artigo 1.º e anexo). Entende-se que a desagregação de uma freguesia criada por esta lei só se pode fazer pelo regime geral da Lei n.º 39/2021 (artigos 2.º a 13.º) ou por lei própria.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 7.º — Criação de freguesias
+
+1 - Em resultado da fusão a que se refere o artigo anterior, são criadas, pela mesma ordem de enumeração, as seguintes freguesias:
+a) Belém;
+b) Alvalade;
+c) Areeiro;
+d) Santo António;
+e) Santa Maria Maior;
+f) Estrela;
+g) Campo de Ourique;
+h) Misericórdia;
+i) Arroios;
+j) São Vicente;
+k) Avenidas Novas;
+l) Penha de França;
+m) Santa Clara.
+2 - É também criada a freguesia de Parque das Nações.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 6.º** — Freguesias fundidas, pela mesma ordem de enumeração.
+- **Lei n.º 56/2012, de 8 de novembro, art. 4.º, alínea d), e 10.º, n.º 4** — A criação da freguesia do n.º 2 modifica o limite do concelho e tem comissão instaladora de composição própria.
+- **Lei n.º 56/2012, de 8 de novembro, art. 10.º, n.os 1 e 5, e 18.º** — Instalação, definição da sede e produção de efeitos na sequência das eleições autárquicas.
+- **Lei n.º 22/2012, de 30 de maio, art. 9.º, n.º 1** — No regime geral contemporâneo, a freguesia agregada podia denominar-se «União das Freguesias».
+- **Lei n.º 39/2021, de 24 de junho, art. 15.º, n.º 4** — Os órgãos das novas freguesias são eleitos nas eleições autárquicas gerais seguintes.
+
+#### Anotações
+
+**1. Criação e denominação das novas freguesias — n.os 1 e 2**
+
+**1.1** O n.º 1 cria treze freguesias «em resultado da fusão», «pela mesma ordem de enumeração» do artigo 6.º: a cada alínea deste corresponde a alínea com a mesma letra do artigo 7.º, n.º 1. O n.º 2 cria ainda a freguesia de Parque das Nações, a única que não resulta de fusão e cuja criação implica a modificação do limite do concelho (artigo 4.º, alínea d)). Com as dez do artigo 8.º, são as 24 freguesias do artigo 9.º, n.º 1.
+
+**1.2** A lei fixa as denominações e não as justifica. Segundo Gato, a designação das novas freguesias foi submetida a consulta pública pelo município antes do processo legislativo, e o modelo final só em parte seguiu as designações mais votadas (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, pp. 24-25). A solução difere da do regime geral contemporâneo, em que a freguesia criada por agregação podia incluir na denominação a expressão «União das Freguesias», seguida das denominações anteriores (artigo 9.º, n.º 1, da Lei n.º 22/2012, de 30 de maio) (Lei n.º 22/2012, de 30 de maio). A lei também não indica a sede das novas freguesias, cuja definição comete às comissões instaladoras (artigo 10.º, n.º 5).
+
+**1.3** A lei entrou em vigor cinco dias depois da publicação, mas os seus efeitos só têm eficácia plena «na sequência das próximas eleições autárquicas» (artigo 18.º, n.os 1 e 2). Daí resulta que, até às eleições, subsistiram as freguesias de origem e os seus órgãos, e que as novas não tiveram órgãos próprios, mas apenas comissões instaladoras nos seis meses finais do mandato (artigo 10.º, n.º 1). A solução corresponde à regra do regime geral, antigo e atual, de que os órgãos das novas freguesias são eleitos nas eleições autárquicas gerais seguintes (artigo 11.º, n.º 3, da Lei n.º 8/93, de 5 de março; artigo 15.º, n.º 4, da Lei n.º 39/2021, de 24 de junho) (Lei n.º 8/93, de 5 de março (revogada pela Lei n.º 22/2012, de 30 de maio)) (Lei n.º 39/2021, de 24 de junho).
+
+**1.4** Crê-se que cada nova freguesia é uma pessoa coletiva distinta das fundidas, como pressupõe a Lei n.º 81/2013, de 6 de dezembro, ao falar da transmissão dos ativos «para as novas entidades» (artigo 2.º, n.º 2, alínea a)) (Lei n.º 81/2013, de 6 de dezembro). A sucessão nas situações jurídicas das freguesias de origem faz-se nos termos descritos na anot. 1.3 ao artigo 6.º.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 8.º — Manutenção de freguesias
+
+Mantêm-se, com redefinição dos seus limites, conforme previsto no artigo seguinte, as freguesias:
+a) Ajuda;
+b) Alcântara;
+c) Benfica;
+d) São Domingos de Benfica;
+e) Marvila;
+f) Beato;
+g) Lumiar;
+h) Carnide;
+i) Olivais (antes Santa Maria dos Olivais);
+j) Campolide.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 9.º** — Limites redefinidos das freguesias mantidas.
+- **Lei n.º 56/2012, de 8 de novembro, art. 10.º, n.os 1 e 2** — As comissões instaladoras e a discriminação de bens só respeitam às novas freguesias do artigo 7.º.
+- **Lei n.º 11-A/2013, de 28 de janeiro, art. 3.º, n.º 3, e 7.º** — No regime geral contemporâneo, a mera alteração de limites não dava lugar a comissão instaladora.
+- **Lei n.º 39/2021, de 24 de junho, art. 19.º** — Critérios orientadores da partilha de bens, direitos e obrigações entre a nova freguesia e as de origem.
+
+#### Anotações
+
+**1. Manutenção com redefinição de limites — corpo**
+
+**1.1** O artigo 8.º mantém dez freguesias «com redefinição dos seus limites», nos termos do artigo 9.º. A alínea i) regista uma mudança de denominação, «Olivais (antes Santa Maria dos Olivais)», a única entre as mantidas. O projeto não tinha preceito equivalente e previa a extinção de todas as freguesias existentes (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 4.º); o artigo vem do texto de substituição (Texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentado pelo PSD e pelo PS, Diário da Assembleia da República, II série-A, n.º 185, de 25 de maio de 2012, pp. 2-11, artigo 8.º). Entende-se que estas freguesias não se extinguem nem são criadas de novo: conservam a personalidade jurídica, os órgãos, o património e os regulamentos, e não têm comissão instaladora, que o artigo 10.º, n.º 1, reserva às «novas freguesias enumeradas no artigo 7.º».
+
+**1.2** A redefinição de limites significa que uma freguesia mantida pode ter perdido ou ganho território. A lei não contém regra sobre os bens, os contratos ou os trabalhadores ligados às parcelas que mudaram de freguesia: o artigo 10.º, n.º 2, alínea b), só prevê a discriminação do que se transfere «para a nova freguesia». No regime geral contemporâneo, a Lei n.º 11-A/2013, de 28 de janeiro, distinguia as freguesias criadas por alteração dos limites territoriais das que foram objeto de «mera alteração dos seus limites territoriais» (artigo 3.º, n.º 3) e só para as primeiras previa comissão instaladora (artigo 7.º) (Lei n.º 11-A/2013, de 28 de janeiro (revogada pela Lei n.º 39/2021, de 24 de junho)).
+
+**1.3** A lei não resolve expressamente a questão. Entende-se que, na falta de norma, a partilha entre freguesias mantidas, ou entre estas e as novas, se faz por acordo, com recurso, por analogia, aos critérios orientadores que o regime geral dá para a repartição de bens, direitos e obrigações: a proporção de eleitores e de área e a localização dos bens (artigo 19.º da Lei n.º 39/2021, de 24 de junho) (Lei n.º 39/2021, de 24 de junho). Não se conhece jurisprudência publicada sobre o ponto.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 9.º — Freguesias no concelho de Lisboa
+
+1 - O concelho de Lisboa passa a ter as seguintes freguesias:
+a) Belém - os seus limites confrontam: a sul - talvegue do rio Tejo; a nascente - Rua de Mécia Mouzinho de Albuquerque, Rua da Junqueira, Rua de Pinto Ferreira, Rua de Alexandre de Sá Pinto, Rua das Amoreiras à Ajuda, Calçada da Ajuda, Rua do General João de Almeida, Calçada do Galvão, limite sul e poente do Cemitério da Ajuda, Estrada de Caselas, Estrada da Cruz, Avenida de Helen Keller, Avenida do Dr. Mário Moutinho, limite poente do Bairro do Caramão da Ajuda, Rua do Francisco Sousa Tavares, Estrada de Queluz; a norte - Autoestrada A 5; a poente - limite de concelho;
+b) Ajuda - os seus limites confrontam: a sul - Rua do General João de Almeida, Calçada da Ajuda, Rua das Amoreiras à Ajuda, Rua de Alexandre de Sá Pinto, Rua da Quinta do Almargem, Rua de Diogo Cão, Rua de D. João de Castro; a nascente - Tapada da Ajuda; a norte - Autoestrada A 5; a poente - Estrada de Queluz, Rua de Francisco Sousa Tavares, limite poente do Bairro do Caramão da Ajuda, Avenida do Dr. Mário Moutinho, Avenida de Helen Keller, Estrada da Cruz, Estrada de Caselas, limite poente do Cemitério da Ajuda, Calçada do Galvão;
+c) Alcântara - os seus limites confrontam: a sul - talvegue do rio Tejo; a nascente - Doca de Alcântara, viaduto de Alcântara, Rua de Cascais, Rua de João de Oliveira Miguéns, Avenida de Ceuta; a norte - Avenida do Engenheiro Duarte Pacheco, Autoestrada A 5; a poente - Tapada da Ajuda, Rua de D. João de Castro, Rua de Diogo Cão, Rua da Quinta do Almargem, Rua de Pinto Ferreira, Rua da Junqueira, Rua de Mécia Mouzinho de Albuquerque;
+d) Benfica - os seus limites confrontam: a sul - Autoestrada A 5; a nascente - Caminho das Pedreiras, Estrada da Serafina, Rua do Tenente-Coronel Ribeiro dos Reis, Avenida do General Norton de Matos; a norte - Avenida Lusíada, Avenida do Marechal Teixeira Rebelo, Avenida dos Condes de Carnide; a poente - limite de concelho;
+e) São Domingos de Benfica - os seus limites confrontam: a sul - Estrada da Serafina, Rua de Francisco Gentil Martins, Eixo Norte-Sul, Praça do General Humberto Delgado, Avenida de Columbano Bordalo Pinheiro, Praça de Espanha, Avenida dos Combatentes, Estrada das Laranjeiras, Avenida das Forças Armadas; a nascente - Avenida dos Combatentes, Azinhaga das Galhardas, Avenida de Rui Nogueira Simões, Rua de António Albino Machado; a norte - Avenida do General Norton de Matos; a poente - Avenida do General Norton de Matos, Rua do Tenente-Coronel Ribeiro dos Reis, Estrada da Serafina;
+f) Alvalade - os seus limites confrontam: a sul - Avenida das Forças Armadas, Avenida da República, Rua de João Villaret, Avenida de São João de Deus; a nascente - limite poente do Parque da Bela Vista; a norte - Avenida do Marechal Craveiro Lopes, Avenida do General Norton de Matos; a poente - Rua de António Albino Machado, Avenida de Rui Nogueira Simões, Azinhaga das Galhardas, Avenida dos Combatentes;
+g) Marvila - os seus limites confrontam: a sul - Parque da Bela Vista, Estrada de Chelas, Rua de Cima de Chelas, Azinhaga do Planeta, Estrada de Marvila, Calçada do Duque de Lafões, linha férrea, Rua do Açúcar, Avenida do Infante D. Henrique, Doca do Poço do Bispo; a nascente - talvegue do rio Tejo; a norte - Avenida do Marechal Gomes da Costa; a poente - limite poente do Parque da Bela Vista;
+h) Areeiro - os seus limites confrontam: a sul - Avenida do Duque d'Ávila, Avenida de Rovisco Pais, Alameda de D. Afonso Henriques, Rua de Cristóvão Falcão, Rotunda das Olaias, Jardim de Tristão da Silva, Rua de Olivença, limite poente da Escola Secundária das Olaias, Avenida de Carlos Pinhão; a nascente - Parque da Bela Vista; a norte - Avenida de São João de Deus, Rua de João Villaret; a poente - Rua de Entrecampos, Campo Pequeno, Rua do Arco do Cego, Rua de Costa Goodolfim, Avenida do Visconde de Valmor, Rua de D. Filipa de Vilhena;
+i) Santo António - os seus limites confrontam: a sul - Rua da Imprensa Nacional, Rua de Marcos Portugal, Rua do Prof. Branco Rodrigues, Rua de Cecílio de Sousa, Rua da Escola Politécnica, Praça do Príncipe Real, Rua de D. Pedro V, Rua das Taipas, Calçada da Glória, Rua dos Condes; a nascente - Rua das Portas de Santo Antão, Calçada do Lavra, Travessa da Cruz do Torel, Rua de Júlio de Andrade, Calçada do Moinho de Vento, Rua de Santo António dos Capuchos, Alameda de Santo António dos Capuchos, Calçada de Santo António, Rua do Dr. Almeida de Amaral, Rua de Ferreira Lapa; a norte - Rua de Andaluz, Largo de Andaluz, Avenida de Fontes Pereira de Melo, Rua de Joaquim António de Aguiar, Avenida do Engenheiro Duarte Pacheco; a poente - Rua das Amoreiras (Rato), Rua de São Bento;
+j) Santa Maria Maior - os seus limites confrontam: a sul - talvegue do rio Tejo; a nascente - Cais da Pedra, Largo dos Caminhos de Ferro, Rua de Teixeira Lopes, Calçada do Forte, Rua dos Remédios (Santo Estêvão), Largo de D. Rosa, Escadinhas do Arco de D. Rosa, Largo do Outeirinho da Amendoeira, Largo do Sequeira, Calçada de São Vicente, Escolas Gerais, Rua das Escolas Gerais, Travessa de São Tomé, Rua de São Tomé, Calçada de Santo André, Rua dos Lagares, Rua das Olarias, Escadinhas das Olarias; a norte - Rua do Benformoso, Travessa do Benformoso, Avenida do Almirante Reis, Rua Nova do Desterro, Rua do Desterro, Rua de São Lázaro, Rua de José Augusto Serrano, Rua do Arco da Graça, Calçada do Garcia, Largo de São Domingos, Escadinhas da Barroca, Beco de São Luís da Pena, Rua das Portas de Santo Antão, Rua dos Condes, Calçada da Glória; a poente - Estação do Rossio, Calçada do Duque, Rua da Misericórdia, Largo do Chiado, Rua de António Maria Cardoso, Rua de Victor Cordon, Calçada do Ferragial, Travessa do Ferragial, Rua do Arsenal, Largo do Corpo Santo;
+k) Estrela - os seus limites confrontam: a sul - talvegue do rio Tejo; a nascente - Avenida de D. Carlos I, Calçada da Estrela, Rua de Correia Garção, Rua de São Bento; a norte - Rua de Santo Amaro, Rua de São Bernardo, Rua de João Anastácio Rosa, Rua de São Jorge, Rua da Estrela, Rua de Saraiva de Carvalho, Rua do Patrocínio, Rua de Santo António à Estrela, Rua de Possidónio da Silva, Rua do Coronel Ribeiro Viana, Praça de São João Bosco, Estrada dos Prazeres, limite poente do Cemitério dos Prazeres; a poente - Avenida de Ceuta, Rua de João de Oliveira Miguéns, Rua de Cascais, Viaduto de Alcântara, Doca de Alcântara;
+l) Campo de Ourique - os seus limites confrontam: a sul - limite poente do Cemitério dos Prazeres, Estrada dos Prazeres, Praça de São João Bosco, Rua do Coronel Ribeiro Viana, Rua de Possidónio da Silva, Rua de Santo António à Estrela, Rua do Patrocínio, Rua de Saraiva de Carvalho, Rua da Estrela, Rua de São Jorge, Rua de João Anastácio Rosa, Rua de São Bernardo, Rua de Santo Amaro; a nascente - Rua de São Bento, Rua das Amoreiras (Rato); a norte - Avenida do Engenheiro Duarte Pacheco; a poente - Avenida de Ceuta;
+m) Misericórdia - os seus limites confrontam: a sul - talvegue do rio Tejo; a nascente - Largo do Corpo Santo, Rua do Arsenal, Travessa do Ferragial, Calçada do Ferragial, Rua de Victor Cordon, Rua de António Maria Cardoso, Rua da Misericórdia, Calçada do Duque, Estação do Rossio; a norte - Rua das Taipas, Rua de D. Pedro V, Praça do Príncipe Real, Rua da Escola Politécnica, Rua de Cecílio de Sousa, Rua do Prof. Branco Rodrigues, Rua de Marcos Portugal, Rua da Imprensa Nacional; a poente - Rua de São Bento, Calçada da Estrela, Rua de Correia Garção, Avenida de D. Carlos I;
+n) Arroios - os seus limites confrontam: a sul - Rua das Portas de São Antão, Escadinhas da Barroca, Largo de São Domingos, Rua do Arco da Graça, Rua de José António Serrano, Rua de S. Lazaro, Rua do Desterro, Rua Nova do Desterro, Travessa do Benformoso, Escadinhas das Olarias, Escadinhas do Monte; a nascente - Rua de Damasceno Monteiro, Rua de Maria da Fonte, Rua de Heliodoro Salgado, Rua da Penha de França, Rua da Cidade de Cardiff, Rua dos Heróis de Quionga, Rua de Edith Cavel, Rua de Carvalho Araújo; a norte - Alameda de D. Afonso Henriques, Avenida de Rovisco Pais, Avenida do Duque de Ávila; a poente - Avenida da República, Avenida de Fontes Pereira de Melo, Largo de Andaluz, Rua de Andaluz, Rua de Ferreira Lapa, Rua do Dr. Almeida de Amaral, Calçada de Santo António, Alameda de Santo António dos Capuchos, Rua de Santo António dos Capuchos, Calçada do Moinho de Vento, Rua de Júlio de Andrade, Calçada do Lavra;
+o) Beato - os seus limites confrontam: a sul/nascente - talvegue do rio Tejo; a norte - Doca do Poço do Bispo, Avenida do Infante D. Henrique, Rua do Açúcar, Linha Férrea, Calçada do Duque de Lafões, Azinhaga do Planeta, Rua de Cima de Chelas, Estrada de Chelas, Avenida de Carlos Pinhão, limite poente da Escola Secundária das Olaias, Rua de Olivença, Jardim de Tristão da Silva, Rotunda das Olaias; a poente - Rotunda das Olaias, Avenida do Marechal Francisco da Costa Gomes, Rotunda 2 Vale de Chelas, Estrada de Chelas, Rua de Gualdim Pais, Largo do Marquês de Nisa, Rua do Bispo de Cochim;
+p) São Vicente - os seus limites confrontam: a sul - Travessa de São Tomé, Rua das Escolas Gerais, Escolas Gerais, Calçada de São Vicente, Largo do Sequeira, Escadinhas do Arco de D. Rosa, Rua dos Remédios (Santo Estêvão), Calçada do Forte, Rua de Teixeira Lopes, Largo dos Caminhos de Ferro, Cais da Pedra; a nascente - talvegue do rio Tejo; a norte - Avenida de Mouzinho de Albuquerque, Avenida do General Roçadas, Rua da Penha de França, Rua de Angelina Vidal; a poente - Rua de Maria da Fonte, Rua de Damasceno Monteiro, Escadinhas do Monte, Rua das Olarias, Rua dos Lagares, Calçada de Santo André, Rua de São Tomé;
+q) Avenidas Novas - os seus limites confrontam: a sul - Rua de Joaquim António de Aguiar, Avenida de Fontes Pereira de Melo, Avenida da República, Avenida do Duque d'Ávila; a nascente - Rua de D. Filipa de Vilhena, Rua de Costa Goodolfim, Rua do Arco do Cego, Campo Pequeno, Rua de Entrecampos, Avenida da República; a norte - Avenida das Forças Armadas; a poente - Estrada das Laranjeiras, Avenida dos Combatentes, Praça de Espanha, Rua do Dr. Júlio Dantas, limite nascente do Parque Ventura Terra, Rua do Marquês de Fronteira, Rua de Artilharia Um;
+r) Penha de França - os seus limites confrontam: a sul - Rua de Angelina Vidal, Rua da Penha de França, Avenida do General Roçadas, Avenida de Mouzinho de Albuquerque; a nascente - talvegue do rio Tejo; a norte - Rua do Bispo de Cochim, Largo do Marquês de Nisa, Rua de Gualdim Pais, Estrada de Chelas, Rotunda 2 Vale de Chelas, Avenida do Marechal Francisco da Costa Gomes, Rotunda das Olaias, Rua de Cristóvão Falcão, Alameda de D. Afonso Henriques; a poente - Rua de Carvalho Araújo, Rua de Edith Cavel, Rua dos Heróis de Quionga, Rua da Cidade de Cardiff, Rua da Penha de França, Rua Heliodoro Salgado;
+s) Lumiar - os seus limites confrontam: a sul - Avenida do General Norton de Matos, Avenida do Marechal Craveiro Lopes; a nascente - Avenida de Santos e Castro (projetada); a norte - Rua B (Alto do Lumiar), Avenida de Nuno Kruz Abecassis, limite sul do Parque Oeste, Azinhaga da Cidade, Estrada da Ameixoeira, Estrada do Desvio, Calçada de Carriche, limite do concelho; a poente - Rua do Rio Zêzere, Azinhaga dos Lameiros, Estrada do Paço do Lumiar, Azinhaga da Torre do Fato;
+t) Carnide - os seus limites confrontam: a sul - Avenida dos Condes de Carnide, Avenida do Marechal Teixeira Rebelo, Avenida Lusíada, Avenida do General Norton de Matos; a nascente - Azinhaga da Torre do Fato, Estrada do Paço do Lumiar, Azinhaga dos Lameiros, Rua do Rio Zêzere; a norte/poente - limite de concelho;
+u) Santa Clara - os seus limites confrontam: a sul - Calçada de Carriche, Estrada do Desvio, Estrada da Ameixoeira, Azinhaga da Cidade, limite sul do Parque Oeste, Avenida de Nuno Kruz Abecassis, Rua B (Alto do Lumiar); a nascente - Avenida de Santos e Castro (projetada); a norte/poente - limite de concelho;
+v) Olivais - os seus limites confrontam: a sul - Avenida do Marechal Craveiro Lopes, Avenida do Marechal Gomes da Costa; a nascente - Avenida do Infante D. Henrique, Praça de José Queirós; a norte - limite de concelho; a poente - Avenida de Santos e Castro (projetada);
+w) Campolide - os seus limites confrontam: a sul - Autoestrada A 5, Avenida do Engenheiro Duarte Pacheco; a nascente - Rua de Artilharia Um, Rua do Marquês de Fronteira, limite nascente do Parque Ventura Terra, Rua do Dr. Júlio Dantas, Praça de Espanha; a norte - Praça de Espanha, Avenida de Columbano Bordalo Pinheiro, Praça do General Humberto Delgado, Eixo Norte-Sul, Rua de Francisco Gentil Martins, Estrada da Serafina; a poente - Estrada da Serafina, Caminho das Pedreiras;
+x) Parque das Nações - os seus limites confrontam: a sul - Avenida do Marechal Gomes da Costa; a nascente - talvegue do rio Tejo; a norte - margem sul do rio Trancão; a poente - Avenida do Infante D. Henrique, Praça de José Queirós, Avenida da Boa Esperança, Rua do 1.º de Maio, Linha de Caminho de Ferro.
+2 - Os limites territoriais referidos no número anterior encontram-se definidos na representação cartográfica, à escala de 1:5000, anexa à presente lei, da qual faz parte integrante.
+
+*Redacção: Lei n.º 85/2015, de 07/08.*
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 4.º, alíneas a) e d)** — Novo mapa administrativo e modificação do limite norte do concelho.
+- **Lei n.º 56/2012, de 8 de novembro, art. 6.º a 8.º** — Freguesias fundidas, criadas e mantidas, cujos limites o artigo define.
+- **Lei n.º 56/2012, de 8 de novembro, art. 12.º** — Competências próprias que cada junta exerce no território assim delimitado.
+- **Constituição da República Portuguesa, art. 236.º, n.º 4** — A divisão administrativa do território é estabelecida por lei.
+- **Lei n.º 85/2015, de 7 de agosto, art. 2.º** — Nova redação das alíneas h), m) e o) do n.º 1.
+- **Lei n.º 39/2021, de 24 de junho, art. 14.º, alínea f)** — No regime geral, a lei que cria freguesias delimita a área com mapa à escala de 1:25 000.
+
+#### Anotações
+
+**1. Limites e representação cartográfica — n.os 1 e 2**
+
+**1.1** O artigo 9.º, n.º 1, enumera as 24 freguesias do concelho e descreve os limites de cada uma por confrontações a sul, a nascente, a norte e a poente, referidas a arruamentos, ao talvegue do rio Tejo e ao limite do concelho. O n.º 2 remete para a representação cartográfica «à escala de 1:5000, anexa à presente lei, da qual faz parte integrante». A lei tem, assim, duas descrições dos mesmos limites, uma verbal e outra gráfica, sem regra de prevalência entre elas. A CCDR Lisboa e Vale do Tejo registou que, com a nova freguesia a norte e o alargamento do limite que confronta com o Tejo a território antes tido por domínio público hídrico, a área do concelho cresceu 15 km² (CCDR Lisboa e Vale do Tejo, Observatório Regional, «InfoData LVT n.º 6 — A Reorganização Administrativa do Território na RLVT», outubro de 2013, p. 19).
+
+**1.2** A génese mostra o peso prático da coincidência das duas. Na reunião plenária de 15 de junho de 2012, os proponentes requereram nova votação do artigo 9.º e do mapa, por erro, e o requerimento acabou retirado das votações (Diário da Assembleia da República, I série, n.º 121, de 16 de junho de 2012 (reunião plenária de 15 de junho de 2012), pp. 31-37). O decreto foi devolvido sem promulgação por dúvidas, expressas no Parlamento, «quanto à fiabilidade do texto aprovado no que diz respeito à definição dos limites de freguesias e do município de Lisboa» (Mensagem do Presidente da República à Assembleia da República, de 24 de julho de 2012, que devolve sem promulgação o Decreto n.º 60/XII, Diário da Assembleia da República, II série-A, n.º 222, de 5 de setembro de 2012, pp. 2-3, n.º 4). Os proponentes reconheceram «um conjunto de incorreções» e apresentaram nova redação de várias alíneas e novo mapa (Proposta de alteração ao Decreto da Assembleia da República n.º 60/XII, apresentada por deputados do PSD e do PS, de 24 de julho de 2012, pp. 1 e 3-6), aprovados na reapreciação numa votação que abrangeu expressamente o mapa (Diário da Assembleia da República, I série, n.º 11, de 13 de outubro de 2012 (reunião plenária de 12 de outubro de 2012), pp. 41-49, p. 47).
+
+**1.3** A Lei n.º 85/2015, de 7 de agosto, deu nova redação às alíneas h), m) e o) do n.º 1 (Lei n.º 85/2015, de 7 de agosto, artigo 2.º). São alterações de pormenor: a confrontação comum entre Areeiro e Beato deixa de referir a Rua do Prof. Mira Fernandes, e a confrontação poente de Misericórdia ganha dois arruamentos (Lei n.º 56/2012, de 8 de novembro, na redação original, e representação cartográfica anexa (Diário da República, 1.ª série, n.º 216, de 8 de novembro de 2012, pp. 6455-6457 e 6460), pp. 6456-6457). A lei não alterou o n.º 2 nem publicou nova carta, e a sua retificação incidiu só sobre o artigo 12.º (Declaração de Retificação n.º 40/2015, de 17 de setembro (Diário da República, 1.ª série, n.º 182, de 17 de setembro de 2015)). A alteração confirma que os limites das freguesias só se modificam por lei (artigo 236.º, n.º 4, da CRP) e que nem os órgãos do município nem os das freguesias os podem ajustar por acordo ou por deliberação.
+
+**1.4** O projeto previa a escala de 1:500 (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 8.º, n.º 2); a de 1:5000 vem do texto de substituição (Texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentado pelo PSD e pelo PS, Diário da Assembleia da República, II série-A, n.º 185, de 25 de maio de 2012, pp. 2-11, artigo 9.º, n.º 2). A carta publicada no Diário da República é uma «Proposta de Limites Administrativos» dos serviços municipais, com a escala de 1:5000 indicada no cartucho, mas reproduzida reduzida em meia página; numera as 24 freguesias e não representa o rio Trancão (Lei n.º 56/2012 (redação original e carta anexa), cit., p. 6460). O mesmo se passa no mapa que acompanhou a proposta de alteração ao decreto vetado, que indica a escala de 1:10 000 (Mapa relativo à proposta de alteração ao Decreto da Assembleia da República n.º 60/XII, publicado na página da iniciativa do Projeto de Lei n.º 120/XII). O regime geral atual pede um mapa à escala de 1:25 000 (artigo 14.º, alínea f), da Lei n.º 39/2021, de 24 de junho) (Lei n.º 39/2021, de 24 de junho).
+
+**1.5** A lei não resolve expressamente a divergência que possa haver entre a descrição verbal e a carta. Entende-se que as duas se leem em conjunto, por a carta ser parte integrante da lei (n.º 2). Crê-se, porém, que a carta publicada, pela redução, só decide divergências de traçado visíveis nela, e que no mais vale a descrição verbal, que identifica cada linha de limite; onde uma alínea foi alterada depois da publicação da carta, como em 2015, prevalece a redação nova, por ser lei posterior. A descrição do artigo 9.º prevalece também sobre a alínea d) do artigo 4.º quanto ao limite norte do concelho (anot. 2.5 ao artigo 4.º).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 10.º — Instalação de novas freguesias
+
+1 - A fim de promover as ações necessárias à instalação dos órgãos autárquicos das novas freguesias enumeradas no artigo 7.º, serão nomeadas comissões instaladoras, que funcionarão no período de seis meses que antecede o termo do mandato autárquico em curso.
+2 - Para efeitos do número anterior são instituídas as comissões instaladoras das novas freguesias às quais caberá:
+a) Preparar a realização das eleições autárquicas;
+b) Executar todos os demais atos preparatórios estritamente necessários ao funcionamento da discriminação dos bens, universalidades, direitos e obrigações da freguesia ou freguesias de origem a transferir para a nova freguesia.
+3 - Nas freguesias resultantes da fusão de freguesias já existentes, as comissões instaladoras, nomeadas pela câmara municipal, são compostas pelos presidentes das juntas de freguesia fundidas e por um representante da Assembleia Municipal de Lisboa, indicado pelo plenário.
+4 - A comissão instaladora da nova freguesia do Parque das Nações, nomeada pela Câmara Municipal de Lisboa, será composta por um representante da Câmara Municipal de Lisboa, por um representante da Assembleia Municipal de Lisboa indicado pelo plenário, por um representante da Câmara Municipal de Loures, por um representante da Assembleia Municipal de Loures indicado pelo plenário, por um representante das juntas de freguesia de origem, por um representante das assembleias de freguesia de origem e por cidadãos eleitores da área da nova freguesia em número superior aos restantes elementos.
+5 - Às comissões instaladoras cabe, também, a definição do local da sede da freguesia.
+
+#### Antecedentes
+
+- **Artigo 9.º da Lei n.º 8/93, de 5 de março** — Modelo dos n.os 1 e 2: mesma duração de seis meses e mesmas tarefas. A comissão era nomeada pela câmara municipal e integrava maioritariamente cidadãos eleitores da área da nova freguesia. Foi revogada pela Lei n.º 22/2012, de 30 de maio, antes da publicação desta lei.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 7.º e 8.º** — Só as novas freguesias do artigo 7.º têm comissão instaladora; as do artigo 8.º mantêm os seus órgãos.
+- **Lei n.º 56/2012, de 8 de novembro, art. 18.º** — Entrada em vigor antecipada para preparar a instalação; eficácia plena na sequência das eleições autárquicas.
+- **Lei n.º 81/2013, de 6 de dezembro, art. 2.º, n.os 1, 2 e 4** — Continuidade dos titulares dos órgãos até à instalação dos eleitos e sucessão das novas freguesias, aplicáveis a Lisboa.
+- **Lei n.º 11-A/2013, de 28 de janeiro, art. 5.º e 7.º** — No regime geral contemporâneo: sede deliberada pela assembleia de freguesia; comissão instaladora só nas freguesias criadas por alteração de limites, por quatro meses.
+- **Lei n.º 39/2021, de 24 de junho, art. 14.º, alínea a), e 17.º a 19.º** — Regime geral atual da comissão instaladora: composição, administração da nova freguesia e partilha de bens.
+
+#### Anotações
+
+**1. Natureza e período de funcionamento das comissões — n.º 1**
+
+**1.1** O n.º 1 manda nomear comissões instaladoras para as «novas freguesias enumeradas no artigo 7.º», que funcionam «no período de seis meses que antecede o termo do mandato autárquico em curso». Ficam de fora as dez freguesias mantidas pelo artigo 8.º, cujos órgãos continuam. A dúvida é saber o que são estas comissões: órgãos provisórios das novas freguesias, com poderes de administração, ou estruturas preparatórias sem competência sobre a gestão corrente.
+
+**1.2** Os n.os 1 e 2 reproduzem quase à letra o artigo 9.º, n.os 1 e 2, da Lei n.º 8/93, de 5 de março, incluindo a fórmula «ao funcionamento da discriminação dos bens» (Lei n.º 8/93, de 5 de março (revogada pela Lei n.º 22/2012, de 30 de maio)). Essa lei era o regime geral de criação de freguesias quando o projeto foi apreciado em comissão (Parecer da Comissão de Ambiente, Ordenamento do Território e Poder Local sobre o Projeto de Lei n.º 120/XII/1.ª e nota técnica, de 3 de fevereiro de 2012, Diário da Assembleia da República, II série-A, n.º 119, de 11 de fevereiro de 2012, pp. 2-17, pp. 2-3), e foi revogada pela Lei n.º 22/2012, de 30 de maio (artigo 21.º), antes da votação final global (Lei n.º 22/2012, de 30 de maio). O projeto limitava-se a instituir as comissões e a dar-lhes a definição da sede (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 9.º); a finalidade e as tarefas vêm do texto de substituição (Texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentado pelo PSD e pelo PS, Diário da Assembleia da República, II série-A, n.º 185, de 25 de maio de 2012, pp. 2-11, artigo 10.º). Revogada a Lei n.º 8/93, o artigo 10.º ficou sem regime geral de apoio para o que não regula.
+
+**1.3** As comissões funcionam enquanto dura o mandato dos órgãos das freguesias de origem, que a lei não faz cessar: os seus efeitos só têm «eficácia plena» na sequência das eleições (artigo 18.º, n.º 2). A Lei n.º 81/2013, de 6 de dezembro, veio declarar que, depois das eleições e até à instalação dos órgãos eleitos, os titulares dos órgãos se mantêm em funções, atuando «em nome e por conta» das novas freguesias (artigo 2.º, n.os 1, alínea a), e 4) (Lei n.º 81/2013, de 6 de dezembro). É diferente a solução do regime geral atual, em que a administração da nova freguesia «é atribuída a uma comissão instaladora» enquanto não houver órgãos eleitos e os serviços passam a ser por ela dirigidos (artigos 17.º, n.º 1, e 18.º, n.º 1, da Lei n.º 39/2021, de 24 de junho) (Lei n.º 39/2021, de 24 de junho).
+
+**1.4** Entende-se que a comissão instaladora do artigo 10.º não é órgão de administração da nova freguesia nem substitui os órgãos das freguesias de origem. Coexiste com eles durante seis meses e tem só as tarefas dos n.os 2 e 5. A gestão corrente, a execução dos orçamentos e a prática de atos com eficácia externa continuam, nesse período, a caber às juntas e às assembleias das freguesias de origem.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Tarefas das comissões e definição da sede — n.os 2 e 5**
+
+**2.1** Às comissões cabe preparar a realização das eleições autárquicas (artigo 10.º, n.º 2, alínea a)), executar «todos os demais atos preparatórios estritamente necessários» à discriminação dos bens, universalidades, direitos e obrigações a transferir das freguesias de origem para a nova (alínea b)) e «a definição do local da sede da freguesia» (n.º 5). A dúvida é saber se o elenco é taxativo e que valor têm os atos da comissão, em especial o inventário e a escolha da sede.
+
+**2.2** A letra aponta para a taxatividade: os atos da alínea b) são os «estritamente necessários», e o n.º 5 acrescenta uma competência com o advérbio «também», o que seria inútil se a comissão tivesse poderes gerais. A lei não concretiza em que consiste a preparação das eleições. A discriminação dos bens é um inventário: identifica o que passa para a nova freguesia, mas a transmissão opera por força da lei. A Lei n.º 81/2013 declarou que as novas freguesias sucedem nos direitos e obrigações das de origem e que ela própria constitui «título jurídico bastante para o registo de propriedade a favor das novas freguesias» (artigo 2.º, n.os 2, alínea a), e 4) (Lei n.º 81/2013, cit.).
+
+**2.3** A definição da sede pela comissão instaladora é uma particularidade desta lei. No regime geral contemporâneo, a localização da sede das freguesias criadas por agregação era deliberada pela assembleia de freguesia nos 90 dias seguintes à instalação dos órgãos eleitos (artigo 5.º, n.º 1, da Lei n.º 11-A/2013, de 28 de janeiro) (Lei n.º 11-A/2013, de 28 de janeiro (revogada pela Lei n.º 39/2021, de 24 de junho)); na Lei n.º 8/93, a sede constava da própria lei de criação (artigo 8.º, alínea a)) (Lei n.º 8/93, cit.). A lei não diz se a sede definida pela comissão pode ser alterada depois, nem por que órgão. Entende-se que pode, por decisão dos órgãos eleitos: a comissão cessa com a instalação destes, e a sede não é elemento fixado na lei.
+
+**2.4** Entende-se que a comissão não pode praticar atos que excedam as tarefas dos n.os 2 e 5: não aprova orçamentos nem regulamentos, não contrata pessoal e não vincula a futura freguesia perante terceiros para além do necessário à instalação. Crê-se que os atos que as excedam não vinculam a nova freguesia, salvo se os órgãos eleitos os assumirem. Não se conhece jurisprudência publicada sobre os atos das comissões instaladoras previstas neste artigo.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**3. Composição e nomeação — n.os 3 e 4**
+
+**3.1** As comissões são nomeadas pela câmara municipal (artigo 10.º, n.os 3 e 4). Nas freguesias resultantes de fusão, compõem-se dos presidentes das juntas das freguesias fundidas e de um representante da assembleia municipal, «indicado pelo plenário» (n.º 3). Na freguesia de Parque das Nações, a comissão integra um representante da câmara e outro da assembleia municipal de cada um dos dois municípios, um representante das juntas e outro das assembleias de freguesia de origem e cidadãos eleitores da área da nova freguesia «em número superior aos restantes elementos» (n.º 4).
+
+**3.2** A Lei n.º 8/93 mandava integrar na comissão, «maioritariamente», cidadãos eleitores da área da nova freguesia, designados tendo em conta os resultados das últimas eleições para a assembleia de freguesia de origem, além de membros dos órgãos do município e da freguesia de origem (artigo 9.º, n.os 3 e 4) (Lei n.º 8/93, cit.). O parecer da comissão parlamentar notou que o projeto eliminava «a integração maioritária de cidadãos eleitores» e a participação de membros dos órgãos deliberativos das freguesias de origem (Parecer da comissão parlamentar sobre o Projeto de Lei n.º 120/XII, cit., p. 3). O texto final só repôs a maioria de cidadãos eleitores na freguesia que não resulta de fusão (n.º 4); os representantes dos órgãos do município vizinho foram acrescentados na véspera da votação final global, com a modificação do limite do concelho (Proposta de alteração ao texto de substituição do Projeto de Lei n.º 120/XII/1.ª, apresentada por deputados do PSD e do PS, de 31 de maio de 2012, artigo 10.º).
+
+**3.3** Nas freguesias resultantes de fusão, a composição é fixada pela lei: a câmara nomeia, mas não escolhe os presidentes de junta, que integram a comissão por inerência, e o representante da assembleia municipal é indicado por esta. Entende-se que a nomeação é, nessa parte, um ato vinculado. No n.º 4, a lei não diz quem indica os cidadãos eleitores nem por que critério; o regime geral atual manda que sejam indicados pelos órgãos deliberativos das freguesias, «tendo em conta o resultado das últimas eleições autárquicas» (artigo 17.º, n.º 3, alínea c), da Lei n.º 39/2021) (Lei n.º 39/2021, cit.). Sousa vê na nomeação das comissões pela câmara um sinal do papel central que a reforma deu ao município perante as freguesias (Sousa, Nuno J. Vasconcelos Albuquerque e, «A atual reforma da administração local», *Revista da Faculdade de Direito da Universidade Lusófona do Porto*, vol. 3, n.º 3, 2013, pp. 79-97, p. 93).
+
+**3.4** O artigo 10.º esgotou os seus efeitos com a instalação dos órgãos eleitos em 2013. Conserva interesse como termo de comparação com o regime geral atual, que fixa a composição das comissões instaladoras, com os presidentes das juntas de origem, um representante de cada força representada nas assembleias de freguesia de origem e cidadãos eleitores (artigo 17.º, n.os 2 e 3, da Lei n.º 39/2021), e comete à lei que cria a freguesia a definição dessa composição (artigo 14.º, alínea a)).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 11.º — Universalidade e equidade
+
+1 - A atribuição legal e a delegação de competências nas juntas de freguesia observam os princípios da universalidade e da equidade, de modo a que, em regra, todas as freguesias do concelho de Lisboa beneficiem das mesmas competências e, em termos proporcionais, de recursos equivalentes.
+2 - O disposto no número anterior não exclui desvios pontuais impostos por exigências de unidade e de eficácia da ação administrativa, segundo critérios definidos na presente lei.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 1.º, n.º 2, e 3.º, n.º 2** — Universalidade e equidade no relacionamento entre o município e as freguesias; exigências de unidade e de eficácia da ação administrativa.
+- **Lei n.º 56/2012, de 8 de novembro, art. 12.º, 13.º e 14.º, n.º 3** — Competências iguais para todas as juntas; reserva da câmara; propostas de delegação a todas as juntas, com extensão variável fundamentada.
+- **Lei n.º 56/2012, de 8 de novembro, art. 15.º e 17.º** — Recursos que acompanham as competências e montantes fixados por freguesia.
+- **RJAL, art. 121.º** — Igualdade e não discriminação nos contratos de delegação.
+- **Lei n.º 50/2018, de 16 de agosto, art. 29.º, n.º 3, 38.º, n.º 3, e 39.º, n.os 2 e 3** — Universalidade e equidade na delegação e na transferência para as freguesias; diferenciação e derrogações no regime geral.
+- **Decreto-Lei n.º 57/2019, de 30 de abril, art. 4.º** — Caráter universal das transferências, diferenciadas em função da natureza e dimensão das freguesias.
+
+#### Anotações
+
+**1. Universalidade e equidade como regra — n.º 1**
+
+**1.1** O n.º 1 submete aos princípios da universalidade e da equidade a «atribuição legal» e a «delegação de competências nas juntas de freguesia», «de modo a que, em regra, todas as freguesias do concelho de Lisboa beneficiem das mesmas competências e, em termos proporcionais, de recursos equivalentes». A dúvida é saber a quem se dirige: só ao legislador que atribuiu as competências do artigo 12.º, ou também aos órgãos do município quando delegam e repartem recursos, e, neste caso, com que consequência.
+
+**1.2** Quanto à atribuição legal, a universalidade está cumprida pela própria lei: o artigo 12.º dá as mesmas competências a todas as juntas do concelho, e o artigo 17.º fixa os recursos de cada uma. Quanto à delegação, a regra concretiza-se no artigo 14.º, n.º 3: a câmara «deve apresentar propostas de delegação a todas as juntas de freguesia do concelho», podendo a extensão das competências delegadas variar, fundamentadamente, «em função das especificidades de cada caso». A equidade é proporcional e não aritmética: a lei fala de recursos «equivalentes» «em termos proporcionais», e os montantes do artigo 17.º, n.º 1, diferem de freguesia para freguesia.
+
+**1.3** O texto já constava do projeto (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 10.º). A Associação Nacional de Freguesias, ouvida no processo legislativo, perguntou qual o âmbito dessa universalidade e criticou que o projeto não contivesse «a fórmula, a equação, a base de cálculo» dos valores a transferir, «tendo sempre presente o princípio da equidade» (Associação Nacional de Freguesias, Parecer sobre o Projeto de Lei n.º 120/XII/1.ª, «Reorganização Administrativa de Lisboa», de 2 de fevereiro de 2012, pp. 1 e 5). A fórmula do n.º 1 passou depois, quase sem alterações, para o regime geral da delegação e da transferência de competências para as freguesias (artigos 29.º, n.º 3, e 39.º, n.º 2, da Lei n.º 50/2018, de 16 de agosto).
+
+**1.4** Entende-se que o n.º 1 vincula a câmara e a assembleia municipal nas decisões de delegação e de repartição de recursos que delas dependam, com o alcance que a anot. 1.5 ao artigo 121.º do RJAL dá à igualdade entre freguesias: a proposta de delegação é feita a todas, as diferenças de extensão ou de meios assentam em critérios objetivos e fundamentados, e nenhuma junta é obrigada a aceitar. A deliberação que exclua uma junta, ou lhe proponha menos, sem fundamento é anulável, nos termos da anot. 1.7 ao artigo 121.º do RJAL. O princípio não dá a uma junta direito a recursos superiores aos que o artigo 17.º lhe fixa.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Desvios pontuais — n.º 2**
+
+**2.1** O artigo 11.º, n.º 2, admite «desvios pontuais impostos por exigências de unidade e de eficácia da ação administrativa, segundo critérios definidos na presente lei». A dúvida é saber quais são esses critérios, uma vez que nenhum artigo se apresenta como a sua definição.
+
+**2.2** Dois preceitos preenchem a remissão. O artigo 13.º, n.º 1, mantém na câmara as competências do artigo 12.º indispensáveis à gestão direta de espaços, vias ou equipamentos «de natureza estruturante para a cidade» ou à execução de missões de interesse geral, identificados por deliberação da assembleia municipal sob proposta fundamentada (n.º 2); daí resulta que nem todas as juntas exercem, de facto, as mesmas competências sobre todo o seu território. O artigo 14.º, n.º 3, permite que a extensão das competências delegadas varie, fundamentadamente. Ambos usam os conceitos do artigo 3.º, n.º 2, que manda harmonizar a descentralização com «as exigências de unidade e de eficácia da ação administrativa», «segundo critérios definidos».
+
+**2.3** A Lei n.º 50/2018 reproduziu o n.º 2 com uma diferença: admite «eventuais derrogações» impostas pelas mesmas exigências, mas «segundo critérios a definir em diploma próprio» (artigo 39.º, n.º 3), e prevê que as transferências sejam diferenciadas em função da natureza e dimensão das freguesias (artigo 38.º, n.º 3). Em Lisboa, os critérios são só os «definidos na presente lei».
+
+**2.4** Entende-se que os desvios admitidos são os dos artigos 13.º e 14.º, n.º 3, e que a lei não autoriza outros: a câmara não pode, com fundamento direto no n.º 2, retirar a uma junta uma competência do artigo 12.º fora do procedimento do artigo 13.º, nem tratar desigualmente as juntas na delegação sem a fundamentação do artigo 14.º, n.º 3. «Pontuais» e «impostos» indicam que o desvio é exceção a justificar caso a caso, pela indispensabilidade, e não pela conveniência.
+
+**2.5** Poderia objetar-se que a diferenciação por dimensão e capacidade de execução, admitida no regime geral, valeria também em Lisboa. Crê-se que não quanto às competências próprias, que o artigo 12.º atribuiu a todas as juntas sem distinção; vale na delegação, dentro do artigo 14.º, n.º 3 (anot. 1.5 ao artigo 135.º do RJAL).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 12.º — Competências próprias das juntas de freguesia
+
+1 - Além das competências próprias de que dispõem, nos termos da legislação em vigor, nomeadamente no artigo 34.º da Lei n.º 169/99, de 18 de setembro, alterada pela Lei n.º 5-A/2002, de 11 de janeiro, pelo Decreto-Lei n.º 268/2003, de 28 de outubro, pela Lei n.º 67/2007, de 31 de dezembro, e pela Lei Orgânica n.º 1/2011, de 30 de novembro, e sem prejuízo do disposto no artigo seguinte, as juntas de freguesia do concelho de Lisboa passam a ter ainda as seguintes competências próprias:
+a) Gerir e assegurar a manutenção de espaços verdes;
+b) Assegurar a aquisição, colocação e manutenção das placas toponímicas;
+c) Manter e conservar pavimentos pedonais;
+d) Assegurar a limpeza das vias e espaços públicos, sarjetas e sumidouros;
+e) Manter, reparar e substituir o mobiliário urbano no espaço público, com exceção do que seja objeto de concessão, assegurando a uniformidade estética e funcional dos mesmos;
+f) Conservar e reparar a sinalização horizontal e vertical;
+g) Atribuir licenças de utilização/ocupação da via pública, licenças de afixação de publicidade de natureza comercial, quando a mensagem está relacionada com bens ou serviços comercializados no próprio estabelecimento ou ocupa o domínio público contíguo à fachada do mesmo, licenças de atividade de exploração de máquinas de diversão, licenças para recintos improvisados e licenças de atividades ruidosas de caráter temporário que se encontrem previstas nos regulamentos municipais e nos termos aí consagrados, e cobrar as respetivas taxas aprovadas em Assembleia Municipal;
+h) Registo e licenciamento de canídeos e gatídeos;
+i) Proceder, nos termos do Decreto-Lei n.º 264/2002, de 25 de novembro, ao licenciamento das seguintes atividades:
+i) Venda ambulante de lotarias;
+ii) Arrumador de automóveis;
+iii) Realização de acampamentos ocasionais;
+iv) Exploração de máquinas automáticas, mecânicas, elétricas e eletrónicas de diversão;
+v) Realização de espetáculos desportivos e de divertimentos públicos nas vias, jardins e demais lugares públicos ao ar livre;
+vi) Venda de bilhetes para espetáculos ou divertimentos públicos em agências ou postos de venda;
+vii) Realização de leilões;
+j) Gerir, conservar e reparar equipamentos sociais na área da freguesia, designadamente equipamentos culturais e desportivos de âmbito local, escolas e estabelecimentos de educação do 1.º ciclo e pré-escolar, creches, jardins de infância e centros de apoio à terceira idade;
+k) Criar, construir, gerir e manter parques infantis públicos;
+l) Criar, construir, gerir, conservar e promover a limpeza de balneários, lavadouros e sanitários públicos;
+m) Conservar e promover a reparação de chafarizes e fontanários, de acordo com o parecer prévio das entidades competentes nos termos legais;
+n) Promover e executar projetos de intervenção comunitária, nomeadamente nas áreas da ação social, da cultura, da educação e do desporto, em especial em bairros de intervenção prioritária;
+o) Participar, em cooperação com instituições de solidariedade social, em programas e projetos de ação social no âmbito da freguesia;
+p) Apoiar atividades culturais e desportivas de interesse para a freguesia que não sejam objeto de apoio por parte da Câmara Municipal de Lisboa;
+q) Assegurar a gestão e manutenção corrente de feiras e mercados;
+r) Contribuir para as políticas municipais de habitação, através da identificação de carências habitacionais e fogos disponíveis e, ainda, da realização de intervenções pontuais para melhoria das condições de habitabilidade;
+s) Definir critérios especiais nos processos de realojamento.
+2 - As juntas de freguesia do concelho de Lisboa têm ainda competência para a fiscalização, o processamento das contraordenações e a aplicação das coimas e das sanções acessórias relativas às competências próprias referidas no número anterior, nos termos dos respetivos regimes jurídicos setoriais.
+
+*Redacção: Lei n.º 85/2015, de 07/08.*
+
+#### Antecedentes
+
+- **Artigo 34.º e 66.º, n.º 2 da Lei n.º 169/99, de 18 de setembro**, na redação da Lei Orgânica n.º 1/2011, de 30 de novembro — O artigo 34.º já dava às juntas o registo e licenciamento de canídeos e gatídeos, a gestão de parques infantis, balneários, lavadouros e sanitários públicos e a conservação de chafarizes e fontanários; o artigo 66.º, n.º 2, enumerava como delegáveis pela câmara, por protocolo, a limpeza de ruas e passeios, os jardins, a sinalização toponímica, os mercados e os equipamentos culturais, desportivos e escolares, que a Lei n.º 56/2012 passou a competências próprias das juntas do concelho.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 4.º, alínea b), e 13.º** — A atribuição legal de novas competências é uma das medidas da reorganização; a câmara conserva as indispensáveis à gestão do que é estruturante.
+- **RJAL, art. 16.º** — Competências materiais da junta no regime geral, a que as do artigo 12.º acrescem.
+- **RJAL, art. 18.º, n.º 1, alínea p), e n.º 4** — O presidente da junta determina a instrução dos processos de contraordenação e aplica as coimas, com delegação nos vogais.
+- **RJAL, art. 9.º, n.º 1, alínea f), e 16.º, n.º 1, alínea h)** — Regulamentos externos da freguesia: projeto da junta e aprovação da assembleia de freguesia.
+- **Lei n.º 50/2018, de 16 de agosto, art. 10.º e 38.º, n.º 2** — Mantém as competências conferidas pela Lei n.º 56/2012 e enumera as que os municípios transferem para as freguesias no regime geral.
+- **Decreto-Lei n.º 57/2019, de 30 de abril, art. 2.º, n.os 1 e 2** — Competências transferidas para as freguesias no regime geral; várias exercem-se nos termos dos regulamentos municipais.
+
+#### Anotações
+
+**1. Natureza das competências próprias — n.º 1, proémio**
+
+**1.1** O n.º 1 do artigo 12.º dispõe que, «Além das competências próprias de que dispõem, nos termos da legislação em vigor», as juntas de freguesia do concelho de Lisboa «passam a ter ainda» as competências próprias das alíneas a) a s), «sem prejuízo do disposto no artigo seguinte». A «Atribuição legal de novas competências às juntas de freguesia» é uma das medidas da reorganização (artigo 4.º, alínea b)). A dúvida é saber que natureza têm estas competências, se o município as pode retomar e como se articulam com as do regime geral.
+
+**1.2** O projeto de lei apresentava a reforma como assente em três eixos, o primeiro dos quais era «mais competências próprias para as Juntas de Freguesia» (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, exposição de motivos). O preceito correspondente do projeto dizia que as juntas «passam a ter as seguintes competências»; a lei acrescentou «ainda» e «próprias» e atualizou a remissão para a Lei n.º 169/99, de 18 de setembro (Projeto de Lei n.º 120/XII, cit., artigo 11.º). Na discussão na generalidade, um dos proponentes afirmou que as freguesias passavam a ter competências em domínios novos «por direito próprio» e noutros «que já tinham por delegação de competência, mas que agora passam a ter também por direito próprio» (Diário da Assembleia da República, I série, n.º 79, de 2 de março de 2012 (reunião plenária de 1 de março de 2012), pp. 38-46, p. 40).
+
+**1.3** Gato reparte as alíneas por três grupos: competências que a lei geral já dava às juntas (alíneas h), k), l), m) e p)); competências que a câmara já podia delegar por protocolo (alíneas a), b), c), d), j) e q)); e competências que passam efetivamente da câmara para as juntas (alíneas e), f), g), i), n), o), r) e s)). Vê no segundo grupo «uma inversão de paradigma», porque a câmara deixa de poder delegar essas matérias e só pode retirar às juntas o que seja estruturante (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, p. 28). A comparação confirma-se nos artigos 34.º e 66.º, n.º 2, da Lei n.º 169/99, na redação vigente em 2012 (Lei n.º 169/99, de 18 de setembro, na redação da Lei Orgânica n.º 1/2011, de 30 de novembro).
+
+**1.4** O Tribunal Central Administrativo Sul qualificou a atribuição do artigo 12.º como legal e definitiva, distinta da delegação do artigo 14.º, e escreveu que o modelo, ao cometer às juntas competências antes prosseguidas pela câmara, «implica que esta deixe de as exercer» (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco, sumário, III). A Direção-Geral das Autarquias Locais afirmou que a descentralização de competências municipais «é definitiva e opera por via legislativa», tendo as das juntas do concelho sido transferidas por esta lei (Direção-Geral das Autarquias Locais, soluções interpretativas uniformes de 11 de novembro de 2013 (reunião de coordenação jurídica; questões n.os 596, 597, 601, 602 e 603), questão 596). A distinção entre transferência e delegação e as suas consequências estão tratadas na anot. 1.6 ao artigo 117.º do RJAL.
+
+**1.5** Entende-se que as competências do n.º 1 são próprias das juntas, com fonte na lei e sem termo: a câmara não as concede nem as retira por contrato, e só as conserva nos casos e pelo procedimento do artigo 13.º. Somam-se às do artigo 16.º do RJAL, para o qual hoje se lê a remissão para o artigo 34.º da Lei n.º 169/99; a articulação entre os dois elencos, a prevalência da lei especial e a delegação no presidente da junta estão tratadas na anot. 1 ao artigo 5.º da lei preambular do RJAL e na anot. 1.5 ao artigo 15.º do RJAL.
+
+**1.6** O ato da câmara em matéria do n.º 1 que não tenha sido reservada nos termos do artigo 13.º é praticado fora da competência do seu autor; o regime da invalidade está tratado na anot. 2.6 ao artigo 7.º do RJAL e na anot. 2.8 ao artigo 7.º do RJAL, e o único litígio conhecido sobre o ponto na anot. 2.6 ao artigo 13.º. Quanto à sobreposição deste elenco com a transferência operada em 2019 no regime geral, remete-se para a anot. 2 ao mesmo artigo 5.º da lei preambular do RJAL.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Gestão do espaço público e de equipamentos — n.º 1, alíneas a) a f) e j) a m)**
+
+**2.1** As alíneas a) a f) do n.º 1 do artigo 12.º confiam às juntas a gestão e manutenção de espaços verdes, as placas toponímicas, a manutenção e conservação de pavimentos pedonais, a limpeza das vias e espaços públicos, sarjetas e sumidouros, a manutenção, reparação e substituição do mobiliário urbano e a conservação e reparação da sinalização horizontal e vertical. As alíneas j) a m) tratam dos equipamentos: gerir, conservar e reparar equipamentos sociais, culturais, desportivos e escolares; criar, construir, gerir e manter parques infantis, balneários, lavadouros e sanitários públicos; conservar chafarizes e fontanários. A dúvida é saber onde termina a manutenção e começa a obra que continua a caber ao município.
+
+**2.2** A letra distingue pelos verbos. Só as alíneas k) e l) usam «Criar, construir»; as restantes ficam por gerir, manter, conservar, reparar, limpar e, no mobiliário urbano, substituir. A alínea c) cinge-se aos pavimentos «pedonais»; a alínea e) exclui o mobiliário «que seja objeto de concessão» e impõe a «uniformidade estética e funcional»; a alínea j) refere equipamentos «de âmbito local». Na lei anterior, as juntas geriam e mantinham os parques infantis e geriam, conservavam e limpavam os balneários (artigo 34.º da Lei n.º 169/99, de 18 de setembro), sem o poder de os criar e construir (Lei n.º 169/99 (redação da Lei Orgânica n.º 1/2011), cit.). No regime geral, a competência das freguesias nas escolas fica pelas «pequenas reparações» (artigo 2.º, n.º 1, alínea e), do Decreto-Lei n.º 57/2019, de 30 de abril); a alínea j) não tem esse limite.
+
+**2.3** Os documentos publicados mostram onde a fronteira tem sido posta. Um regulamento municipal sobre o arvoredo, de 2017, entende que da alínea a) decorrem para as juntas as tarefas de gestão e manutenção do arvoredo, «incluindo a poda, o abate e a remoção de cepos nos espaços sob sua gestão», e reserva à câmara os espaços verdes estruturantes (Regulamento Municipal do Arvoredo de Lisboa, publicado pelo Aviso n.º 14465/2017 (Diário da República, 2.ª série, n.º 231, de 30 de novembro de 2017), nota justificativa e artigo 5.º). A proposta municipal de critérios de transição do pessoal, transcrita pelo Tribunal Central Administrativo Sul, dava a remoção de resíduos sólidos como exemplo de missão de interesse geral que fica na câmara (Ac. do TCA Sul de 7 de junho de 2023, proc. n.º 1165/14.0BELSB, cit.). Borges relata que a assembleia municipal recomendou, por mais de uma vez, que se clarificasse a fronteira entre obras de natureza estruturante e não estruturante (Borges, José António Barbosa, *A Reforma Administrativa de Lisboa de 2013*, dissertação de mestrado em Economia e Políticas Públicas, ISCTE-IUL, 2021, pp. 24-26). E mostra que a prática não é uniforme: o município excluiu eixos e equipamentos tidos por estruturantes e reassumiu espaços depois de grandes obras (Borges, A Reforma Administrativa de Lisboa de 2013, cit., p. 10), e os serviços municipais intervêm de maneira mais ou menos concertada consoante a freguesia (Borges, A Reforma Administrativa de Lisboa de 2013, cit., p. 26, nota 56).
+
+**2.4** A lei não traça a fronteira, e o que segue é leitura própria. Entende-se que as alíneas a) a f) atribuem tarefas de gestão e de manutenção, e não o poder de criar espaços novos ou de lhes alterar a configuração; a obra nova e a requalificação cabem à câmara, que as pode delegar por contrato (artigo 14.º). Só nos parques infantis, balneários, lavadouros e sanitários a junta decide criar e construir. Crê-se que a substituição do mobiliário urbano, na alínea e), é a reposição de peças equivalentes, por força da uniformidade que a própria alínea exige. Nos equipamentos da alínea j), a reparação não está limitada pelo valor ou pela dimensão, mas não abrange a construção de equipamento novo.
+
+**2.5** Poderia objetar-se que gerir um espaço verde ou um equipamento inclui decidir a sua transformação, e que a leitura proposta esvazia a alínea a). A objeção vale para as intervenções que não alteram a natureza nem a configuração do espaço, que são gestão; não vale para a obra que o reconfigura, porque a lei, quando quis dar o poder de criar e construir, disse-o nas alíneas k) e l). Reconhece-se, porém, que a fronteira entre a manutenção e a obra que reconfigura o espaço fica vaga. Para o regime geral da conservação de vias e equipamentos, v. a anot. 9.3 ao artigo 16.º do RJAL.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**3. Licenciamentos, regulamentos municipais e taxas — n.º 1, alíneas g) a i)**
+
+**3.1** A alínea g) do n.º 1 do artigo 12.º dá às juntas a atribuição das licenças de ocupação da via pública, de publicidade comercial do próprio estabelecimento ou no domínio público contíguo à sua fachada, de máquinas de diversão, de recintos improvisados e de atividades ruidosas temporárias «que se encontrem previstas nos regulamentos municipais e nos termos aí consagrados», e a cobrança das «respetivas taxas aprovadas em Assembleia Municipal». A alínea h) dá-lhes o registo e licenciamento de canídeos e gatídeos e a alínea i) o licenciamento de sete atividades, «nos termos do Decreto-Lei n.º 264/2002, de 25 de novembro». A dúvida é saber quem regulamenta e fixa as taxas, e o que vale a competência onde a licença foi substituída.
+
+**3.2** Na alínea g) a lei separa a decisão da norma: a junta decide cada pedido, mas segundo os regulamentos do município e com as taxas que a assembleia municipal aprova. O regime geral veio a usar a mesma técnica, ao mandar exercer várias das competências transferidas «nos termos das disposições constantes dos respetivos regulamentos municipais» (artigo 2.º, n.º 2, do Decreto-Lei n.º 57/2019, de 30 de abril); v. a anot. 6.2 ao artigo 33.º do RJAL. A lei manda a junta «cobrar» as taxas e não diz a quem pertence a receita; Gato trata o licenciamento como possível fonte de financiamento próprio das freguesias (Gato, As freguesias portuguesas depois de 2013, cit., p. 36).
+
+**3.3** Gato vê na passagem para as juntas de «competências de licenciamento caraterísticas das câmaras municipais» a principal novidade do elenco. Nota que a alínea g) não teve em conta que o regime do «licenciamento zero» substituíra a licença, nesses casos, por uma mera comunicação prévia, e que o licenciamento de duas das atividades da alínea i) fora entretanto eliminado (Gato, As freguesias portuguesas depois de 2013, cit., p. 29). O Tribunal da Relação de Lisboa entendeu que a comunicação prévia cabe na competência para licenciar a ocupação da via pública (Acórdão do Tribunal da Relação de Lisboa (3.ª Secção), de 14 de janeiro de 2026, processo n.º 1673/25.7Y5LSB.L1-3, relator Hermengarda do Valle-Frias) (Acórdão do Tribunal da Relação de Lisboa (5.ª Secção), de 10 de fevereiro de 2026, processo n.º 2445/25.4Y5LSB.L1-5, relator Susana Maria Godinho Fernandes Cajeira); v. a anot. 4.8 ao artigo 18.º do RJAL e a anot. 4.9 ao artigo 18.º do RJAL.
+
+**3.4** A alínea i) remete para o diploma que, a partir de 1 de janeiro de 2003, passou para as câmaras municipais o licenciamento do exercício e da fiscalização de nove atividades, até então dos governos civis, e deixou o regime desse licenciamento para «diploma próprio» (Decreto-Lei n.º 264/2002, de 25 de novembro, artigos 4.º e 10.º). A alínea retoma sete dessas atividades e deixa de fora o guarda-noturno e as fogueiras e queimadas (Decreto-Lei n.º 264/2002, cit., artigo 4.º, n.º 1). O Diário da República dá o diploma como em vigor, com uma só modificação, que respeita ao diploma dos governos civis por ele alterado, revogado em 2011 (Decreto-Lei n.º 264/2002, cit., modificações). O regime ficou no Decreto-Lei n.º 310/2002, de 18 de dezembro (Decreto-Lei n.º 310/2002, de 18 de dezembro (texto originário)). Entende-se que a remissão da alínea i) identifica as atividades e que as condições e o procedimento de cada licença são os deste último diploma; onde ele deixou de exigir licença, a alínea fica sem objeto.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**4. Poder regulamentar nas matérias do elenco — n.º 1**
+
+**4.1** Fora da alínea g), a lei não diz a quem cabe regulamentar as matérias do n.º 1. O município tem-no feito: o regulamento do arvoredo já referido, aprovado pela assembleia municipal ao abrigo dos artigos 25.º, n.º 1, alínea g), e 33.º, n.º 1, alínea k), do RJAL e desta lei, justifica-se com as «exigências de unidade e de eficácia da ação administrativa», que pedem regras «de aplicação comum no território do município», e reparte as autorizações que prevê entre o presidente da câmara e os presidentes das juntas (Regulamento Municipal do Arvoredo de Lisboa, cit., nota justificativa e artigos 1.º e 8.º).
+
+**4.2** A lei não resolve expressamente a questão. Entende-se que, na alínea g), o regulamento e a taxa são municipais por disposição expressa, e a junta não os pode afastar nem substituir. Nas restantes matérias, crê-se que o município conserva o poder de fixar regras comuns a toda a cidade, com apoio nas exigências de unidade e de eficácia (artigos 3.º, n.º 2, e 11.º, n.º 2), e que a freguesia pode regulamentar a organização e a utilização dos serviços e equipamentos que gere, por regulamento aprovado pela assembleia de freguesia (artigo 9.º, n.º 1, alínea f), do RJAL), sem contrariar o regulamento municipal.
+
+**4.3** Poderia objetar-se que, sendo as competências próprias das juntas, o poder regulamentar as acompanha e o regulamento municipal invade a esfera da freguesia. A objeção procede quanto ao regulamento municipal que disponha sobre a organização dos serviços da junta; não procede quanto às regras gerais de uso do espaço público, que a alínea g) pressupõe municipais. Sobre os canídeos e as atividades que as juntas licenciam no regime geral, v. a anot. 12 ao artigo 16.º do RJAL.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**5. Fiscalização e contraordenações — n.º 2**
+
+**5.1** O n.º 2 do artigo 12.º dá às juntas do concelho competência para «a fiscalização, o processamento das contraordenações e a aplicação das coimas e das sanções acessórias relativas às competências próprias referidas no número anterior, nos termos dos respetivos regimes jurídicos setoriais». A dúvida é saber o que a norma acrescentou, a que matérias se aplica e que órgão decide.
+
+**5.2** A redação original do artigo não tinha o n.º 2 (Lei n.º 56/2012, de 8 de novembro, na redação original (Diário da República, 1.ª série, n.º 216, de 8 de novembro de 2012, pp. 6454-6459)). O projeto que deu origem à Lei n.º 85/2015, de 7 de agosto, só alterava o artigo 17.º (Projeto de Lei n.º 888/XII (PSD e PS), «Primeira alteração à Lei n.º 56/2012, de 8 de novembro, que estabelece a reorganização administrativa de Lisboa», de 23 de abril de 2015 (Diário da Assembleia da República, II série-A, n.º 117, de 23 de abril de 2015), artigo 2.º); o n.º 2 foi proposto pelos mesmos subscritores na especialidade, com a alteração do artigo 9.º (Proposta de alteração ao Projeto de Lei n.º 888/XII, apresentada pelos Grupos Parlamentares do PSD e do PS em 15 de junho de 2015). A lei foi publicada com a expressão «referidas no artigo anterior» (Lei n.º 85/2015, de 7 de agosto, artigo 2.º), retificada para «referidas no número anterior» pela Declaração de Retificação n.º 40/2015, de 17 de setembro (Declaração de Retificação n.º 40/2015, de 17 de setembro (Diário da República, 1.ª série, n.º 182, de 17 de setembro de 2015)), e entrou em vigor no dia seguinte ao da publicação (artigo 4.º da Lei n.º 85/2015).
+
+**5.3** A norma abrange todas as alíneas do n.º 1, e não apenas os licenciamentos, e reúne três poderes: fiscalizar, processar as contraordenações e aplicar coimas e sanções acessórias. Não cria infrações nem sanções: remete para os «respetivos regimes jurídicos setoriais», que continuam a definir os ilícitos, as coimas e o processo, e limita-se a designar a autarquia competente. Antes de 2015, a Direção-Geral das Autarquias Locais entendera, a propósito das competências de controlo prévio e de fiscalização delegadas nas juntas no regime geral, que estas não incluíam a instrução dos processos de contraordenação nem a aplicação de sanções (DGAL, soluções interpretativas uniformes de 11 de novembro de 2013, cit., questão 597); v. a anot. 2.3 ao artigo 132.º do RJAL.
+
+**5.4** O Tribunal da Relação de Lisboa viu no n.º 2, conjugado com a alínea g) do n.º 1, um «regime de especialidade para a cidade de Lisboa», que derroga, quanto às infrações cometidas no concelho, a regra do diploma setorial que dá a coima ao presidente da câmara (Acórdão do Tribunal da Relação de Lisboa (3.ª Secção), de 4 de fevereiro de 2026, processo n.º 6819/24.0Y5LSB.L1-3, relator Sofia Rodrigues, sumário, II e III). Noutro acórdão, escreveu que, com o n.º 2, «ficou clarificada a atribuição aos Presidentes de Juntas de Freguesia do Município de Lisboa da competência para a aplicação das coimas relativas ao exercício das competências próprias» (Ac. do TRL de 10 de fevereiro de 2026, proc. n.º 2445/25.4Y5LSB.L1-5, cit.). As decisões conhecidas e a ressalva das competências das freguesias no diploma setorial estão tratadas na anot. 4.4 ao artigo 18.º do RJAL, na anot. 4.8 ao artigo 18.º do RJAL e na anot. 4.10 ao artigo 18.º do RJAL.
+
+**5.5** A lei atribui a competência às «juntas», mas a decisão do processo cabe ao presidente da junta, que o RJAL designa para determinar a instrução e aplicar as coimas (artigo 18.º, n.º 1, alínea p), do RJAL); v. a anot. 4.5 ao artigo 18.º do RJAL. Entende-se que o poder sancionatório acompanha a competência material: onde o artigo 13.º mantém na câmara a gestão de um espaço, via ou equipamento, a fiscalização e as coimas respetivas continuam municipais, porque o n.º 2 só abrange o que é próprio das juntas pelo n.º 1.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 13.º — Competências da Câmara Municipal de Lisboa
+
+1 - As competências referidas no artigo anterior que se revelem indispensáveis para a gestão direta pela câmara de espaços, vias ou equipamentos de natureza estruturante para a cidade ou para a execução de missões de interesse geral e comum a toda ou a uma parte significativa da cidade mantêm-se no âmbito de intervenção da Câmara Municipal de Lisboa.
+2 - A câmara municipal deve identificar e, mediante proposta fundamentada, submeter à aprovação da Assembleia Municipal o elenco das missões, bem como dos espaços, das vias e dos equipamentos a que se refere o número anterior.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 3.º, n.º 2, e 11.º, n.º 2** — O modelo de repartição é flexível e a universalidade admite desvios pontuais, por exigências de unidade e de eficácia, segundo critérios definidos na lei.
+- **Lei n.º 56/2012, de 8 de novembro, art. 12.º** — Competências próprias das juntas, sobre as quais a reserva incide.
+- **RJAL, art. 24.º** — Demais competências legais da assembleia municipal.
+- **Lei n.º 50/2018, de 16 de agosto, art. 39.º, n.os 4 e 5** — Regra idêntica para todos os municípios, na transferência de competências para as freguesias.
+- **Decreto-Lei n.º 57/2019, de 30 de abril, art. 2.º, n.os 3 e 4** — Manutenção de competências no município por deliberação da assembleia municipal, com parecer das juntas.
+
+#### Anotações
+
+**1. Reserva municipal do que é estruturante — n.º 1**
+
+**1.1** O n.º 1 do artigo 13.º mantém «no âmbito de intervenção da Câmara Municipal de Lisboa» as competências do artigo anterior «que se revelem indispensáveis para a gestão direta pela câmara de espaços, vias ou equipamentos de natureza estruturante para a cidade ou para a execução de missões de interesse geral e comum a toda ou a uma parte significativa da cidade». A dúvida é saber que natureza tem esta reserva, que critérios a limitam e sobre o que incide.
+
+**1.2** No projeto de lei, o preceito dizia que «Continuam a pertencer à Câmara Municipal de Lisboa» as competências indispensáveis àquela gestão direta (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, segundo artigo 11.º, n.º 1); a lei passou a dizer que se mantêm no seu «âmbito de intervenção». O artigo 12.º atribui as competências «sem prejuízo do disposto no artigo seguinte»; o modelo é «configurado em termos flexíveis», para harmonizar a descentralização com «as exigências de unidade e de eficácia da ação administrativa» (artigo 3.º, n.º 2), e a universalidade admite «desvios pontuais», «segundo critérios definidos na presente lei» (artigo 11.º, n.º 2). Esses critérios são os do artigo 13.º, único preceito que os enuncia.
+
+**1.3** A regra passou depois, quase palavra por palavra, para o regime geral: as competências transferidas para as freguesias que se revelem indispensáveis à gestão direta de espaços, vias ou equipamentos estruturantes «mantêm-se no âmbito de intervenção dos municípios», por proposta fundamentada da câmara aprovada pela assembleia municipal (artigo 39.º, n.os 4 e 5, da Lei n.º 50/2018, de 16 de agosto). O Decreto-Lei n.º 57/2019, de 30 de abril, acrescentou o parecer de cada junta, em dez dias úteis (artigo 2.º, n.os 3 e 4), que esta lei não prevê.
+
+**1.4** Gato qualifica a reserva como «importante prerrogativa» da câmara no âmbito das competências próprias das freguesias (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, p. 32). Sousa nota que as competências do artigo 12.º podem também ser exercidas por gestão direta da câmara, «o que pode originar alguns conflitos de competências» (Sousa, Nuno J. Vasconcelos Albuquerque e, «A atual reforma da administração local», *Revista da Faculdade de Direito da Universidade Lusófona do Porto*, vol. 3, n.º 3, 2013, pp. 79-97, p. 85). O Tribunal Central Administrativo Sul, ao apreciar a transição do pessoal, entendeu que a reserva de lugares no mapa de pessoal do município, para o caso de deliberações tomadas ao abrigo do n.º 1, «não subverte a situação de tendencial definitividade das transferências, antes acautela eventuais situações de exceção» (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco).
+
+**1.5** Os documentos publicados mostram como a reserva foi usada. Um regulamento municipal de 2017 dá como mantidas na gestão municipal as árvores dos espaços «considerados de natureza estruturante para a cidade, como tal identificados em deliberação da Assembleia Municipal» (Regulamento Municipal do Arvoredo de Lisboa, publicado pelo Aviso n.º 14465/2017 (Diário da República, 2.ª série, n.º 231, de 30 de novembro de 2017), nota justificativa). Num litígio sobre um espaço concessionado, a primeira instância deu como provado que a deliberação da assembleia municipal excluíra da transferência os espaços onerados com concessão (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 23 de setembro de 2021, processo n.º 1043/15.5BELSB, relatora Ana Cristina Lameira). Borges descreve a regra como permitindo excluir eixos, equipamentos ou infraestruturas estruturantes «quer pela sua localização quer pela dimensão ou peso no conjunto da vida da urbe» (Borges, José António Barbosa, *A Reforma Administrativa de Lisboa de 2013*, dissertação de mestrado em Economia e Políticas Públicas, ISCTE-IUL, 2021, p. 9).
+
+**1.6** Entende-se que a reserva é exceção à regra do artigo 12.º e se interpreta nos seus termos estritos. Incide sobre as competências do artigo 12.º, na medida em que respeitem a espaços, vias, equipamentos ou missões identificados, e não sobre as competências que as juntas têm pelo regime geral. Exige dois juízos: que o espaço, via ou equipamento seja estruturante para a cidade, ou a missão comum a toda ou a parte significativa dela, e que a gestão direta pela câmara seja indispensável. Sem deliberação que identifique o espaço ou a missão, a competência é da junta.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Elenco, procedimento e revisão — n.º 2**
+
+**2.1** O n.º 2 do artigo 13.º manda a câmara «identificar e, mediante proposta fundamentada, submeter à aprovação da Assembleia Municipal o elenco das missões, bem como dos espaços, das vias e dos equipamentos» reservados. A lei não fixa prazo para a deliberação, nem duração para o elenco, nem prevê a audição das juntas. A dúvida é saber que valor tem a deliberação e se o elenco pode ser revisto.
+
+**2.2** A competência reparte-se entre os dois órgãos do município: a câmara propõe, fundamentando, e a assembleia aprova, no exercício de uma das «demais competências legais» ressalvadas pelo artigo 24.º do RJAL. O Tribunal Central Administrativo Sul relata que a assembleia municipal aprovou o elenco na mesma deliberação em que fixou os critérios de transição do pessoal, depois das eleições de 2013, e que essa deliberação admitia novas deliberações ao abrigo do artigo 13.º, com reserva, no mapa de pessoal do município, de lugares para os trabalhadores que tivessem de regressar (Ac. do TCA Sul de 7 de junho de 2023, proc. n.º 1165/14.0BELSB, cit.).
+
+**2.3** Gato observa que a lei não estabelece período mínimo ou máximo de vigência do elenco, «nada impedindo que a Câmara Municipal venha a modificar unilateralmente este elenco ao longo do período de governação», e vê nisso um fator de incerteza (Gato, As freguesias portuguesas depois de 2013, cit., p. 32). Borges regista que o município já fez regressar à sua esfera espaços que tinham passado para as juntas, na sequência de grandes obras municipais (Borges, A Reforma Administrativa de Lisboa de 2013, cit., p. 9). No Parlamento, em 2015, a correção dos recursos foi justificada também pela «definição daquilo que é estruturante e ficou no município e aquilo que passou para as freguesias» (Diário da Assembleia da República, I série, n.º 83, de 8 de maio de 2015 (reunião plenária de 7 de maio de 2015), pp. 30-36, p. 32).
+
+**2.4** Entende-se que a deliberação da assembleia municipal é o ato que concretiza a reserva: o n.º 1 fixa os critérios e o n.º 2 o órgão e a forma, e a câmara não pode, por si, declarar estruturante um espaço. O elenco pode ser revisto, porque a lei não lhe fixa termo, mas pela mesma forma, com proposta fundamentada da câmara e aprovação da assembleia, e não por decisão unilateral do executivo. Crê-se que a revisão que retire às juntas competências que já exercem tem de mostrar, item a item, os dois requisitos do n.º 1 e de fazer acompanhar a competência dos meios que lhe estão afetos, por identidade de razão com o artigo 15.º, n.º 1.
+
+**2.5** A lei não resolve expressamente a questão da audição das juntas. Poderia objetar-se que o silêncio é intencional, porque o legislador de 2019 exigiu o parecer das juntas no regime geral e não alterou esta lei. Crê-se, ainda assim, que a junta cujas competências em exercício sejam atingidas por uma revisão do elenco deve ser ouvida antes da deliberação, como a lei manda fazer na efetivação da transição do pessoal (artigo 16.º, n.º 3).
+
+**2.6** O ato da câmara sobre espaço ou equipamento que não conste do elenco é praticado em matéria que a lei confia à junta (anot. 1.6 ao artigo 12.º); o da junta sobre espaço reservado invade a competência da câmara. No litígio referido na anot. 1.5, a primeira instância tratou o vício invocado pela freguesia como incompetência absoluta, dependente de norma que lhe atribuísse a competência, e julgou que o artigo 12.º não se aplicava a um espaço que a deliberação da assembleia municipal veio a excluir, embora o contrato impugnado fosse anterior a essa deliberação; o Tribunal Central Administrativo Sul não reapreciou o ponto (Ac. do TCA Sul de 23 de setembro de 2021, proc. n.º 1043/15.5BELSB, cit.). A questão de saber se, antes da deliberação, a câmara podia praticar atos em matéria do artigo 12.º é de direito transitório e trata-se na anot. 1.5 ao artigo 18.º.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 14.º — Delegação de competências da Câmara Municipal de Lisboa
+
+1 - Sob autorização da Assembleia Municipal de Lisboa, a câmara municipal pode delegar competências nas juntas de freguesia do concelho.
+2 - A delegação efetua-se mediante um acordo entre a câmara municipal e as freguesias interessadas, nos termos previstos na Lei n.º 169/99, de 18 de setembro, com as alterações introduzidas pela Lei n.º 5-A/2002, de 11 de janeiro, pelo Decreto-Lei n.º 268/2003, de 28 de outubro, pela Lei n.º 67/2007, de 31 de dezembro, e pela Lei Orgânica n.º 1/2011, de 30 de novembro, considerando o disposto nos números seguintes.
+3 - A Câmara Municipal de Lisboa deve apresentar propostas de delegação a todas as juntas de freguesia do concelho, ainda que, fundamentadamente, a extensão das competências delegadas possa variar em função das especificidades de cada caso.
+4 - Os acordos de delegação devem ter, em regra, uma duração coincidente com a duração do mandato autárquico, não podendo, em caso algum, ter um prazo de duração inferior a dois anos.
+
+#### Antecedentes
+
+- **Artigo 66.º, n.º 1, e 37.º da Lei n.º 169/99, de 18 de setembro**, na redação da Lei Orgânica n.º 1/2011, de 30 de novembro — A câmara, sob autorização da assembleia municipal, podia delegar competências nas juntas «interessadas», por protocolo, com aprovação dos órgãos da freguesia; não havia dever de propor a delegação a todas as juntas nem duração mínima.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 11.º, n.º 1** — A delegação observa a universalidade e a equidade entre as freguesias do concelho.
+- **Lei n.º 56/2012, de 8 de novembro, art. 12.º e 13.º** — Competências próprias das juntas e competências que a câmara conserva.
+- **RJAL, art. 116.º a 123.º e 131.º** — Regime do contrato interadministrativo de delegação de competências.
+- **RJAL, art. 9.º, n.º 1, alínea g), e 25.º, n.º 1, alínea k)** — Autorização dos contratos de delegação pelas assembleias de freguesia e municipal.
+- **Lei n.º 50/2018, de 16 de agosto, art. 29.º** — Delegação dos municípios nas freguesias: contrato, universalidade, neutralidade da despesa e duração do mandato.
+
+#### Anotações
+
+**1. Forma e autorização da delegação — n.os 1 e 2**
+
+**1.1** O artigo 14.º permite à câmara, «Sob autorização da Assembleia Municipal de Lisboa», delegar competências nas juntas do concelho (n.º 1), «mediante um acordo entre a câmara municipal e as freguesias interessadas, nos termos previstos na Lei n.º 169/99, de 18 de setembro» (n.º 2). As normas da Lei n.º 169/99 sobre a delegação nas freguesias foram revogadas em 2013. A dúvida é saber por que forma se delega hoje e que autorizações são precisas.
+
+**1.2** A lei anterior previa a delegação por protocolo, autorizada pela assembleia municipal e aprovada pelos órgãos da freguesia (artigos 66.º, n.º 1, e 37.º, n.º 2, da Lei n.º 169/99) (Lei n.º 169/99, de 18 de setembro, na redação da Lei Orgânica n.º 1/2011, de 30 de novembro). O projeto de lei já continha o texto dos quatro números, com a remissão para essa lei (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 12.º). O RJAL revogou os artigos 30.º a 41.º e 62.º a 74.º da Lei n.º 169/99 (artigo 3.º, n.º 1, alínea d), da lei preambular do RJAL) e sujeitou a delegação a contrato interadministrativo, «sob pena de nulidade» (artigo 120.º, n.º 1, do RJAL).
+
+**1.3** A Direção-Geral das Autarquias Locais, ao afastar das freguesias do concelho a delegação legal do regime geral, remeteu a delegação por contrato para os artigos 120.º a 123.º do RJAL e, quanto a essas freguesias, «ainda» para o artigo 14.º (Direção-Geral das Autarquias Locais, soluções interpretativas uniformes de 11 de novembro de 2013 (reunião de coordenação jurídica; questões n.os 596, 597, 601, 602 e 603), questão 596). A CCDR Norte transcreveu essa solução num parecer de 2017 (CCDR Norte, Parecer n.º INF_DSAJAL_LIR_9001/2017, de 2017, pp. 2-3). O Tribunal de Contas, numa auditoria a uma freguesia do concelho, regista contratos de delegação celebrados «ao abrigo do artigo 14.º da Lei n.º 56/2012» e do artigo 117.º, n.º 2, do RJAL (Tribunal de Contas (2.ª Secção), Relatório de auditoria n.º 3/2023, de 9 de março de 2023 (auditoria a casos de risco identificados em denúncias na área da contratação pública nas autarquias locais: uma freguesia do concelho de Lisboa), ponto 53). A leitura da remissão como feita para os artigos 116.º a 123.º e 131.º do RJAL está fundamentada na anot. 1.7 ao artigo 116.º do RJAL.
+
+**1.4** Entende-se que a delegação da câmara nas juntas do concelho se faz por contrato interadministrativo, com o regime dos artigos 120.º a 123.º do RJAL, e que do artigo 14.º continuam a valer as regras que não dependem da lei revogada: a autorização da assembleia municipal, o dever de propor a todas as juntas e a duração. A autorização da assembleia de freguesia resulta hoje do artigo 9.º, n.º 1, alínea g), do RJAL; sobre o que cada assembleia autoriza e sobre o contrato celebrado sem autorização, v. a anot. 6.5 ao artigo 9.º do RJAL e a anot. 6.6 ao artigo 9.º do RJAL. O parecer da CCDR Norte referido na anot. 1.3 só se pronunciou sobre a sujeição a visto do acordo de execução, que afastou por o acordo não implicar despesa para a freguesia (CCDR Norte, Parecer n.º INF_DSAJAL_LIR_9001/2017, cit., p. 6); sobre o contrato de delegação, v. a anot. 3.4 ao artigo 120.º do RJAL.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Objeto da delegação e competências próprias — n.º 1**
+
+**2.1** O n.º 1 do artigo 14.º fala em «delegar competências», sem as enumerar. O elenco exemplificativo da lei anterior (artigo 66.º, n.º 2, da Lei n.º 169/99, de 18 de setembro) passou, em boa parte, a competências próprias das juntas pelo artigo 12.º (Lei n.º 169/99 (redação da Lei Orgânica n.º 1/2011), cit.). A dúvida é saber o que resta para delegar e se o contrato pode ter por objeto matéria do artigo 12.º.
+
+**2.2** A lei separa as duas vias: a atribuição legal, universal e sem termo, com os recursos do artigo 17.º, e a delegação, por acordo e com prazo (artigos 11.º, n.º 1, e 14.º, n.º 4). O Tribunal Central Administrativo Sul assentou nessa separação para distinguir a transição definitiva do pessoal da afetação temporária própria da delegação (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco). Borges descreve os contratos de delegação como instrumento que se tornou habitual no concelho depois de 2013 e cujo volume financeiro cresceu com a capacidade de execução das juntas (Borges, José António Barbosa, *A Reforma Administrativa de Lisboa de 2013*, dissertação de mestrado em Economia e Políticas Públicas, ISCTE-IUL, 2021, p. 9).
+
+**2.3** O Tribunal de Contas, na auditoria referida, assinalou o «risco de sobreposição de financiamento de competências próprias» exercidas pela junta (artigo 12.º) e de competências desenvolvidas no âmbito de delegações da câmara (artigo 14.º), e indicou, a título de exemplo, vários dos contratos analisados (TdC, Relatório n.º 3/2023 (2.ª Secção), cit., ponto 55 e conclusão 2). Verificou ainda que, em contratos de delegação na área da educação, não tinham sido transferidos recursos humanos, cabendo à junta contratá-los (TdC, Relatório n.º 3/2023 (2.ª Secção), cit., pontos 57 e 58).
+
+**2.4** Entende-se que o contrato de delegação só pode ter por objeto competências da câmara: as que o artigo 12.º não atribui, como a obra nova e a requalificação do espaço público (anot. 2.4 ao artigo 12.º), e as tarefas que vão além da gestão corrente. Quem é titular de uma competência não a recebe por delegação; v. a anot. 1.5 ao artigo 131.º do RJAL. O contrato que financie o exercício de uma competência do artigo 12.º não delega: crê-se que é, na substância, um apoio do município à freguesia, sujeito a deliberação da assembleia municipal (artigo 25.º, n.º 1, alínea j), do RJAL; anot. 8.6 ao artigo 33.º do RJAL).
+
+**2.5** Poderia objetar-se que a matéria reservada pelo artigo 13.º, por ser indispensável à gestão direta da câmara, também não pode ser delegada, o que deixaria o artigo 14.º quase sem objeto. Crê-se que a objeção procede quanto ao que foi reservado, enquanto o for, pela razão exposta na anot. 1.7 ao artigo 131.º do RJAL; não atinge o restante universo das competências da câmara nos domínios dos interesses próprios das populações das freguesias (artigo 131.º do RJAL).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**3. Universalidade e duração — n.os 3 e 4**
+
+**3.1** O n.º 3 do artigo 14.º obriga a câmara a «apresentar propostas de delegação a todas as juntas de freguesia do concelho», ainda que a extensão das competências delegadas possa variar, «fundamentadamente», «em função das especificidades de cada caso». O n.º 4 manda que os acordos tenham, «em regra», a duração do mandato e, «em caso algum», menos de dois anos. As duas regras não existiam na lei anterior, que falava em juntas «interessadas» e deixava o prazo ao protocolo (artigo 66.º, n.º 1, da Lei n.º 169/99, de 18 de setembro) (Lei n.º 169/99 (redação da Lei Orgânica n.º 1/2011), cit.).
+
+**3.2** O n.º 3 concretiza, para a delegação, o princípio do artigo 11.º, n.º 1: todas as freguesias do concelho devem beneficiar, em regra, das mesmas competências e, em termos proporcionais, de recursos equivalentes. Entende-se que o dever é de proposta e não de resultado: a câmara propõe a todas, a junta pode recusar, e a diferença de extensão tem de ser fundamentada nas especificidades da freguesia. A regra foi depois generalizada (artigo 29.º, n.º 3, da Lei n.º 50/2018, de 16 de agosto); v. a anot. 1.2 ao artigo 121.º do RJAL e a anot. 1.3 ao artigo 135.º do RJAL.
+
+**3.3** Quanto à duração, a regra geral posterior diz que as delegações «abarcam todo o mandato autárquico» (artigo 29.º, n.º 5, da Lei n.º 50/2018). As duas regras coincidem no contrato celebrado no início do mandato e divergem no celebrado nos seus dois últimos anos, que por esta lei não pode durar menos de dois anos. Entende-se, como na anot. 1.3 ao artigo 136.º do RJAL, que prevalece o mínimo da lei especial, e que o contrato atravessa então a mudança de mandato sem caducar (artigo 123.º, n.º 3, do RJAL; anot. 2.2 ao artigo 123.º do RJAL).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 15.º — Distribuição de recursos
+
+1 - A atribuição das novas competências às juntas de freguesias é acompanhada dos meios humanos, dos recursos financeiros e do património adequados ao desempenho das funções transferidas.
+2 - A repartição de competências entre a Câmara Municipal de Lisboa e as juntas de freguesia não pode determinar um aumento da despesa pública global prevista no ano da concretização.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 4.º, alínea c)** — O enquadramento das transferências de recursos financeiros e humanos é uma das medidas da reorganização.
+- **Lei n.º 56/2012, de 8 de novembro, art. 16.º e 17.º** — Concretização do princípio quanto ao pessoal e aos recursos financeiros.
+- **RJAL, art. 115.º, n.os 1 e 3, alínea a)** — A lei que transfere competências prevê os recursos necessários e suficientes; a transferência não aumenta a despesa pública global.
+- **Lei n.º 50/2018, de 16 de agosto, art. 29.º, n.º 4, e 39.º, n.º 6** — A mesma regra de neutralidade da despesa na delegação e na repartição de competências entre municípios e freguesias.
+
+#### Anotações
+
+**1. Meios adequados e neutralidade da despesa — n.os 1 e 2**
+
+**1.1** O artigo 15.º dispõe que a atribuição das novas competências «é acompanhada dos meios humanos, dos recursos financeiros e do património adequados ao desempenho das funções transferidas» (n.º 1) e que a repartição de competências «não pode determinar um aumento da despesa pública global prevista no ano da concretização» (n.º 2). A dúvida é saber se o n.º 1 dá às juntas um direito a meios suficientes e que alcance tem o limite do n.º 2.
+
+**1.2** O texto vem do projeto de lei quase sem alteração (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 13.º). Na discussão na generalidade, um dos proponentes apresentou a transferência dos recursos humanos e financeiros como o segundo pilar da reforma e afirmou que a proposta não custaria «mais um cêntimo ao Orçamento do Estado» (Diário da Assembleia da República, I série, n.º 79, de 2 de março de 2012 (reunião plenária de 1 de março de 2012), pp. 38-46, p. 40). Os meios humanos têm regra própria no artigo 16.º e os financeiros no artigo 17.º; o património não tem preceito que o concretize. A fórmula do n.º 2 foi depois repetida, palavra por palavra, para a delegação e para a repartição de competências entre municípios e freguesias (artigos 29.º, n.º 4, e 39.º, n.º 6, da Lei n.º 50/2018, de 16 de agosto).
+
+**1.3** O Tribunal Central Administrativo Sul retirou do preceito um princípio de neutralidade da despesa: se as competências passam a título definitivo, os recursos que lhes estão afetos, designadamente humanos, passam do mesmo modo, «sob pena da violação do princípio de neutralidade da despesa» (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco, sumário, IV). A lei orçamental para 2014 mandou financiar as transferências para as freguesias do concelho «por dedução às receitas do município» (Lei n.º 83-C/2013, de 31 de dezembro (Orçamento do Estado para 2014), artigos 84.º e 85.º), e a exposição de motivos da alteração de 2015 apresenta a correção dos montantes como feita «por contrapartida da alteração das transferências para o município, assegurando a neutralidade do Orçamento do Estado» (Projeto de Lei n.º 888/XII (PSD e PS), «Primeira alteração à Lei n.º 56/2012, de 8 de novembro, que estabelece a reorganização administrativa de Lisboa», de 23 de abril de 2015 (Diário da Assembleia da República, II série-A, n.º 117, de 23 de abril de 2015), exposição de motivos).
+
+**1.4** Quanto ao património, as fontes publicadas mostram que a transferência se fez por autos celebrados entre o município e cada freguesia, que identificam os equipamentos e os recursos financeiros associados (Tribunal de Contas (2.ª Secção), Relatório de auditoria n.º 3/2023, de 9 de março de 2023 (auditoria a casos de risco identificados em denúncias na área da contratação pública nas autarquias locais: uma freguesia do concelho de Lisboa), ponto 52), e que parte das instalações foi posta à disposição das juntas em comodato (Borges, José António Barbosa, *A Reforma Administrativa de Lisboa de 2013*, dissertação de mestrado em Economia e Políticas Públicas, ISCTE-IUL, 2021, p. 17). A lei orçamental para 2014 refere-se a esse documento como «auto de efetivação da transferência das competências» (artigo 85.º, n.º 4, alínea b), da Lei n.º 83-C/2013, de 31 de dezembro) (Lei n.º 83-C/2013, art. 85.º, cit.).
+
+**1.5** Entende-se que o n.º 1 é um princípio dirigido a quem reparte os meios: o legislador, no artigo 17.º, a assembleia municipal e a câmara, no artigo 16.º, e as partes, nos autos. Não quantifica os meios nem faz depender deles a titularidade das competências, que a lei não condiciona; a insuficiência corrige-se por lei, como em 2015 e em 2023 (anot. 1.2 ao artigo 17.º e anot. 1.4 ao artigo 17.º), ou por contrato de delegação com recursos próprios (artigo 14.º).
+
+**1.6** Crê-se que o n.º 2 se refere ao momento da repartição, o «ano da concretização», e ao conjunto da despesa do município e das freguesias: o que as juntas recebem é o que o município deixa de gastar. Não impede que a lei, mais tarde, reforce os recursos, como fez ao criar o reforço do artigo 17.º, n.º 2, que não é deduzido às receitas do município (anot. 2.2 ao artigo 17.º). Poderia objetar-se que a neutralidade é um limite permanente; mas a letra refere-a a um ano determinado, e o RJAL trata-a como requisito a demonstrar na concretização da transferência (artigo 115.º, n.º 3, alínea a), do RJAL).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 16.º — Recursos humanos
+
+1 - A atribuição das novas competências às juntas de freguesia determina a transição do pessoal adequado aos serviços ou equipamentos transferidos, mantendo a plenitude dos direitos adquiridos, designadamente o direito à mobilidade para quaisquer serviços ou organismos da administração central e local.
+2 - Sob proposta da Câmara Municipal de Lisboa, cabe à Assembleia Municipal definir os critérios da transição do pessoal.
+3 - A efetivação da transição do pessoal cabe à Câmara Municipal de Lisboa, após consulta às juntas de freguesia envolvidas.
+
+#### Antecedentes
+
+- **Artigo 66.º, n.os 3 e 4 da Lei n.º 169/99, de 18 de setembro**, na redação da Lei Orgânica n.º 1/2011, de 30 de novembro — Na delegação por protocolo, a câmara podia destacar funcionários para a junta, sem prazo e enquanto subsistisse a delegação; a Lei n.º 56/2012 liga à atribuição legal de competências a transição do pessoal.
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 13.º** — As competências que a câmara conserva não determinam transição de pessoal.
+- **Lei n.º 56/2012, de 8 de novembro, art. 15.º** — A atribuição de competências é acompanhada dos meios humanos adequados, sem aumento da despesa pública global.
+- **RJAL, art. 122.º, n.º 3** — Na delegação, a afetação de recursos humanos por mobilidade vale pelo período do contrato.
+- **RJAL, art. 24.º** — Demais competências legais da assembleia municipal.
+- **Decreto-Lei n.º 57/2019, de 30 de abril, art. 8.º** — Transição de trabalhadores para as freguesias no regime geral, por acordo, com sucessão na posição de empregador.
+
+#### Anotações
+
+**1. Transição definitiva do pessoal — n.º 1**
+
+**1.1** O n.º 1 do artigo 16.º dispõe que a atribuição das novas competências «determina a transição do pessoal adequado aos serviços ou equipamentos transferidos, mantendo a plenitude dos direitos adquiridos, designadamente o direito à mobilidade para quaisquer serviços ou organismos da administração central e local». A dúvida é saber se a transição muda o empregador a título definitivo ou se é uma afetação temporária, e o que garantem os «direitos adquiridos».
+
+**1.2** Na lei anterior, a delegação por protocolo permitia à câmara destacar funcionários para a junta, destacamento que se mantinha «enquanto subsistir a delegação de competências» (artigo 66.º, n.º 4, da Lei n.º 169/99, de 18 de setembro) (Lei n.º 169/99, de 18 de setembro, na redação da Lei Orgânica n.º 1/2011, de 30 de novembro). O n.º 1 já constava do projeto de lei (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 14.º) e usa o verbo «determina»: a transição é efeito da atribuição das competências, não de acordo. No regime geral, a transição dos trabalhadores para as freguesias «pode» ser acordada entre o município e a freguesia e implica «a sucessão na posição jurídica entre os empregadores públicos» (artigo 8.º, n.os 1 e 2, do Decreto-Lei n.º 57/2019, de 30 de abril); na delegação, a afetação por mobilidade vale pelo período do contrato (artigo 122.º, n.º 3, do RJAL).
+
+**1.3** O Tribunal Central Administrativo Sul julgou que a transição opera a título definitivo, com passagem dos trabalhadores para o mapa de pessoal da freguesia, e confirmou a sentença que nela vira uma sucessão na posição de empregador público; afastou a aplicação do artigo 122.º, n.º 3, do RJAL, próprio da delegação (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco, sumário, IV). A decisão e o seu alcance estão tratados na anot. 1.5 ao artigo 117.º do RJAL; v. também a anot. 3.2 ao artigo 122.º do RJAL. Gato já lera o preceito no sentido de os trabalhadores passarem a integrar os quadros das juntas «a partir do momento em que se consuma a transferência de competências» (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, p. 35).
+
+**1.4** O acórdão relata que os critérios aprovados pela assembleia municipal garantiam aos trabalhadores a manutenção do vínculo de emprego público, da carreira, da categoria e da posição remuneratória, e previam o regresso ao município por mobilidade, nos termos gerais, com reserva de lugares no mapa de pessoal municipal (Ac. do TCA Sul de 7 de junho de 2023, proc. n.º 1165/14.0BELSB, cit.). Em 2015 foi discutido no Parlamento, em conjunto com a alteração do artigo 17.º (Diário da Assembleia da República, I série, n.º 83, de 8 de maio de 2015 (reunião plenária de 7 de maio de 2015), pp. 30-36, pp. 31 e 32), um projeto que aditava ao artigo 16.º três números: o trabalhador transitado que o requeresse gozaria do «direito de ser nomeado» quando o município abrisse procedimento concursal para a respetiva carreira, e poderia optar pelo regresso decorridos cinco anos da transição (Projeto de Lei n.º 890/XII/4.ª (BE), «Aprofunda os direitos dos trabalhadores do município de Lisboa que tenham sido transferidos para as freguesias ao abrigo da Lei n.º 56/2012, de 8 de novembro, procedendo à sua primeira alteração», de 30 de abril de 2015, artigo 2.º). O projeto foi rejeitado na generalidade, em 8 de maio de 2015 (Assembleia da República, página da iniciativa «Projeto de Lei n.º 890/XII/4.ª» (tramitação e votações), consultada em 8 de dezembro de 2026), e a Lei n.º 85/2015, de 7 de agosto, não alterou o artigo 16.º (Lei n.º 85/2015, de 7 de agosto).
+
+**1.5** Entende-se que a transição é efeito legal da atribuição das competências e é definitiva: o trabalhador passa a ter a freguesia por empregador, sem alteração do vínculo, da carreira e da categoria. O «direito à mobilidade» que a lei ressalva é o da lei geral, que o trabalhador conserva na freguesia como o tinha no município; não é um direito de regresso. Crê-se que, se uma revisão do elenco do artigo 13.º fizer regressar à câmara competências já exercidas pelas juntas, o pessoal que lhes está afeto as deve acompanhar, pela mesma razão que o fez transitar (artigo 15.º, n.º 1).
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Critérios e efetivação da transição — n.os 2 e 3**
+
+**2.1** O n.º 2 do artigo 16.º confia à assembleia municipal, sob proposta da câmara, a definição dos «critérios da transição do pessoal»; o n.º 3 atribui à câmara a «efetivação» da transição, «após consulta às juntas de freguesia envolvidas». A dúvida é saber que valor tem a consulta e por que ato se efetiva a transição.
+
+**2.2** A definição dos critérios é uma das competências que a lei especial dá à assembleia municipal fora do elenco do RJAL (artigo 24.º do RJAL). O Tribunal Central Administrativo Sul descreve o procedimento seguido: a assembleia municipal aprovou os critérios; a câmara, depois de reuniões com as juntas e de audiência dos trabalhadores abrangidos, aprovou uma lista nominativa e fixou a data em que a transição se operava (Ac. do TCA Sul de 7 de junho de 2023, proc. n.º 1165/14.0BELSB, cit.). No regime geral, a transição produz efeitos com a publicação da lista nominativa no Diário da República (artigo 8.º, n.º 10, do Decreto-Lei n.º 57/2019, de 30 de abril), formalidade que esta lei não exige.
+
+**2.3** Entende-se que a consulta às juntas é formalidade obrigatória e não vinculativa: a lei exige que sejam ouvidas, não que concordem, e a decisão é da câmara, dentro dos critérios da assembleia municipal. A adequação do pessoal mede-se pelos «serviços ou equipamentos transferidos» (n.º 1) e pelo artigo 15.º, n.º 1, pelo que não transita o pessoal afeto às competências que a câmara conserva nos termos do artigo 13.º. Dizia-o a proposta municipal de critérios, dada como provada: permaneceriam no mapa de pessoal do município os trabalhadores afetos às competências indispensáveis à gestão direta pela câmara. A sentença confirmada pelo Tribunal Central Administrativo Sul, ao transcrever a proposta, corta esse trecho; diz apenas que as competências conservadas pela câmara «não determinam uma distribuição de recursos» (Ac. do TCA Sul de 7 de junho de 2023, proc. n.º 1165/14.0BELSB, cit.). Crê-se que a falta de consulta vicia o ato de efetivação, por preterição de formalidade que a lei impõe.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 17.º — Recursos financeiros
+
+1 - A atribuição das novas competências às juntas de freguesia implica a afetação dos seguintes recursos financeiros no ano de 2015:
+a) Belém - € 2 952 142,38;
+b) Ajuda - € 1 729 072,65;
+c) Alcântara - € 2 119 615,53;
+d) Benfica - € 3 882 893,31;
+e) São Domingos de Benfica - € 2 858 004,74;
+f) Alvalade - € 3 424 938,19;
+g) Marvila - € 3 990 216,80;
+h) Areeiro - € 2 437 788,48;
+i) Santo António - € 2 269 473,03;
+j) Santa Maria Maior - € 4 580 905,53;
+k) Estrela - € 2 733 905,43;
+l) Campo de Ourique - € 2 105 905,13;
+m) Misericórdia - € 3 052 741,61;
+n) Arroios - € 2 976 859,74;
+o) Beato - € 1 720 013,58;
+p) São Vicente - € 2 250 131,78;
+q) Avenidas Novas - € 3 456 261,62;
+r) Penha de França - € 2 291 269,90;
+s) Lumiar - € 3 457 607,15;
+t) Carnide - € 2 550.779,06;
+u) Santa Clara - € 2 721 512,13;
+v) Olivais - € 4 382 075,11;
+w) Campolide - € 1 684 763,47;
+x) Parque das Nações - € 3 357 148,78.
+2 - Adicionalmente aos recursos previstos no número anterior, é transferido anualmente do Orçamento do Estado um montante a título de reforço relativo ao acréscimo por imposição legal verificado na despesa salarial, correspondente ao exercício das competências transferidas nos termos do artigo 12.º:
+a) Belém - 442 453,10 €;
+b) Ajuda - 224 176,23 €;
+c) Alcântara - 342 163,73 €;
+d) Benfica - 796 415,57 €;
+e) São Domingos de Benfica - 277 270,61 €;
+f) Alvalade - 530 943,71 €;
+g) Marvila - 536 843,09 €;
+h) Areeiro - 466 050,59 €;
+i) Santo António - 312 666,85 €;
+j) Santa Maria Maior - 755 119,95 €;
+k) Estrela - 424 754,97 €;
+l) Campo de Ourique - 401 157,47 €;
+m) Misericórdia - 525 044,34 €;
+n) Arroios - 690 226,83 €;
+o) Beato - 300 868,10 €;
+p) São Vicente - 371 660,60 €;
+q) Avenidas Novas - 412 956,22 €;
+r) Penha de França - 300 868,10 €;
+s) Lumiar - 584 038,09 €;
+t) Carnide - 401 157,47 €;
+u) Santa Clara - 613 534,96 €;
+v) Olivais - 525 044,34 €;
+w) Campolide - 401 157,47 €;
+x) Parque das Nações - 365 761,23 €.
+3 - Para além das transferências financeiras previstas no artigo 37.º da Lei n.º 73/2013, de 3 de setembro, e das transferências financeiras previstas nos n.os 1 e 2, as freguesias situadas no concelho de Lisboa têm anualmente direito a um montante previsto no Orçamento do Estado, que resulta da atualização dos valores definidos nos números anteriores por aplicação da percentagem de variação do índice de preços no consumidor - anual, da Área Metropolitana de Lisboa, relativo ao ano anterior ao da elaboração do Orçamento do Estado e divulgado pela autoridade estatística nacional.
+4 - Os recursos financeiros previstos no presente artigo são transferidos mensalmente até ao dia 15 de cada mês.
+
+*Redacção: Lei n.º 85/2015, de 07/08; Lei n.º 42/2016, de 28/12; Lei n.º 114/2017, de 29/12; Lei n.º 82/2023, de 29/12.*
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 12.º e 15.º** — Competências a que os recursos correspondem e princípio de que são acompanhadas dos meios adequados.
+- **Lei n.º 73/2013, de 3 de setembro, art. 36.º e 37.º** — Fundo de Financiamento das Freguesias e transferências financeiras para as freguesias, a que os montantes do artigo 17.º acrescem.
+- **Decreto-Lei n.º 57/2019, de 30 de abril, art. 6.º, n.º 3, e 9.º** — No regime geral, os recursos provêm do orçamento municipal, pagam-se por dedução às transferências do Estado para o município e podem ser alterados por acordo.
+- **Lei n.º 85/2015, de 7 de agosto, art. 2.º e 3.º** — Nova redação dos n.os 1 e 2 e regra transitória para 2015.
+- **Lei n.º 42/2016, de 28 de dezembro, art. 257.º** — Nova redação dos n.os 2 e 3.
+- **Lei n.º 114/2017, de 29 de dezembro, art. 81.º** — Nova redação do n.º 2.
+- **Lei n.º 82/2023, de 29 de dezembro, art. 301.º** — Aditamento do atual n.º 2 e renumeração dos seguintes.
+
+#### Anotações
+
+**1. Sucessivas redações do artigo — artigo**
+
+**1.1** Na redação original, o artigo 17.º tinha três números. O n.º 1 fixava, por freguesia, os recursos a afetar «no primeiro ano do primeiro mandato após a entrada em vigor da presente lei». O n.º 2 dava às freguesias do concelho, para além das transferências da lei das finanças locais então vigente, um montante anual previsto na lei do Orçamento do Estado, resultante da atualização daqueles valores «por aplicação do índice de inflação anual para o concelho de Lisboa». O n.º 3 mandava transferir os recursos em quatro prestações iguais, até ao dia 15 do primeiro mês de cada trimestre (Lei n.º 56/2012, de 8 de novembro, na redação original (Diário da República, 1.ª série, n.º 216, de 8 de novembro de 2012, pp. 6454-6459)). As transferências que o n.º 2 ressalvava eram as do artigo 31.º da Lei n.º 2/2007, de 15 de janeiro: os montantes do Fundo de Financiamento das Freguesias, inscritos anualmente na lei do Orçamento e transferidos «trimestralmente até ao dia 15 do 1.º mês do trimestre correspondente» (Lei n.º 2/2007, de 15 de janeiro (Lei das Finanças Locais), na redação original, artigo 31.º, n.os 1 e 2, na redação original).
+
+**1.2** A Lei n.º 85/2015, de 7 de agosto, substituiu os montantes do n.º 1, agora referidos ao «ano de 2015», subindo uns e descendo outros, atualizou no n.º 2 a remissão para o artigo 37.º da Lei n.º 73/2013, de 3 de setembro, e afastou em 2015 a regra das prestações de igual valor (artigos 2.º e 3.º) (Lei n.º 85/2015, de 7 de agosto). A exposição de motivos justifica-a com o «desajustamento» dos montantes originais, verificado pela câmara e pelas juntas na avaliação da reforma, que o município vinha corrigindo por transferências suas, mecanismo que, diz, «não assegura uma verdadeira autonomia» das freguesias (Projeto de Lei n.º 888/XII (PSD e PS), «Primeira alteração à Lei n.º 56/2012, de 8 de novembro, que estabelece a reorganização administrativa de Lisboa», de 23 de abril de 2015 (Diário da Assembleia da República, II série-A, n.º 117, de 23 de abril de 2015), exposição de motivos).
+
+**1.3** A lei orçamental para 2016 mandara já atender, nesse ano, ao «Índice de Preços no Consumidor - Área Metropolitana de Lisboa» na aplicação do n.º 2 e afastara, também só para esse ano, a regra das quatro prestações de igual valor do n.º 3 (Lei n.º 7-A/2016, de 30 de março (Orçamento do Estado para 2016), artigo 44.º, artigo 44.º, n.º 8; Lei n.º 7-A/2016, de 30 de março (Orçamento do Estado para 2016), artigo 45.º, artigo 45.º, n.º 4). A Lei n.º 42/2016, de 28 de dezembro (artigo 257.º), substituiu no n.º 2 o índice de inflação do concelho pelo «Índice de Preços no Consumidor — Área Metropolitana de Lisboa» e passou as transferências do n.º 3 a mensais, até ao dia 15 (Lei n.º 42/2016, de 28 de dezembro (Orçamento do Estado para 2017), artigos 63.º e 257.º). A Lei n.º 114/2017, de 29 de dezembro (artigo 81.º), precisou o critério: a atualização faz-se pela percentagem de variação do índice de preços no consumidor anual da Área Metropolitana de Lisboa, «relativo ao ano anterior ao da elaboração do Orçamento do Estado e divulgado pela autoridade estatística nacional» (Lei n.º 114/2017, de 29 de dezembro (Orçamento do Estado para 2018), artigos 80.º e 81.º).
+
+**1.4** A Lei n.º 82/2023, de 29 de dezembro (artigo 301.º), aditou o atual n.º 2: um montante anual, fixado por freguesia e transferido do Orçamento do Estado, «a título de reforço relativo ao acréscimo por imposição legal verificado na despesa salarial, correspondente ao exercício das competências transferidas nos termos do artigo 12.º». O anterior n.º 2 passou a n.º 3, e a atualização passou a incidir sobre os valores «definidos nos números anteriores», isto é, os dos n.os 1 e 2; o anterior n.º 3 passou a n.º 4 (Lei n.º 82/2023, de 29 de dezembro (Orçamento do Estado para 2024), artigos 55.º e 301.º). É esta a redação em vigor.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**2. Natureza e financiamento das transferências — n.os 1 a 3**
+
+**2.1** O artigo 17.º fala em «afetação» de recursos às freguesias (n.º 1), em montante «transferido anualmente do Orçamento do Estado» (n.º 2) e em montante «previsto no Orçamento do Estado» (n.º 3), mas não diz quem suporta os valores dos n.os 1 e 3. A dúvida é saber se são transferências do Estado ou do município e que relação têm com o Fundo de Financiamento das Freguesias.
+
+**2.2** As leis do Orçamento consultadas respondem no mesmo sentido. A de 2014 dispôs que as transferências do artigo 17.º «são financiadas por dedução às receitas do município», por ordem, do Fundo de Equilíbrio Financeiro, da participação variável no IRS, da derrama e do imposto municipal sobre imóveis, sendo os montantes retidos e entregues às freguesias pela Direção-Geral das Autarquias Locais (artigo 85.º da Lei n.º 83-C/2013, de 31 de dezembro) (Lei n.º 83-C/2013, de 31 de dezembro (Orçamento do Estado para 2014), artigos 84.º e 85.º). As leis de 2015 a 2019 repetem o mecanismo (Lei n.º 82-B/2014, de 31 de dezembro (Orçamento do Estado para 2015), artigo 88.º, artigo 88.º; Lei n.º 7-A/2016, artigo 45.º, cit., artigo 45.º; Lei n.º 42/2016, arts. 63.º e 257.º, cit., artigo 63.º; Lei n.º 114/2017, arts. 80.º e 81.º, cit., artigo 80.º; Lei n.º 71/2018, de 31 de dezembro (Orçamento do Estado para 2019), artigo 85.º, artigo 85.º); a de 2020 junta às receitas deduzidas a participação na receita do IVA (Lei n.º 2/2020, de 31 de março (Orçamento do Estado para 2020), artigo 104.º, artigo 104.º, n.º 2), e as de 2021 a 2023 mantêm-na (Lei n.º 75-B/2020, de 31 de dezembro (Orçamento do Estado para 2021), artigo 108.º, artigo 108.º; Lei n.º 12/2022, de 27 de junho (Orçamento do Estado para 2022), artigo 82.º, artigo 82.º; Lei n.º 24-D/2022, de 30 de dezembro (Orçamento do Estado para 2023), artigo 59.º, artigo 59.º). A de 2024 ressalva o reforço do n.º 2, transferido «Adicionalmente» e sem dedução (artigo 55.º da Lei n.º 82/2023) (Lei n.º 82/2023, arts. 55.º e 301.º, cit.); as de 2025 e 2026 mantêm o regime e fixam os valores de cada freguesia (Lei n.º 45-A/2024, de 31 de dezembro (Orçamento do Estado para 2025), artigos 124.º e 257.º, artigos 124.º e 257.º; Lei n.º 73-A/2025, de 30 de dezembro (Orçamento do Estado para 2026), artigos 103.º e 201.º).
+
+**2.3** Gato sublinha que a verba das freguesias do concelho «não resulta da aplicação da fórmula de cálculo do FFF, como nas demais freguesias, mas é deduzida integralmente das receitas do município» (Gato, João Pedro, *A mudança no contexto da organização administrativa do território – As freguesias portuguesas depois de 2013*, dissertação de mestrado, ISCTE-IUL, 2014, p. 34). O Tribunal de Contas descreve-a como montante previsto no Orçamento do Estado «por dedução às receitas do Município», transferido pela Direção-Geral das Autarquias Locais (Tribunal de Contas (2.ª Secção), Relatório de auditoria n.º 3/2023, de 9 de março de 2023 (auditoria a casos de risco identificados em denúncias na área da contratação pública nas autarquias locais: uma freguesia do concelho de Lisboa), ponto 51). A exposição de motivos de 2015 fala em recursos do Orçamento do Estado «que até então pertenciam ao Município» (Projeto de Lei n.º 888/XII, cit., exposição de motivos). As leis orçamentais para 2015 e 2016 contavam esses montantes na subvenção geral para as freguesias, ao lado do Fundo de Financiamento das Freguesias (Lei n.º 82-B/2014, de 31 de dezembro (Orçamento do Estado para 2015), artigo 87.º, artigo 87.º, n.º 6, alínea c); Lei n.º 7-A/2016, artigo 44.º, cit., artigo 44.º, n.º 6, alínea c)).
+
+**2.4** Entende-se que os montantes dos n.os 1 e 3 são transferências do Orçamento do Estado para as freguesias, a que estas têm direito por força da lei, mas financiadas à custa das receitas que o Estado entregaria ao município: quem suporta o encargo é o município, que, todavia, não decide o valor, não o paga e não o pode reter. O reforço do n.º 2 é encargo do Estado. Os três acrescem ao Fundo de Financiamento das Freguesias (n.º 3; artigos 36.º e 37.º da Lei n.º 73/2013, de 3 de setembro).
+
+**2.5** No regime geral, os recursos das competências transferidas «provêm do orçamento municipal, após deliberação das assembleias municipal e de freguesia», embora sejam pagos pela mesma técnica de dedução às transferências do Estado para o município (artigo 9.º, n.os 1 e 2, do Decreto-Lei n.º 57/2019, de 30 de abril). Crê-se que a diferença entre os dois regimes não está no modo de pagamento, mas em quem fixa o valor: ali, as duas autarquias, por deliberação dos seus órgãos; aqui, a lei.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+**3. Atualização e revisão dos montantes — n.os 3 e 4**
+
+**3.1** O n.º 3 do artigo 17.º dá às freguesias do concelho, em cada ano, «direito a um montante previsto no Orçamento do Estado, que resulta da atualização dos valores definidos nos números anteriores» pela variação do índice de preços no consumidor da Área Metropolitana de Lisboa; o n.º 4 manda transferir os recursos «mensalmente até ao dia 15 de cada mês». A dúvida é saber se a lei orçamental está vinculada ao critério e como se reveem os valores de base.
+
+**3.2** Desde 2017 o critério é determinado: a percentagem de variação anual do índice, no ano anterior ao da elaboração do Orçamento, divulgada pela autoridade estatística (anot. 1.3). As leis orçamentais fixam o montante global e têm-lhe juntado, desde 2024, «uma atualização extraordinária em face do aumento da despesa com massa salarial afeta às competências transferidas» (Lei n.º 82/2023, arts. 55.º e 301.º, cit., artigo 55.º; Lei n.º 45-A/2024, artigos 124.º e 257.º, cit., artigo 124.º, n.º 1; Lei n.º 73-A/2025, cit., artigo 103.º, n.º 1). Os valores de base só foram revistos por lei: em 2015, depois de uma ponderação entre a câmara e as juntas das «assimetrias» verificadas (Diário da Assembleia da República, I série, n.º 83, de 8 de maio de 2015 (reunião plenária de 7 de maio de 2015), pp. 30-36, p. 31) e sem oposição do município, que a ANMP consultou (Associação Nacional de Municípios Portugueses, ofício OFI_506/2015/FD, de 15 de maio de 2015, à Comissão de Ambiente, Ordenamento do Território e Poder Local, sobre o Projeto de Lei n.º 888/XII), e em 2023, com o reforço do n.º 2.
+
+**3.3** Entende-se que o n.º 3 confere um direito à atualização pelo critério que enuncia: a lei orçamental, na falta de disposição que expressamente o afaste para o ano em causa, deve inscrever pelo menos o valor que dele resulta. A lei não prevê procedimento de revisão dos valores de base por acordo entre o município e cada freguesia, ao contrário do regime geral, em que os recursos do auto de transferência «podem ser alterados por acordo» (artigo 6.º, n.º 3, do Decreto-Lei n.º 57/2019, de 30 de abril). A revisão depende, por isso, de alteração do artigo 17.º ou da lei orçamental; o que o município e a junta podem acordar é a delegação de outras competências, com recursos próprios (artigo 14.º).
+
+**3.4** Poderia objetar-se que a lei orçamental tem o mesmo valor que esta lei e pode, em cada ano, fixar livremente o montante. Assim é quanto ao poder; mas o artigo 17.º, n.º 3, fala em «direito» e em valor que «resulta» da atualização, o que faz do critério a regra e do afastamento a exceção, que tem de ser expressa, como foi o afastamento, só para 2016, da regra das prestações de igual valor (anot. 1.3). O calendário segue o do Fundo de Financiamento das Freguesias: a redação original copiava o trimestral do artigo 31.º, n.º 2, da Lei n.º 2/2007 (anot. 1.1), e o n.º 4 acompanha o atual, de transferência mensal até ao dia 15 (artigo 37.º, n.º 2, da Lei n.º 73/2013, de 3 de setembro).
+
+**3.5** Direito aprovado e ainda não em vigor: a lei do Orçamento do Estado para 2027, aprovada em votação final global em 24 de novembro de 2026 (Assembleia da República, página da iniciativa Proposta de Lei n.º 110/XVII/2.ª (Orçamento do Estado para 2027), consultada em 8 de dezembro de 2026) e ainda não publicada, mantém o regime. O artigo 83.º da proposta, aprovado em comissão sem alterações, fixa o montante global com a mesma atualização extraordinária e transfere «Adicionalmente» o reforço do n.º 2, sem dedução às receitas do município (Proposta de Lei n.º 110/XVII/2.ª (Orçamento do Estado para 2027), artigos 83.º e 123.º, Diário da Assembleia da República, II série-A, n.º 15, 1.º suplemento, de 8 de outubro de 2026, artigo 83.º; Assembleia da República, Comissão de Orçamento, Finanças e Administração Pública, Guião de Comissão com Resultado das Votações da Proposta de Lei n.º 110/XVII/2.ª, reunião de 19 de novembro de 2026). Foi rejeitada em comissão uma proposta que aditava ao artigo 17.º um n.º 4, segundo o qual à atualização do reforço pelo índice de preços acresceria a atualização «na proporção da variação da base remuneratória da Administração Pública» (Proposta de alteração 2133C (PS) à Proposta de Lei n.º 110/XVII/2.ª (Orçamento do Estado para 2027), aditamento de um artigo 123.º-A, de 6 de novembro de 2026, artigo 17.º, n.º 4; Assembleia da República, Comissão de Orçamento, Finanças e Administração Pública, Guião de Comissão com Resultado das Votações da Proposta de Lei n.º 110/XVII/2.ª, reunião de 20 de novembro de 2026). Publicada nesses termos, a lei não altera o artigo 17.º.
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### Artigo 18.º — Entrada em vigor e produção de efeitos
+
+1 - Para efeitos de preparação da implementação do modelo de governo da cidade de Lisboa, designadamente da instalação das novas juntas de freguesia, a presente lei entra em vigor cinco dias após a sua publicação.
+2 - Os efeitos previstos na presente lei têm a sua eficácia plena na sequência das próximas eleições autárquicas.
+Aprovada em 12 de outubro de 2012.
+A Presidente da Assembleia da República, Maria da Assunção A. Esteves.
+Promulgada em 2 de novembro de 2012.
+Publique-se.
+O Presidente da República, Aníbal Cavaco Silva.
+Referendada em 5 de novembro de 2012.
+O Primeiro-Ministro, Pedro Passos Coelho.
+(ver documento original)
+
+#### Remissões
+
+- **Lei n.º 56/2012, de 8 de novembro, art. 10.º** — Comissões instaladoras das novas freguesias, a funcionar nos seis meses anteriores ao termo do mandato então em curso.
+- **Lei n.º 56/2012, de 8 de novembro, art. 12.º, 13.º, n.º 2, e 16.º, n.º 2** — Competências próprias das juntas e deliberações da assembleia municipal de que depende a sua concretização.
+- **Decreto-Lei n.º 57/2019, de 30 de abril, art. 11.º, n.º 1** — No regime geral, o município assegura as competências até ao auto de transferência de recursos.
+
+#### Anotações
+
+**1. Vigência e eficácia diferida — n.os 1 e 2**
+
+**1.1** O artigo 18.º separa a entrada em vigor da produção de efeitos. A lei entrou em vigor cinco dias após a publicação, para preparar a implementação do novo modelo, «designadamente da instalação das novas juntas de freguesia» (n.º 1); os efeitos nela previstos «têm a sua eficácia plena na sequência das próximas eleições autárquicas» (n.º 2). A dúvida é saber em que momento as competências do artigo 12.º passaram para as juntas: com as eleições de 2013, ou só com os atos que concretizaram a reforma.
+
+**1.2** O projeto de lei reunia as duas regras num artigo único (Projeto de Lei n.º 120/XII/1.ª (PSD e PS), «Reorganização Administrativa de Lisboa», de 15 de dezembro de 2011, Diário da Assembleia da República, II série-A, n.º 85, de 22 de dezembro de 2011, pp. 3-12, artigo 16.º). A lei foi aprovada em 12 de outubro de 2012 e publicada em 8 de novembro (Lei n.º 56/2012, de 8 de novembro, na redação original (Diário da República, 1.ª série, n.º 216, de 8 de novembro de 2012, pp. 6454-6459)). Os artigos 13.º, n.º 2, e 16.º, n.º 2, pedem deliberações da assembleia municipal para as quais a lei não fixa data. No regime geral, a lei disse expressamente que o município assegura as competências até ao auto de transferência (artigo 11.º, n.º 1, do Decreto-Lei n.º 57/2019, de 30 de abril); esta lei não tem norma equivalente.
+
+**1.3** A Lei n.º 81/2013, de 6 de dezembro, declarou, com natureza interpretativa e aplicação a Lisboa, que entre as eleições e a instalação dos órgãos eleitos os titulares dos órgãos se mantêm em funções «em nome e por conta» das novas freguesias (artigos 2.º, n.os 1, alínea a), e 4, e 5.º, n.º 1) (Lei n.º 81/2013, de 6 de dezembro); o guião das comissões de coordenação, sem caráter vinculativo, datou das eleições a existência das freguesias criadas por agregação (Comissões de Coordenação e Desenvolvimento Regional, «Guião de Perguntas e Respostas sobre a transição para o novo mapa de freguesias», 2013, p. 2). Nenhum diz quando se exercem as competências do artigo 12.º.
+
+**1.4** Num litígio em que uma freguesia do concelho impugnava um contrato celebrado pelo município depois das eleições de 2013, a primeira instância entendeu que do n.º 2 «apenas decorre que a transferência de competências não pode ter lugar antes» da data das eleições, que a lei não define a data em que as competências do artigo 12.º passam a ser exercidas pelas freguesias e que estas não se transferem por mero efeito da lei; a freguesia sustentava que o legislador só condicionara a eficácia às eleições. O Tribunal Central Administrativo Sul não conheceu do recurso, por razões processuais (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 23 de setembro de 2021, processo n.º 1043/15.5BELSB, relatora Ana Cristina Lameira).
+
+**1.5** A lei orçamental para 2014 fez depender a entrega de três das quatro prestações anuais da receção de um «auto de efetivação da transferência das competências» outorgado pela câmara e por cada junta, sob pena de as verbas reverterem para o município (artigo 85.º, n.º 4, da Lei n.º 83-C/2013, de 31 de dezembro) (Lei n.º 83-C/2013, de 31 de dezembro (Orçamento do Estado para 2014), artigos 84.º e 85.º). O TCA Sul não viu aí uma norma interpretativa que fizesse depender a transferência da vontade do município, mas uma regra excecional contra atrasos na outorga dos autos (Acórdão do Tribunal Central Administrativo Sul (Secção de Contencioso Administrativo), de 7 de junho de 2023, processo n.º 1165/14.0BELSB, relator Frederico Macedo Branco). Em 2015, um dos proponentes da alteração disse no Parlamento que a implementação «ocorreu na sequência das eleições autárquicas com a definição, em concreto, dos recursos, equipamentos e meios a transferir» (Diário da Assembleia da República, I série, n.º 83, de 8 de maio de 2015 (reunião plenária de 7 de maio de 2015), pp. 30-36, p. 31).
+
+**1.6** A lei não resolve expressamente a questão. Entende-se que a titularidade das competências do artigo 12.º resulta da lei e não de ato do município: tornou-se eficaz com a instalação dos órgãos eleitos em 2013, sem dependência de acordo. A expressão «na sequência» não equivale, porém, a «na data»: a lei pressupõe atos de concretização, sem os quais o perímetro das competências das juntas não se conhece (o elenco do artigo 13.º, n.º 2) nem os meios as acompanham (artigos 15.º a 17.º). Crê-se que, até esses atos, a câmara continuou a assegurar as tarefas, por não poder haver interrupção do serviço, sem que os seus atos de gestão sejam inválidos só por isso.
+
+**1.7** Poderia objetar-se que esta leitura deixa ao município o poder de adiar a transferência, atrasando as deliberações. A lei orçamental para 2014 respondeu a esse risco ao fixar um termo para os autos; crê-se que, decorrido o tempo necessário à concretização, a competência se exerce pelas juntas e a câmara já não a pode invocar. A questão interessa hoje aos atos daquele período e às revisões do elenco do artigo 13.º (anot. 2.4 ao artigo 13.º).
 *Redigido com assistência de IA; da responsabilidade do autor.*
 
 ## Lei n.º 73/2013, de 3 de setembro — Regime financeiro das autarquias locais e entidades intermunicipais (artigos anotados)

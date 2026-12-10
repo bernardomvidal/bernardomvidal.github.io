@@ -1,7 +1,7 @@
 # Bernardo Vidal — poder local em aberto — conteúdo integral
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-12-09
+- Gerado em: 2026-12-10
 - Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
@@ -2286,7 +2286,9 @@ A prossecução das atribuições e o exercício das competências das autarquia
 
 **2.7** Crê-se que o dever de paridade vincula a proposta do presidente em qualquer modalidade de eleição, porque a proposta é materialmente a lista de candidatos. Quanto à sanção, a CCDR Alentejo e a CCDR Centro estendem a nulidade à eleição uninominal; entende-se, com a CCDR Lisboa e Vale do Tejo, que a nulidade do artigo 4.º, n.º 2, da Lei da Paridade vale para a eleição por lista, porque a lei fala de «eleição de listas» e a nulidade não se estende por analogia. Na eleição uninominal a violação gera anulabilidade, salvo impossibilidade de facto registada em ata.
 
-**2.8** A eleição sob proposta de outros membros é anulável, e a de lista não paritária é nula. Na eleição uninominal, o desrespeito da paridade é anulável, e a impossibilidade de facto deve constar da ata; segundo a CCDR Centro, só a renúncia ao mandato na junta depois de eleitos a cria, não a declaração prévia de indisponibilidade (artigo 76.º da Lei n.º 169/99). A vaga de vogal preenche-se por nova eleição sob proposta do presidente, e crê-se que a paridade se afere então pelo conjunto dos vogais.
+**2.8** A eleição sob proposta de outros membros é anulável, e a de lista não paritária é nula. O TCA Norte julgou nula a eleição por listas de vogais que o presidente da junta não propusera, por ter atingido «o momento mais essencial do acto eleitoral», mas fê-lo ao abrigo do Código de 1991, que admitia a nulidade por falta de elementos essenciais (Acórdão do Tribunal Central Administrativo Norte (1.ª Secção do Contencioso Administrativo), de 9 de junho de 2010, processo n.º 01295/09.0BEVIS, relator Lino José Baptista Rodrigues Ribeiro, ponto 3.2). Entende-se que a solução não se mantém no Código atual, em que só são nulos os atos para que a lei o comine expressamente ou previstos no artigo 161.º, n.º 2, e os demais são anuláveis (artigos 161.º, n.º 1, e 163.º, n.º 1, do CPA).
+
+**2.9** Na eleição uninominal, o desrespeito da paridade é anulável, e a impossibilidade de facto deve constar da ata; segundo a CCDR Centro, só a renúncia ao mandato na junta depois de eleitos a cria, não a declaração prévia de indisponibilidade (artigo 76.º da Lei n.º 169/99). A vaga de vogal preenche-se por nova eleição sob proposta do presidente, e crê-se que a paridade se afere então pelo conjunto dos vogais.
 *Redigido com assistência de IA; da responsabilidade do autor.*
 
 #### Ver também
@@ -10683,7 +10685,7 @@ Os municípios concretizam a delegação de competências nas freguesias em todo
 
 **1.5** Entende-se que o acordo era um contrato interadministrativo de conteúdo vinculado, com dever de negociar mas sem conteúdo imposto, cujos termos os órgãos deliberativos podiam alterar antes da celebração. Os acordos celebrados antes de 17 de agosto de 2018, data de entrada em vigor da Lei n.º 50/2018 (artigo 43.º, n.º 1), mantêm-se até a freguesia assumir as competências, o que só sucede com o auto de transferência, e podem ser prorrogados até lá; o seu conteúdo financeiro é o mínimo dos recursos a transferir. Poderia objetar-se que os acordos teriam caducado em 1 de janeiro de 2021, quando todas as competências se consideraram transferidas (artigo 4.º, n.º 3, da Lei n.º 50/2018); mas o artigo 41.º, n.º 3, liga a caducidade à assunção das competências, e o Decreto-Lei n.º 57/2019 só a dá por verificada com o auto (artigo 11.º, n.º 1), e a leitura contrária deixaria a freguesia sem recursos e sem título.
 
-**1.6** A junta com acordo anterior a 2018 tem direito ao seu cumprimento, incluindo as atualizações nele previstas, até ao auto, e a negociação da transferência parte desses valores como mínimo. A resolução de um acordo sobrevivente continua sujeita a autorização das duas assembleias (artigos 9.º, n.º 1, alínea g), e 25.º, n.º 1, alínea l)); sobre a cessação, ver anot. 1 ao artigo 134.º.
+**1.6** A junta com acordo anterior a 2018 tem direito ao seu cumprimento, incluindo as atualizações nele previstas, até ao auto, e a negociação da transferência parte desses valores como mínimo. A resolução de um acordo sobrevivente continua sujeita a autorização das duas assembleias (artigos 9.º, n.º 1, alínea g), e 25.º, n.º 1, alínea l)); sobre a cessação, ver anot. 1 ao artigo 134.º. Os acordos celebrados entre 17 de agosto de 2018 e o Decreto-Lei n.º 57/2019 suscitam a mesma questão, à luz do artigo 41.º da Lei n.º 50/2018.
 *Redigido com assistência de IA; da responsabilidade do autor.*
 
 **2. Prazo de 180 dias e falta de acordo — n.º 1**

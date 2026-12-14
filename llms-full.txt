@@ -1,7 +1,7 @@
 # Bernardo Vidal — poder local em aberto — conteúdo integral
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-12-10
+- Gerado em: 2026-12-14
 - Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
@@ -12,6 +12,60 @@
 ---
 
 ## Opinião
+
+### O Orçamento dá às freguesias a chave, mas não a casa
+
+*2026-12-14* — https://bernardomvidal.github.io/opiniao/2026-12-o-orcamento-da-a-chave-mas-nao-a-casa/
+
+O Orçamento do Estado para 2027 dá às freguesias direito de preferência na compra de imóveis, acesso a património habitacional do Estado e uma porta estreita para o crédito. São boas notícias no papel. Na prática, quase nenhuma freguesia terá dinheiro, crédito ou equipas para as usar.
+
+O Orçamento do Estado para 2027 foi aprovado com várias normas pensadas para as freguesias, sobretudo na habitação. A ANAFRE queria as freguesias na habitação pública, os partidos negociaram e a Assembleia da República aprovou as normas na especialidade. A lei ainda aguarda publicação. Merecem ser lidas com atenção, porque o que dão é real, mas fica longe do que parece.
+
+A primeira é o direito de preferência. Um artigo novo dá às freguesias preferência nas vendas de imóveis situados no seu território, para habitação, equipamentos de uso coletivo ou reabilitação urbana, logo abaixo da preferência do município. Outra norma estende-lhes a preferência na venda de imóveis penhorados em execução fiscal, nos mesmos termos do município, que prevalece se ambos a quiserem exercer. É um instrumento que as freguesias reclamavam há anos. Mas o próprio artigo diz que o direito será exercido «nos termos a regulamentar pelo Governo no prazo de 90 dias». Até lá não há procedimento, prazos nem notificações. É um direito que ainda não se pode usar.
+
+A segunda é o património do Estado. O Instituto da Habitação, a Segurança Social e a Casa Pia passam a poder transferir gratuitamente para as freguesias prédios, bairros e terrenos sobrantes, como já podiam fazer para os municípios. Há uma condição: se esse património for demolido para renovação urbana, o realojamento dos moradores fica a cargo de quem o recebe. Para um bairro degradado, isso pode querer dizer que a freguesia recebe de graça o edifício e fica com o encargo das famílias.
+
+A terceira é o crédito. Desde 2013, a lei das finanças locais proíbe as freguesias de contrair empréstimos de médio e longo prazo (Lei n.º 73/2013, artigo 55.º, n.º 7). O Orçamento abre uma exceção, mas estreita. Abrange só as freguesias cuja execução orçamental média dos últimos três anos seja igual ou superior a um milhão de euros, só empréstimos de médio prazo e só para habitação, residências de estudantes e creches do programa Creche Feliz. Exige ainda autorização prévia da assembleia de freguesia e prova de capacidade financeira. Muitas freguesias ficam de fora. As que entram ficam com um empréstimo de médio prazo para um investimento que, na habitação, se paga em décadas.
+
+Juntando as três peças, o retrato é este. A freguesia passa a poder preferir na compra de um prédio, mas não tem procedimento para o fazer nem, na maior parte dos casos, dinheiro para pagar. Pode receber um bairro do Estado, mas com o encargo do realojamento. E pode pedir crédito só se for grande e só a prazo curto. É a chave sem a casa.
+
+Não digo isto para desvalorizar o que foi conseguido. É a primeira vez que um Orçamento trata as freguesias como agentes da política de habitação, e isso conta. Mas, para que estas normas não fiquem no papel, faltam três coisas.
+
+A primeira é o regulamento da preferência, dentro dos 90 dias e feito com as freguesias. Tem de dizer quem é notificado, em que prazo a freguesia decide e como se articula com o município, para que a preferência da freguesia não sirva só para atrasar vendas.
+
+A segunda é financiamento a sério. Um direito de compra só vale com dinheiro para comprar. Isso passa por linhas do Instituto da Habitação acessíveis às freguesias, por contratos-programa com os municípios ou por um crédito de longo prazo com regras prudentes. A exceção de 2027 é um ensaio e deve ser avaliada no fim do ano.
+
+A terceira é capacidade. Comprar, reabilitar, arrendar e gerir habitação exige técnicos, procedimentos e regulamentos que quase nenhuma freguesia tem. O Estado e os municípios que querem as freguesias na habitação têm de as ajudar a ganhar essa capacidade, e não apenas a dar-lhes competências.
+
+Há uma última norma, fora da habitação, que também pesa sobre as freguesias. As deliberações das autarquias passam a ter de ser divulgadas na imprensa regional, e o Orçamento quis acrescentar que a falta dessa divulgação torna as deliberações ineficazes. A intenção, apoiar a imprensa local e dar mais publicidade às decisões, é boa. Mas uma freguesia pequena arrisca-se a ver uma deliberação sem efeito por falta de um anúncio num jornal. Convém que o Governo e a ANAFRE expliquem a todas as freguesias, antes de janeiro, o que passa a ser obrigatório.
+
+RJAL: art. 9.º, art. 16.º, art. 56.º
+
+*Redigido com assistência de IA; da responsabilidade do autor.*
+
+### A cibersegurança chega às juntas. Com que meios?
+
+*2026-12-14* — https://bernardomvidal.github.io/opiniao/2026-12-a-ciberseguranca-chega-as-juntas/
+
+O novo regime da cibersegurança aplica-se às freguesias. Para as que têm mais de 75 trabalhadores, traz deveres de notificação, medidas mínimas e coimas. Para as mais pequenas, a lei deixa um vazio. Para todas, faltam os meios e quem as apoie.
+
+Desde 3 de abril, as juntas de freguesia estão sujeitas a uma lei que quase nenhuma conhece: o regime jurídico da cibersegurança, aprovado pelo Decreto-Lei n.º 125/2025, que transpõe a diretiva europeia conhecida por NIS2. A discussão pública tem sido sobre bancos, hospitais e operadores de energia. As autarquias, e sobretudo as freguesias, ficaram fora dela. Mas estão dentro da lei.
+
+O decreto-lei aplica-se à «administração autónoma» (artigo 3.º, n.º 3, alínea e)), e é aí que estão as autarquias locais. A partir daí, a lei divide as entidades públicas pelo número de trabalhadores. As que têm mais de 250 trabalhadores ficam no Grupo A e as que têm entre 75 e 249 ficam no Grupo B (artigo 7.º). Nos dois casos, a entidade tem de se registar na plataforma do Centro Nacional de Cibersegurança (artigo 8.º) e notificar os incidentes significativos (artigo 40.º), e isso vale desde já. Tem ainda de cumprir as medidas mínimas que o Centro fixou em junho, no Regulamento n.º 756/2026. Estas só são exigíveis 24 meses depois da regulamentação (artigo 10.º, n.º 2, do decreto-lei), o que aponta para meados de 2028. Há tempo, mas não muito.
+
+Para o Grupo B, essas medidas são dezasseis e não são exóticas: um ponto de contacto para incidentes, um inventário dos ativos críticos, gestão de acessos, cópias de segurança, atualizações, proteção do correio eletrónico, autenticação segura e uma política de segurança. É o mínimo que uma organização com dados de cidadãos já devia ter. O que muda é que deixa de ser boa prática e passa a ser obrigação fiscalizada. O incumprimento será contraordenação muito grave, com coimas que, para uma entidade do Grupo B, começam nos 8 000 euros e, no Grupo A, nos 16 000 (artigo 61.º).
+
+O primeiro problema é de desenho. O artigo 7.º diz que todas as entidades públicas que não sejam essenciais ou importantes são «entidades públicas relevantes», distribuídas por dois grupos. Mas os grupos só começam nos 75 trabalhadores. Muitas freguesias têm menos do que isso. Ficam dentro do âmbito da lei e fora de qualquer grupo. Não se sabe, por isso, que medidas lhes cabem nem que coima se lhes aplicaria. Pode ler-se que não têm deveres, ou que têm o dever geral de notificar incidentes e nada mais. Seja qual for a leitura, a lei não o diz, e quem gere uma freguesia pequena merece saber com o que conta.
+
+O segundo problema é de meios. Uma junta média não tem um departamento de informática. Tem, com sorte, um técnico, e muitas vezes um contrato com uma empresa que faz a manutenção dos computadores. Pedir-lhe um inventário de ativos críticos, uma política de segurança e um plano de resposta a incidentes não é pedir o impossível, mas é pedir trabalho especializado que a junta vai ter de comprar. Nenhuma linha da lei, nem do Orçamento, previu esse custo. Mais uma vez, a obrigação desce para as freguesias e o dinheiro fica onde estava.
+
+E, no entanto, a lei tem razão no essencial. As freguesias tratam dados sensíveis: atestados de residência, processos de apoio social, contraordenações, dados de trabalhadores. Um ataque informático numa junta não faz cair a rede elétrica, mas pode expor a vida de milhares de pessoas e parar o atendimento durante semanas. Não cumprir não é opção. O que se discute é como cumprir sem que cada uma das mais de 3 000 freguesias invente sozinha a sua solução.
+
+Há três coisas que se podem fazer já. A primeira é o Governo esclarecer, por via legislativa ou regulamentar, o regime das entidades públicas com menos de 75 trabalhadores, em vez de deixar a resposta a cada interpretação. A segunda é o Centro Nacional de Cibersegurança e a ANAFRE prepararem um pacote comum para as freguesias: modelos de política, de inventário e de plano de resposta, e formação, para que a conformidade não comece do zero milhares de vezes. A terceira é os municípios, que já têm equipas de informática e muitas vezes partilham sistemas com as juntas, assumirem esse apoio como serviço partilhado, contratualizado e pago, e não como favor.
+
+A cibersegurança das freguesias é a segurança dos dados das pessoas que lhes batem à porta. Vale a pena fazê-la bem. Para isso, a lei tem de dizer a todas as freguesias o que lhes pede, e o Estado tem de ajudar a pagar.
+
+*Redigido com assistência de IA; da responsabilidade do autor.*
 
 ### O dinheiro das juntas de Lisboa
 
@@ -210,6 +264,32 @@ A desvalorização da empatia enquanto instrumento político é o que tem, desde
 Temos, assim, de tornar a empatia numa arma. Largar a visão da elite, da vanguarda intelectual que mostra o caminho e, sem ser excessivamente tolerante para com o anti-intelectualismo tradicional do status quo, começar por compreender o que move realmente os nossos concidadãos. Sem compreender o respeito pela autoridade, a valorização da propriedade individual, o orgulho na elevação económica e social, a honra no reconhecimento pelo poder e o apego à tradição, pouco teremos a fazer do que representar franjas da população, presos nesta armadilha epistemológica que só nos prejudica.
 
 ## Posições
+
+### Contratos de vários anos: a assembleia deve decidir uma vez, com tudo à vista
+
+*2026-12-14* — https://bernardomvidal.github.io/posicoes/2026-12-14-compromissos-plurianuais-nas-freguesias/
+
+Os compromissos plurianuais das freguesias precisam de autorização da assembleia. Defendo que se dê uma autorização prévia e geral, junto com o plano, com limites e prestação de contas, em vez de levar contrato a contrato à última hora, e que a lei trate as freguesias como trata os municípios.
+
+Uma freguesia que queira contratar a limpeza dos seus edifícios por três anos, a vigilância de um equipamento, o aluguer de uma fotocopiadora ou o arrendamento de um espaço para um serviço precisa, antes de assumir o compromisso, de autorização da assembleia de freguesia. É o que diz a lei dos compromissos (Lei n.º 8/2012, artigo 6.º, n.º 1, alínea d)), e diz «independentemente da sua forma jurídica», incluindo os contratos de locação. A regra é boa: quem fiscaliza deve saber o que fica a pesar nos orçamentos dos anos seguintes.
+
+O problema é a forma de a cumprir. Há dois caminhos. O primeiro é levar à assembleia cada contrato, um a um, à medida que vai surgindo. O segundo é a assembleia dar, uma vez por ano e junto com o plano, uma autorização prévia e geral, com limites claros: montantes máximos por ano, prazo máximo, tipos de despesa abrangidos e a repartição anual dos contratos maiores inscrita nas grandes opções do plano. O que ultrapassar esses limites continua a ir, caso a caso, à assembleia.
+
+Defendo o segundo caminho, por três razões.
+
+A primeira é que é mais transparente, não menos. Uma autorização geral obriga o executivo a mostrar à assembleia, no momento em que esta aprova o plano e o orçamento, o conjunto dos compromissos que pretende assumir. A assembleia vê o todo e decide sobre o todo. O caso a caso, pelo contrário, chega em pedaços e muitas vezes em cima do prazo: o contrato acaba a 31 de dezembro, o concurso tem de abrir, e a assembleia é chamada a autorizar sob pressão, sem margem para discutir a alternativa. Isso não é fiscalização, é carimbo.
+
+A segunda é que obriga a planear. Se os contratos de vários anos têm de constar do plano, com a sua repartição anual, o executivo tem de os prever com meses de antecedência. É exatamente o contrário do que acontece quando cada renovação se descobre no último trimestre.
+
+A terceira é que não tira poder à assembleia. A autorização geral é da assembleia, tem os limites que ela fixar, e pode ser acompanhada da obrigação de o executivo informar, em cada sessão ordinária, que compromissos assumiu ao abrigo dela. A assembleia deixa de autorizar contratos individuais pequenos e passa a fiscalizar a execução de uma regra que ela própria aprovou. E os contratos mais longos, planeados com tempo, também poupam dinheiro, como expliquei na [intervenção de 21 de abril na Assembleia de Freguesia](/intervencoes/2026-04-21-af-compromissos-plurianuais/).
+
+Há quem leia a lei de forma mais restritiva, e a lei dá-lhe algum argumento. Para os municípios, o legislador previu as duas válvulas. A autorização da assembleia municipal pode ser dada quando se aprovam as grandes opções do plano (Decreto-Lei n.º 127/2012, artigo 12.º, n.º 1). Os compromissos abaixo de certo valor podem ser delegados no presidente da câmara (Lei n.º 8/2012, artigo 6.º, n.º 3). Para as freguesias, a alínea própria do artigo 6.º, a alínea d), não foi acompanhada de nenhuma das duas. O artigo 12.º do decreto-lei continua a remeter só para a alínea c), a dos municípios, e a delegação só existe a favor do presidente da câmara. Não há razão para isto. Nenhuma justificação de controlo da despesa explica que uma freguesia tenha menos instrumentos de gestão do que um município, quando os seus contratos são, em regra, mais pequenos.
+
+Por isso defendo duas coisas. Nas freguesias, a assembleia deve aprovar todos os anos, com o plano e o orçamento, uma autorização prévia e geral para os compromissos plurianuais. Deve ter limites por ano e por contrato, a repartição anual dos contratos maiores nas grandes opções do plano e informação obrigatória à assembleia sobre o que se assumiu ao abrigo dela. A leitura que o permite já existe, porque a razão de ser do artigo 12.º vale para qualquer órgão deliberativo. Ao legislador peço que diga isso mesmo: que o artigo 12.º do Decreto-Lei n.º 127/2012 passe a abranger a alínea d), e que a lei dos compromissos admita, para os compromissos de pequeno valor, a delegação na junta de freguesia, como já admite no presidente da câmara.
+
+Decidir uma vez, com tudo à vista, é melhor para quem executa e melhor para quem fiscaliza.
+
+*Redigido com assistência de IA; da responsabilidade do autor.*
 
 ### A cidade adiada por uma borla fiscal
 
@@ -2759,6 +2839,7 @@ k) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a fregue
 - [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 - [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 - [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [O Orçamento dá às freguesias a chave, mas não a casa](https://bernardomvidal.github.io/opiniao/2026-12-o-orcamento-da-a-chave-mas-nao-a-casa/)
 - [Protocolos: conta a atividade na freguesia, não a sede](https://bernardomvidal.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/)
 - [Contratos que obrigam a prestar contas](https://bernardomvidal.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/)
 - [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
@@ -3531,6 +3612,7 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 - [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 - [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
+- [O Orçamento dá às freguesias a chave, mas não a casa](https://bernardomvidal.github.io/opiniao/2026-12-o-orcamento-da-a-chave-mas-nao-a-casa/)
 - [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
 
 ### Artigo 17.º — Delegação de competências no presidente da junta de freguesia
@@ -6478,6 +6560,7 @@ f) Na ausência de qualquer órgão de comunicação social regional ou local el
 - [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 - [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 - [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [O Orçamento dá às freguesias a chave, mas não a casa](https://bernardomvidal.github.io/opiniao/2026-12-o-orcamento-da-a-chave-mas-nao-a-casa/)
 
 ### Artigo 56.º-A — Forma de divulgação das deliberações
 

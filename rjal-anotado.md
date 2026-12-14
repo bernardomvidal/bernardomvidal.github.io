@@ -1,7 +1,7 @@
 # RJAL Anotado — Lei n.º 75/2013, de 12 de setembro
 
 - Autor: Bernardo Vidal
-- Gerado em: 2026-12-10
+- Gerado em: 2026-12-14
 - Fonte: https://bernardomvidal.github.io
 - Licença: RJAL Anotado — CC BY 4.0; restante conteúdo — Todos os direitos reservados.
 
@@ -1102,6 +1102,7 @@ k) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a fregue
 - [A Lei n.º 169/99 que sobrevive](https://bernardomvidal.github.io/temas/lei-169-99-que-sobrevive/)
 - [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 - [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [O Orçamento dá às freguesias a chave, mas não a casa](https://bernardomvidal.github.io/opiniao/2026-12-o-orcamento-da-a-chave-mas-nao-a-casa/)
 - [Protocolos: conta a atividade na freguesia, não a sede](https://bernardomvidal.github.io/intervencoes/2026-04-21-af-protocolos-atividade-na-freguesia/)
 - [Contratos que obrigam a prestar contas](https://bernardomvidal.github.io/intervencoes/2026-07-20-af-contratos-com-relatorios/)
 - [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
@@ -1874,6 +1875,7 @@ c) Atividades ruidosas de caráter temporário que respeitem a festas populares,
 - [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 - [O regime especial das freguesias de Lisboa](https://bernardomvidal.github.io/temas/regime-especial-de-lisboa/)
 - [O dinheiro das juntas de Lisboa](https://bernardomvidal.github.io/opiniao/2026-12-o-dinheiro-das-juntas-de-lisboa/)
+- [O Orçamento dá às freguesias a chave, mas não a casa](https://bernardomvidal.github.io/opiniao/2026-12-o-orcamento-da-a-chave-mas-nao-a-casa/)
 - [Um pacote de regulamentos para a freguesia](https://bernardomvidal.github.io/intervencoes/2026-10-27-af-pacote-de-regulamentos/)
 
 ## Artigo 17.º — Delegação de competências no presidente da junta de freguesia
@@ -4821,6 +4823,7 @@ f) Na ausência de qualquer órgão de comunicação social regional ou local el
 - [A invalidade dos actos dos órgãos da freguesia](https://bernardomvidal.github.io/temas/invalidade-dos-actos/)
 - [Prazos no RJAL: contagem e consequências](https://bernardomvidal.github.io/temas/prazos-e-contagem/)
 - [Transparência: publicidade, atas, gravações e acesso à informação](https://bernardomvidal.github.io/temas/transparencia-publicidade-e-acesso/)
+- [O Orçamento dá às freguesias a chave, mas não a casa](https://bernardomvidal.github.io/opiniao/2026-12-o-orcamento-da-a-chave-mas-nao-a-casa/)
 
 ## Artigo 56.º-A — Forma de divulgação das deliberações
 

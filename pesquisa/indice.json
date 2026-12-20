@@ -4,14 +4,14 @@
    "id": "rjal",
    "nome": "RJAL Anotado",
    "ficheiro": "/pesquisa/rjal.json",
-   "v": "bcd55823",
+   "v": "ad8c97ab",
    "paginas": 146
   },
   {
    "id": "direito-autarquico",
    "nome": "Direito Autárquico",
    "ficheiro": "/pesquisa/direito-autarquico.json",
-   "v": "e7d6c57a",
+   "v": "628e4db6",
    "paginas": 357
   },
   {
@@ -25,7 +25,7 @@
    "id": "opiniao",
    "nome": "Opinião",
    "ficheiro": "/pesquisa/opiniao.json",
-   "v": "ba77468a",
+   "v": "cec4f36a",
    "paginas": 7
   },
   {
@@ -39,14 +39,14 @@
    "id": "intervencoes",
    "nome": "Intervenções",
    "ficheiro": "/pesquisa/intervencoes.json",
-   "v": "39cf545d",
-   "paginas": 58
+   "v": "a61fb06e",
+   "paginas": 61
   },
   {
    "id": "fontes",
    "nome": "Fontes",
    "ficheiro": "/pesquisa/fontes.json",
-   "v": "7e807e44",
+   "v": "5cabcf1f",
    "paginas": 1
   },
   {
